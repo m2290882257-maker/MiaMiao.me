@@ -2013,42 +2013,6 @@ button {
   mask-image: radial-gradient(ellipse at center, black 0 54%, transparent 88%);
 }
 
-.heroTrail { position: absolute; inset: 0; z-index: 2; }
-
-.trailCard {
-  position: absolute;
-  width: clamp(88px, 8vw, 138px);
-  aspect-ratio: 3 / 4;
-  padding: 12px;
-  border-radius: 18px;
-  display: flex;
-  align-items: flex-end;
-  color: rgba(255,255,255,.9);
-  box-shadow: 0 22px 52px rgba(0,0,0,.18);
-  font: 500 9px/1 var(--font-geist-mono), monospace;
-  will-change: transform, opacity;
-}
-.trailCard-0 { background: linear-gradient(145deg, #ff8b54, #5a36f0); }
-.trailCard-1 { background: linear-gradient(145deg, #bdddf7, #213d62); }
-.trailCard-2 { background: linear-gradient(145deg, #f7d456, #a34260); }
-.trailCard-3 { background: linear-gradient(145deg, #d0edbd, #28483f); }
-.trailCard-4 { background: linear-gradient(145deg, #e9bdd7, #332243); }
-.trailCard-5 { background: linear-gradient(145deg, #e8e0d5, #252628); }
-
-.heroStaticCard {
-  position: absolute;
-  width: clamp(90px, 9vw, 150px);
-  aspect-ratio: 3 / 4;
-  border-radius: 20px;
-  opacity: .28;
-  transition: opacity .6s ease;
-}
-.heroStaticCard-a { top: 18%; left: 5%; transform: rotate(-8deg); background: linear-gradient(145deg, #ff9b6c, #5838ef); }
-.heroStaticCard-b { top: 12%; right: 7%; transform: rotate(7deg); background: linear-gradient(145deg, #c8e5fb, #3c6087); }
-.heroStaticCard-c { bottom: 14%; left: 12%; transform: rotate(6deg); background: linear-gradient(145deg, #f5d457, #bd5f4b); }
-.heroStaticCard-d { right: 13%; bottom: 12%; transform: rotate(-6deg); background: linear-gradient(145deg, #d0e9c0, #365d4e); }
-.heroEffects[data-enhanced="true"] .heroStaticCard { opacity: 0; }
-
 .viewportVideoSection {
   width: min(calc(100% - 64px), 1800px);
   margin: 0 auto;
@@ -2403,11 +2367,7 @@ button {
 
   .cursorFollower { display: none; }
 
-  .heroTunnel,
-  .heroTrail { display: none; }
-
-  .heroEffects[data-enhanced="true"] .heroStaticCard,
-  .heroStaticCard { opacity: .24; }
+  .heroTunnel { display: none; }
 
   ::view-transition-old(root),
   ::view-transition-new(root) { animation: none !important; }

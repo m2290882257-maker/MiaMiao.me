@@ -66,13 +66,11 @@ function createPosterTexture(gl: WebGLRenderingContext, palette: readonly string
 export function HeroEffects({ variant = "home" }: { variant?: string }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const trailRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const root = rootRef.current;
     const canvas = canvasRef.current;
-    const trail = trailRef.current;
-    if (!root || !canvas || !trail) return;
+    if (!root || !canvas) return;
 
     const reducedQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     const desktopQuery = window.matchMedia("(min-width: 901px) and (hover: hover) and (pointer: fine)");
@@ -152,8 +150,6 @@ export function HeroEffects({ variant = "home" }: { variant?: string }) {
     let running = true;
     let frame = 0;
     let previous = performance.now();
-    let lastTrail = { x: -1000, y: -1000 };
-    let trailIndex = 0;
 
     const resize = () => {
       const bounds = root.getBoundingClientRect();
@@ -190,27 +186,11 @@ export function HeroEffects({ variant = "home" }: { variant?: string }) {
       frame = window.requestAnimationFrame(render);
     };
 
-    const addTrailCard = (event: PointerEvent) => {
+    const updatePointer = (event: PointerEvent) => {
       const bounds = root.getBoundingClientRect();
       if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) return;
       pointerX = ((event.clientX - bounds.left) / bounds.width - .5) * 2;
       pointerY = -((event.clientY - bounds.top) / bounds.height - .5) * 2;
-      const distance = Math.hypot(event.clientX - lastTrail.x, event.clientY - lastTrail.y);
-      if (distance < 82) return;
-      lastTrail = { x: event.clientX, y: event.clientY };
-      const card = document.createElement("span");
-      card.className = `trailCard trailCard-${trailIndex % palettes.length}`;
-      card.style.left = `${event.clientX - bounds.left}px`;
-      card.style.top = `${event.clientY - bounds.top}px`;
-      card.style.setProperty("--trail-rotation", `${-12 + (trailIndex % 5) * 6}deg`);
-      card.textContent = `M/${String((trailIndex % 9) + 1).padStart(2, "0")}`;
-      trail.append(card);
-      trailIndex += 1;
-      card.animate([
-        { opacity: 0, transform: "translate(-50%, -42%) scale(.72) rotate(var(--trail-rotation))" },
-        { opacity: .96, offset: .18, transform: "translate(-50%, -50%) scale(1) rotate(var(--trail-rotation))" },
-        { opacity: 0, transform: "translate(-50%, -72%) scale(.88) rotate(var(--trail-rotation))" },
-      ], { duration: 940, easing: "cubic-bezier(.16,1,.3,1)" }).finished.finally(() => card.remove());
     };
 
     const observer = new IntersectionObserver(([entry]) => { running = entry.isIntersecting && !document.hidden; }, { threshold: .02 });
@@ -219,7 +199,7 @@ export function HeroEffects({ variant = "home" }: { variant?: string }) {
     root.dataset.enhanced = "true";
     observer.observe(root);
     window.addEventListener("resize", resize);
-    window.addEventListener("pointermove", addTrailCard, { passive: true });
+    window.addEventListener("pointermove", updatePointer, { passive: true });
     document.addEventListener("visibilitychange", visibility);
     frame = window.requestAnimationFrame(render);
 
@@ -227,7 +207,7 @@ export function HeroEffects({ variant = "home" }: { variant?: string }) {
       observer.disconnect();
       window.cancelAnimationFrame(frame);
       window.removeEventListener("resize", resize);
-      window.removeEventListener("pointermove", addTrailCard);
+      window.removeEventListener("pointermove", updatePointer);
       document.removeEventListener("visibilitychange", visibility);
       textures.forEach((texture) => gl.deleteTexture(texture));
       gl.deleteBuffer(buffer);
@@ -238,11 +218,6 @@ export function HeroEffects({ variant = "home" }: { variant?: string }) {
   return (
     <div className="heroEffects" ref={rootRef} aria-hidden="true">
       <canvas className="heroTunnel" ref={canvasRef} />
-      <div className="heroTrail" ref={trailRef} />
-      <span className="heroStaticCard heroStaticCard-a" />
-      <span className="heroStaticCard heroStaticCard-b" />
-      <span className="heroStaticCard heroStaticCard-c" />
-      <span className="heroStaticCard heroStaticCard-d" />
     </div>
   );
 }
