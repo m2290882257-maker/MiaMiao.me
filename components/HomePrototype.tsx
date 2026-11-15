@@ -244,9 +244,14 @@ export function HomePrototype() {
       }
       if (searchOpen && event.key === "Enter" && searchResults[activeSearchIndex]) {
         event.preventDefault();
-        const target = document.querySelector(searchResults[activeSearchIndex].href);
-        setSearchOpen(false);
-        window.setTimeout(() => target?.scrollIntoView({ behavior: "smooth" }), 80);
+        const href = searchResults[activeSearchIndex].href;
+        if (href.startsWith("#")) {
+          const target = document.querySelector(href);
+          setSearchOpen(false);
+          window.setTimeout(() => target?.scrollIntoView({ behavior: "smooth" }), 80);
+        } else {
+          window.location.href = href;
+        }
       }
     };
     window.addEventListener("keydown", onKey);
@@ -339,9 +344,13 @@ export function HomePrototype() {
   };
 
   const selectSearchResult = (href: string) => {
-    const target = document.querySelector(href);
-    setSearchOpen(false);
-    window.setTimeout(() => target?.scrollIntoView({ behavior: "smooth" }), 80);
+    if (href.startsWith("#")) {
+      const target = document.querySelector(href);
+      setSearchOpen(false);
+      window.setTimeout(() => target?.scrollIntoView({ behavior: "smooth" }), 80);
+    } else {
+      window.location.href = href;
+    }
   };
 
   const copyEmail = async () => {
@@ -607,7 +616,7 @@ export function HomePrototype() {
               aria-selected={index === activeSearchIndex}
               onMouseEnter={() => setActiveSearchIndex(index)}
               onClick={() => selectSearchResult(result.href)}
-              key={`${result.category}-${result.label}`}
+              key={`${result.category}-${result.label}-${index}`}
             >
               <span className="searchCategory">{result.category}</span>
               <span className="searchResultCopy"><strong>{result.label}</strong><small>{result.detail}</small></span>
@@ -629,7 +638,7 @@ export function HomePrototype() {
           <ol>
             {siteContent.menu.map((item, index) => (
               <li key={item} style={{ "--item-index": index } as CSSProperties}>
-                <a href={item === "Home" ? "#" : `#${item.toLowerCase()}`} data-cursor="grow" onClick={closePanels}>
+                <a href={item === "Home" ? "/" : `/${item.toLowerCase()}`} data-cursor="grow" onClick={closePanels}>
                   <span>{item}</span><small>0{index + 1}</small>
                 </a>
               </li>

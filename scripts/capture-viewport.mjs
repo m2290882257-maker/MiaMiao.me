@@ -1,6 +1,6 @@
 import { writeFile } from "node:fs/promises";
 
-const [, , debuggerPort, outputPath, widthArg, heightArg, selector, captureMode] = process.argv;
+const [, , debuggerPort, outputPath, widthArg, heightArg, selector, captureMode, pagePath = "/"] = process.argv;
 const width = Number(widthArg);
 const height = Number(heightArg);
 
@@ -57,7 +57,7 @@ await send("Emulation.setDeviceMetricsOverride", {
 await send("Page.enable");
 await send("Runtime.enable");
 await send("Log.enable");
-await send("Page.navigate", { url: "http://localhost:3000/" });
+await send("Page.navigate", { url: new URL(pagePath, "http://localhost:3000").href });
 await new Promise((resolve) => setTimeout(resolve, 4500));
 
 if (selector && selector !== "-") {
