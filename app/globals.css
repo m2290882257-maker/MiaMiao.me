@@ -1965,6 +1965,124 @@ button {
 .templateFooter > p { margin: 28px 0 0; color: var(--muted); font-size: 12px; }
 .menuPages li.isCurrent { opacity: .38; }
 
+/* Stage D: advanced motion and progressive enhancement */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: .42s cubic-bezier(.55,0,1,.45) both page-leave;
+}
+
+::view-transition-new(root) {
+  animation: .72s var(--ease-out) both page-enter;
+}
+
+@keyframes page-leave {
+  to { opacity: 0; transform: translateY(-18px) scale(.99); filter: blur(8px); }
+}
+
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(24px) scale(.992); filter: blur(10px); }
+}
+
+.siteRoot,
+.templateRoot { view-transition-name: page-content; }
+.identityPill { view-transition-name: site-identity; }
+.menuControl,
+.templateMenuButton { view-transition-name: site-menu; }
+.themeControl { view-transition-name: site-theme; }
+.askControl,
+.templateAskButton { view-transition-name: site-assistant; }
+
+.heroEffects {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.heroTunnel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: .48;
+  filter: saturate(.86) contrast(.96);
+  mask-image: radial-gradient(ellipse at center, black 0 54%, transparent 88%);
+}
+
+.heroTrail { position: absolute; inset: 0; z-index: 2; }
+
+.trailCard {
+  position: absolute;
+  width: clamp(88px, 8vw, 138px);
+  aspect-ratio: 3 / 4;
+  padding: 12px;
+  border-radius: 18px;
+  display: flex;
+  align-items: flex-end;
+  color: rgba(255,255,255,.9);
+  box-shadow: 0 22px 52px rgba(0,0,0,.18);
+  font: 500 9px/1 var(--font-geist-mono), monospace;
+  will-change: transform, opacity;
+}
+.trailCard-0 { background: linear-gradient(145deg, #ff8b54, #5a36f0); }
+.trailCard-1 { background: linear-gradient(145deg, #bdddf7, #213d62); }
+.trailCard-2 { background: linear-gradient(145deg, #f7d456, #a34260); }
+.trailCard-3 { background: linear-gradient(145deg, #d0edbd, #28483f); }
+.trailCard-4 { background: linear-gradient(145deg, #e9bdd7, #332243); }
+.trailCard-5 { background: linear-gradient(145deg, #e8e0d5, #252628); }
+
+.heroStaticCard {
+  position: absolute;
+  width: clamp(90px, 9vw, 150px);
+  aspect-ratio: 3 / 4;
+  border-radius: 20px;
+  opacity: .28;
+  transition: opacity .6s ease;
+}
+.heroStaticCard-a { top: 18%; left: 5%; transform: rotate(-8deg); background: linear-gradient(145deg, #ff9b6c, #5838ef); }
+.heroStaticCard-b { top: 12%; right: 7%; transform: rotate(7deg); background: linear-gradient(145deg, #c8e5fb, #3c6087); }
+.heroStaticCard-c { bottom: 14%; left: 12%; transform: rotate(6deg); background: linear-gradient(145deg, #f5d457, #bd5f4b); }
+.heroStaticCard-d { right: 13%; bottom: 12%; transform: rotate(-6deg); background: linear-gradient(145deg, #d0e9c0, #365d4e); }
+.heroEffects[data-enhanced="true"] .heroStaticCard { opacity: 0; }
+
+.viewportVideoSection {
+  width: min(calc(100% - 64px), 1800px);
+  margin: 0 auto;
+  padding: 20px 0 150px;
+}
+
+.viewportVideoIntro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, .55fr);
+  align-items: end;
+  gap: 24px;
+  margin-bottom: 56px;
+}
+.viewportVideoIntro .overline { grid-column: 1 / -1; }
+.viewportVideoIntro h2 { margin: 0; font-size: clamp(48px, 6vw, 92px); font-weight: 300; line-height: .94; letter-spacing: -.055em; }
+.viewportVideoIntro > p:last-child { max-width: 40ch; margin: 0 0 8px auto; color: var(--body); line-height: 1.48; }
+
+.viewportVideoFrame {
+  position: relative;
+  aspect-ratio: 16 / 8.2;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background: #151617;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.05);
+}
+.viewportVideoFrame video { width: 100%; height: 100%; display: block; object-fit: cover; }
+.viewportVideoFallback { width: 100%; height: 100%; display: grid; place-items: center; color: rgba(255,255,255,.68); background: radial-gradient(circle at 50% 50%, #5742e8, transparent 28%), linear-gradient(145deg, #161719, #3d264c 65%, #b65b4b); font: 500 12px/1 var(--font-geist-mono), monospace; }
+.videoState { position: absolute; left: 18px; bottom: 18px; padding: 11px 14px; border-radius: 999px; display: flex; align-items: center; gap: 9px; background: rgba(255,255,255,.74); color: #1a1a1b; backdrop-filter: blur(14px); font-size: 11px; }
+.videoState i { width: 7px; height: 7px; border-radius: 50%; background: #f0ad3d; }
+.viewportVideoFrame[data-play-state="playing"] .videoState i { background: #2ed573; box-shadow: 0 0 0 5px rgba(46,213,115,.16); }
+.viewportVideoFrame[data-play-state="paused"] .playLabel::after { content: " / Paused"; }
+.viewportVideoFrame[data-play-state="playing"] .playLabel::after { content: " / Playing"; }
+.viewportVideoFrame[data-play-state="reduced"] .playLabel::after { content: " / Reduced motion"; }
+
 @media (hover: hover) and (pointer: fine) {
   body,
   button,
@@ -1973,6 +2091,11 @@ button {
 
 @media (max-width: 900px) {
   :root { --radius-card: 32px; }
+
+  .heroEffects { display: none; }
+  .viewportVideoSection { width: calc(100% - 40px); padding-bottom: 100px; }
+  .viewportVideoIntro { grid-template-columns: 1fr; }
+  .viewportVideoIntro > p:last-child { margin-left: 0; }
 
   .templateHero h1 { font-size: clamp(58px, 10vw, 92px); }
   .templateWord { font-size: 34vw; }
@@ -2037,6 +2160,11 @@ button {
 }
 
 @media (max-width: 700px) {
+  .viewportVideoSection { width: calc(100% - 24px); padding-top: 0; padding-bottom: 88px; }
+  .viewportVideoIntro { margin-bottom: 36px; }
+  .viewportVideoIntro h2 { font-size: clamp(42px, 13vw, 64px); }
+  .viewportVideoFrame { aspect-ratio: 4 / 3; }
+
   .templateMenuButton { top: 12px; right: 12px; }
   .templateAskButton { right: 12px; bottom: 12px; }
   .templateSplitButton { --disc: 44px; height: 44px; padding-left: 60px; }
@@ -2274,4 +2402,15 @@ button {
   }
 
   .cursorFollower { display: none; }
+
+  .heroTunnel,
+  .heroTrail { display: none; }
+
+  .heroEffects[data-enhanced="true"] .heroStaticCard,
+  .heroStaticCard { opacity: .24; }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation: none !important; }
+
+  .viewportVideoFrame video { display: none; }
 }

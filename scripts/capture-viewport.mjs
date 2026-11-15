@@ -1,6 +1,6 @@
 import { writeFile } from "node:fs/promises";
 
-const [, , debuggerPort, outputPath, widthArg, heightArg, selector, captureMode, pagePath = "/"] = process.argv;
+const [, , debuggerPort, outputPath, widthArg, heightArg, selector, captureMode, pagePath = "/", motionPreference = "no-preference"] = process.argv;
 const width = Number(widthArg);
 const height = Number(heightArg);
 
@@ -50,17 +50,28 @@ await send("Emulation.setDeviceMetricsOverride", {
   width,
   height,
   deviceScaleFactor: 1,
-  mobile: true,
+  mobile: width <= 700,
   screenWidth: width,
   screenHeight: height,
 });
 await send("Page.enable");
 await send("Runtime.enable");
 await send("Log.enable");
+await send("Emulation.setEmulatedMedia", {
+  features: [{ name: "prefers-reduced-motion", value: motionPreference }],
+});
 await send("Page.navigate", { url: new URL(pagePath, "http://localhost:3000").href });
 await new Promise((resolve) => setTimeout(resolve, 4500));
 
-if (selector && selector !== "-") {
+if (selector === "trail") {
+  const points = [[120, 180], [260, 240], [430, 170], [610, 310], [790, 210], [980, 360], [1170, 250]];
+  for (const [x, y] of points) {
+    await send("Input.dispatchMouseEvent", { type: "mouseMoved", x, y });
+    await new Promise((resolve) => setTimeout(resolve, 95));
+  }
+  await new Promise((resolve) => setTimeout(resolve, 180));
+  console.log("hero trail: pointer path dispatched");
+} else if (selector && selector !== "-") {
   const shouldScroll = selector.startsWith("scroll:");
   const targetSelector = shouldScroll ? selector.slice(7) : selector;
   const interaction = await send("Runtime.evaluate", {

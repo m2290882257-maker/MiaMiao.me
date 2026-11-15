@@ -5,6 +5,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { siteContent } from "@/content/site-content";
+import { HeroEffects } from "@/components/HeroEffects";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -414,6 +415,7 @@ export function HomePrototype() {
       </div>
 
       <section className="hero" aria-labelledby="hero-title">
+        <HeroEffects variant="home" />
         <div className="hugeWord" aria-hidden="true">
           {Array.from(siteContent.hero.backgroundWord).map((letter, index) => (
             <span key={`${letter}-${index}`}>{letter}</span>

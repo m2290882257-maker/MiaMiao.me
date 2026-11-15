@@ -1,12 +1,13 @@
 "use client";
 
-import Link from "next/link";
 import { CSSProperties, useEffect, useMemo, useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { type TemplatePage } from "@/content/page-templates";
 import { siteContent } from "@/content/site-content";
+import { HeroEffects } from "@/components/HeroEffects";
+import { ViewportVideo } from "@/components/ViewportVideo";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -138,10 +139,10 @@ export function PageTemplate({ page }: { page: TemplatePage }) {
     <main ref={rootRef} className={`templateRoot template-${page.layout}`} id="top">
       <TemplateCursor />
 
-      <Link className="cornerControl identityPill" href="/" data-cursor="grow">
+      <a className="cornerControl identityPill" href="/" data-cursor="grow">
         <span className="avatarArt" aria-hidden="true"><span>{siteContent.identity.initials}</span></span>
         <span>{siteContent.identity.name}</span>
-      </Link>
+      </a>
 
       <button className="cornerControl templateMenuButton" type="button" onClick={() => { setMenuOpen((value) => !value); setAskOpen(false); setSearchOpen(false); }}>
         <TemplateSplitButton label={menuOpen ? "Close" : "Menu"} menu />
@@ -157,6 +158,7 @@ export function PageTemplate({ page }: { page: TemplatePage }) {
       </button>
 
       <section className="templateHero" aria-labelledby="page-title">
+        <HeroEffects variant={page.slug} />
         <div className="templateWord" aria-hidden="true">
           {Array.from(page.backgroundWord).map((letter, index) => <span key={`${letter}-${index}`}>{letter}</span>)}
         </div>
@@ -196,6 +198,8 @@ export function PageTemplate({ page }: { page: TemplatePage }) {
         </div>
       </section>
 
+      {page.slug === "work" ? <ViewportVideo /> : null}
+
       <footer className="templateFooter">
         <div>
           <p className="overline">End of {page.label}</p>
@@ -203,7 +207,7 @@ export function PageTemplate({ page }: { page: TemplatePage }) {
           <a className="templateEmail" href="mailto:hello@miamiao.design"><span>hello@miamiao.design</span><i><ArrowIcon /></i></a>
         </div>
         <nav aria-label="Footer navigation">
-          {navigation.map((item) => <Link className={item.href === `/${page.slug}` ? "isCurrent" : ""} href={item.href} key={item.href}>{item.label}</Link>)}
+          {navigation.map((item) => <a className={item.href === `/${page.slug}` ? "isCurrent" : ""} href={item.href} key={item.href}>{item.label}</a>)}
         </nav>
         <p>© {new Date().getFullYear()} Mia Miao / Shanghai</p>
       </footer>
@@ -222,7 +226,7 @@ export function PageTemplate({ page }: { page: TemplatePage }) {
           <ol>
             {navigation.map((item, index) => (
               <li className={item.href === `/${page.slug}` ? "isCurrent" : ""} style={{ "--item-index": index } as CSSProperties} key={item.href}>
-                <Link href={item.href}><span>{item.label}</span><small>0{index + 1}</small></Link>
+                <a href={item.href}><span>{item.label}</span><small>0{index + 1}</small></a>
               </li>
             ))}
           </ol>
