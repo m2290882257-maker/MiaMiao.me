@@ -1,0 +1,1130 @@
+{
+  "generatedAt": "2026-11-23T09:04:32.7011560Z",
+  "source": "docs/Mainproject",
+  "order": "video-first, then naturally sorted images",
+  "projects": [
+    {
+      "number": 1,
+      "sourceId": "P01",
+      "displayTitle": "Paprika · Dream Kaleidoscope",
+      "projectName": "红辣椒衍生产品设计",
+      "category": "OBJECT & MIXED MEDIA",
+      "summary": "A kaleidoscope inspired by Paprika, combining a handcrafted reflective object with TouchDesigner visuals to evoke shifting dreamscapes.",
+      "format": "Animation-inspired kaleidoscope object and mixed-media experiment",
+      "status": "physical object fabrication and visual experiments documented; commercial licensing not established",
+      "slug": "paprika-kaleidoscope",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/01/01.mp4",
+          "originalName": "媒体1.mp4",
+          "alt": "Paprika · Dream Kaleidoscope project film",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/02.jpg",
+          "originalName": "Paprika-3_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 2",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/03.jpg",
+          "originalName": "Paprika-4_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 3",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/04.jpg",
+          "originalName": "Paprika-5_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 4",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/05.jpg",
+          "originalName": "Paprika-6_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 5",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/06.jpg",
+          "originalName": "Paprika-11_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 6",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/07.jpg",
+          "originalName": "Paprika-12_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 7",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/08.jpg",
+          "originalName": "Paprika-13_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 8",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/09.jpg",
+          "originalName": "Paprika-15_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 9",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/10.jpg",
+          "originalName": "Paprika-16_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 10",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/11.jpg",
+          "originalName": "Paprika-17_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 11",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/12.jpg",
+          "originalName": "Paprika-19_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 12",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/13.jpg",
+          "originalName": "Paprika-20_page-0001.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 13",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/01/14.jpg",
+          "originalName": "paprika.jpg",
+          "alt": "Paprika · Dream Kaleidoscope project visual 14",
+          "width": 1048,
+          "height": 704
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "sourceId": "P02",
+      "displayTitle": "Canalways",
+      "projectName": "运河汇",
+      "category": "DIGITAL PRODUCT DESIGN",
+      "summary": "An AI-powered Grand Canal travel app concept connecting cultural collections, guided exploration, and personalized trip planning in one experience.",
+      "format": "Grand Canal cultural tourism UX/UI app concept",
+      "status": "UX/UI and product concept presented on design boards; implementation and launch not verified",
+      "slug": "Canalways",
+      "media": [
+        {
+          "kind": "image",
+          "src": "/project-details/02/01.jpg",
+          "originalName": "Canalways.jpg",
+          "alt": "Canalways project visual 1",
+          "width": 1684,
+          "height": 1110
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/02/02.jpg",
+          "originalName": "1.jpg",
+          "alt": "Canalways project visual 2",
+          "width": 2526,
+          "height": 3570
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/02/03.jpg",
+          "originalName": "2.jpg",
+          "alt": "Canalways project visual 3",
+          "width": 2526,
+          "height": 3570
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/02/04.jpg",
+          "originalName": "3.jpg",
+          "alt": "Canalways project visual 4",
+          "width": 2526,
+          "height": 3570
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "sourceId": "P03",
+      "displayTitle": "The Last Dance",
+      "projectName": "The Last Dance",
+      "category": "MOTION DESIGN",
+      "summary": "A particle-based moving image tracing the Chinese white dolphin’s life cycle, visualizing the effects of water pollution to raise awareness of marine conservation.",
+      "format": "Particle-based moving image / 3D visual storytelling",
+      "status": "moving-image work evidenced by shot sequence; exhibition touch interaction documented as concept only",
+      "slug": "the-last-dance",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/03/01.mp4",
+          "originalName": "伦青2.mp4",
+          "alt": "The Last Dance project film",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/03/02.jpg",
+          "originalName": "T01.jpg",
+          "alt": "The Last Dance project visual 2",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/03/03.jpg",
+          "originalName": "T02.jpg",
+          "alt": "The Last Dance project visual 3",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/03/04.jpg",
+          "originalName": "TheLastDance.jpg",
+          "alt": "The Last Dance project visual 4",
+          "width": 842,
+          "height": 595
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "sourceId": "P04",
+      "displayTitle": "Car Chase",
+      "projectName": "汽车追逐动画",
+      "category": "3D & MOTION DESIGN",
+      "summary": "A rainy-night car-chase animation exploring vehicle rigging, camera choreography, and cinematic atmosphere through materials and lighting.",
+      "format": "Undergraduate 3D animation coursework",
+      "status": "undergraduate 3D coursework; final animation availability not independently verified",
+      "slug": "car-chase",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/04/01.mp4",
+          "originalName": "Benz animation.mp4",
+          "alt": "Car Chase project film",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/04/02.jpg",
+          "originalName": "CarChase.jpg",
+          "alt": "Car Chase project visual 2",
+          "width": 1078,
+          "height": 754
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "sourceId": "P05",
+      "displayTitle": "Where We Belong",
+      "projectName": "故乡",
+      "category": "STOP-MOTION ANIMATION",
+      "summary": "A stop-motion story about a traveler and a boy who waits in an abandoned village, asking what it means to call a place home.",
+      "format": "Stop-motion animation / narrative short film",
+      "status": "stop-motion animation work documented by storyboard frames; final film playback not independently reviewed",
+      "slug": "Where We Belong",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/05/01.mp4",
+          "originalName": "故乡~1.mp4",
+          "alt": "Where We Belong project film",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/05/02.jpg",
+          "originalName": "G01.png",
+          "alt": "Where We Belong project visual 2",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/05/03.jpg",
+          "originalName": "G02.png",
+          "alt": "Where We Belong project visual 3",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/05/04.jpg",
+          "originalName": "WhereWeBelong.jpg",
+          "alt": "Where We Belong project visual 4",
+          "width": 1684,
+          "height": 1190
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "sourceId": "P06",
+      "displayTitle": "SURBABEL",
+      "projectName": "SURBABEL",
+      "category": "GAME DESIGN",
+      "summary": "A sci-fi narrative game exploring civilization and survival through rhythm-based resonance, interwoven worlds, and player choice.",
+      "format": "Science-fiction narrative game design",
+      "status": "Game-design presentation includes 3D scenes, gameplay storyboards, interface/screenshots and a trailer QR reference; finished playable/public-release status not confirmed",
+      "slug": "surbabel",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/06/01.mp4",
+          "originalName": "SURBABEL宣传视频~1.mp4",
+          "alt": "SURBABEL project film",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/02.jpg",
+          "originalName": "1.量子花园概念设计.png",
+          "alt": "SURBABEL project visual 2",
+          "width": 2500,
+          "height": 1080
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/03.jpg",
+          "originalName": "2.量子花园内部空间概念设计.png",
+          "alt": "SURBABEL project visual 3",
+          "width": 2500,
+          "height": 1080
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/04.jpg",
+          "originalName": "3.游戏场景“花梯”实机效果图.png",
+          "alt": "SURBABEL project visual 4",
+          "width": 2092,
+          "height": 1192
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/05.jpg",
+          "originalName": "4.量子花园游戏实机效果图.png",
+          "alt": "SURBABEL project visual 5",
+          "width": 1500,
+          "height": 737
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/06.jpg",
+          "originalName": "5.沉滞之海游戏实机效果图.png",
+          "alt": "SURBABEL project visual 6",
+          "width": 4455,
+          "height": 2261
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/07.jpg",
+          "originalName": "7.能源空气墙效果图.png",
+          "alt": "SURBABEL project visual 7",
+          "width": 2029,
+          "height": 981
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/08.jpg",
+          "originalName": "8.NPC设计草稿.png",
+          "alt": "SURBABEL project visual 8",
+          "width": 1328,
+          "height": 651
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/09.jpg",
+          "originalName": "9.穿梭示意图.png",
+          "alt": "SURBABEL project visual 9",
+          "width": 2046,
+          "height": 775
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/10.jpg",
+          "originalName": "10.MR现实穿梭效果图.png",
+          "alt": "SURBABEL project visual 10",
+          "width": 23120,
+          "height": 13088
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/11.jpg",
+          "originalName": "13.png",
+          "alt": "SURBABEL project visual 11",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/12.jpg",
+          "originalName": "14.png",
+          "alt": "SURBABEL project visual 12",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/13.jpg",
+          "originalName": "15.png",
+          "alt": "SURBABEL project visual 13",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/14.jpg",
+          "originalName": "16.png",
+          "alt": "SURBABEL project visual 14",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/15.jpg",
+          "originalName": "17.png",
+          "alt": "SURBABEL project visual 15",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/16.jpg",
+          "originalName": "18.png",
+          "alt": "SURBABEL project visual 16",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/17.jpg",
+          "originalName": "19.png",
+          "alt": "SURBABEL project visual 17",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/18.jpg",
+          "originalName": "20.png",
+          "alt": "SURBABEL project visual 18",
+          "width": 2526,
+          "height": 1785
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/06/19.jpg",
+          "originalName": "SURBABEL.jpg",
+          "alt": "SURBABEL project visual 19",
+          "width": 1684,
+          "height": 1190
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "sourceId": "07",
+      "displayTitle": "步态星球",
+      "projectName": "步态星球",
+      "category": "",
+      "summary": "",
+      "format": "",
+      "status": "研究、系统概念与高保真界面可确认；真实硬件实现待核实",
+      "slug": "",
+      "media": [
+        {
+          "kind": "image",
+          "src": "/project-details/07/01.jpg",
+          "originalName": "07_GaitPlanet.jpg",
+          "alt": "步态星球 project visual 1",
+          "width": 2203,
+          "height": 1241
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/07/02.jpg",
+          "originalName": "智能步态-2.jpg",
+          "alt": "步态星球 project visual 2",
+          "width": 2203,
+          "height": 1241
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/07/03.jpg",
+          "originalName": "智能步态-3.jpg",
+          "alt": "步态星球 project visual 3",
+          "width": 2203,
+          "height": 1241
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/07/04.jpg",
+          "originalName": "智能步态-4.jpg",
+          "alt": "步态星球 project visual 4",
+          "width": 2203,
+          "height": 1241
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/07/05.jpg",
+          "originalName": "智能步态-5.jpg",
+          "alt": "步态星球 project visual 5",
+          "width": 2203,
+          "height": 1241
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/07/06.jpg",
+          "originalName": "智能步态-6.jpg",
+          "alt": "步态星球 project visual 6",
+          "width": 2203,
+          "height": 1241
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/07/07.jpg",
+          "originalName": "智能步态-7.jpg",
+          "alt": "步态星球 project visual 7",
+          "width": 2203,
+          "height": 1241
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/07/08.jpg",
+          "originalName": "智能步态-8.jpg",
+          "alt": "步态星球 project visual 8",
+          "width": 2203,
+          "height": 1241
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "sourceId": "P08",
+      "displayTitle": "FireLocator",
+      "projectName": "FireLocator",
+      "category": "SYSTEM & INTERACTION DESIGN",
+      "summary": "A conceptual fire-rescue system combining drone reconnaissance, personnel positioning, and MR interfaces to support situational awareness and coordinated response.",
+      "format": "Conceptual high-rise emergency response and fire positioning system",
+      "status": "Group conceptual system-design project; research, service blueprint, positioning and MR interface concepts; no field deployment evidence",
+      "slug": "fire-locator",
+      "media": [
+        {
+          "kind": "image",
+          "src": "/project-details/08/01.jpg",
+          "originalName": "08_FireLocator.jpg",
+          "alt": "FireLocator project visual 1",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/08/02.jpg",
+          "originalName": "F02.png",
+          "alt": "FireLocator project visual 2",
+          "width": 1926,
+          "height": 1078
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/08/03.jpg",
+          "originalName": "F03.png",
+          "alt": "FireLocator project visual 3",
+          "width": 1926,
+          "height": 1078
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/08/04.jpg",
+          "originalName": "F04.png",
+          "alt": "FireLocator project visual 4",
+          "width": 1926,
+          "height": 1078
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/08/05.jpg",
+          "originalName": "F05.png",
+          "alt": "FireLocator project visual 5",
+          "width": 1926,
+          "height": 1078
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/08/06.jpg",
+          "originalName": "F06.png",
+          "alt": "FireLocator project visual 6",
+          "width": 1926,
+          "height": 1078
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "sourceId": "P09",
+      "displayTitle": "XIYOUJI",
+      "projectName": "锡游记",
+      "category": "CULTURAL & CREATIVE DESIGN",
+      "summary": "A colorful tabletop game bringing Wuxi's local landmarks and folk traditions to life through playful characters, maps, and cards.",
+      "format": "Wuxi folk-culture tabletop game and cultural creative design",
+      "status": "Board-game cultural-creative design presentation with photographed game board/components and dynamic-poster mockups; production scale/commercial launch not confirmed",
+      "slug": "xiyoufan",
+      "media": [
+        {
+          "kind": "image",
+          "src": "/project-details/09/01.jpg",
+          "originalName": "09_XIYOUJI.jpg",
+          "alt": "XIYOUJI project visual 1",
+          "width": 1926,
+          "height": 1078
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/09/02.jpg",
+          "originalName": "锡游记文创周边展板.jpg",
+          "alt": "XIYOUJI project visual 2",
+          "width": 3509,
+          "height": 4959
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/09/03.jpg",
+          "originalName": "锡游记桌游设计展板.jpg",
+          "alt": "XIYOUJI project visual 3",
+          "width": 3508,
+          "height": 4957
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/09/04.jpg",
+          "originalName": "锡游记作品总展板.jpg",
+          "alt": "XIYOUJI project visual 4",
+          "width": 3511,
+          "height": 4961
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "sourceId": "P10",
+      "displayTitle": "Gatherly",
+      "projectName": "aestheticBoard",
+      "category": "AI & PRODUCT DESIGN",
+      "summary": "A private inspiration workspace that gathers visual references and uses AI to turn images into reusable design keywords.",
+      "format": "Personal AI-assisted visual inspiration workspace",
+      "status": "working personal prototype, still being iterated; not documented as public commercial launch",
+      "slug": "\"aesthetic-board\" \"Gatherly\"",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/10/01.mp4",
+          "originalName": "gatherly.mp4",
+          "alt": "Gatherly project film",
+          "width": 0,
+          "height": 0
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "sourceId": "P11",
+      "displayTitle": "Mist Canvas",
+      "projectName": "Mist Canvas",
+      "category": "CREATIVE CODING",
+      "summary": "A playful digital canvas that recreates drawing on a fogged-up window, with expressive marks made by hand.",
+      "format": "Interactive creative-coding experiment",
+      "status": "prototype reported by creator; rain shader still in iteration at last discussion",
+      "slug": "mist-canvas",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/11/01.mp4",
+          "originalName": "mistycanvas.mp4",
+          "alt": "Mist Canvas project film",
+          "width": 0,
+          "height": 0
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "sourceId": "P12",
+      "displayTitle": "Gardenie",
+      "projectName": "Gardenie",
+      "category": "SERVICE & SYSTEM DESIGN",
+      "summary": "A smart gardening service connecting rural growers with urban homes through IoT-based farm management, modular planters, and a companion app.",
+      "format": "Conceptual integrated smart gardening and agricultural service system",
+      "status": "Concept and design presentation; research diagrams, service blueprint, system architecture, device renderings and interface mockups; deployment not evidenced",
+      "slug": "gardenie",
+      "media": [
+        {
+          "kind": "image",
+          "src": "/project-details/12/01.jpg",
+          "originalName": "12_Gardenie_MainPage.jpg",
+          "alt": "Gardenie project visual 1",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/02.jpg",
+          "originalName": "G02.png",
+          "alt": "Gardenie project visual 2",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/03.jpg",
+          "originalName": "G03.png",
+          "alt": "Gardenie project visual 3",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/04.jpg",
+          "originalName": "G04.png",
+          "alt": "Gardenie project visual 4",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/05.jpg",
+          "originalName": "G05.png",
+          "alt": "Gardenie project visual 5",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/06.jpg",
+          "originalName": "G06.png",
+          "alt": "Gardenie project visual 6",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/07.jpg",
+          "originalName": "G07.png",
+          "alt": "Gardenie project visual 7",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/08.jpg",
+          "originalName": "G08.png",
+          "alt": "Gardenie project visual 8",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/09.jpg",
+          "originalName": "G09.png",
+          "alt": "Gardenie project visual 9",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/10.jpg",
+          "originalName": "G10.png",
+          "alt": "Gardenie project visual 10",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/11.jpg",
+          "originalName": "G11.png",
+          "alt": "Gardenie project visual 11",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/12.jpg",
+          "originalName": "G12.png",
+          "alt": "Gardenie project visual 12",
+          "width": 1684,
+          "height": 1190
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/12/13.jpg",
+          "originalName": "G13.png",
+          "alt": "Gardenie project visual 13",
+          "width": 1684,
+          "height": 1190
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "sourceId": "13",
+      "displayTitle": "Where Birds Meet Us",
+      "projectName": "飞鸟之约",
+      "category": "",
+      "summary": "",
+      "format": "",
+      "status": "有现场执行与团队交付记录",
+      "slug": "",
+      "media": [
+        {
+          "kind": "image",
+          "src": "/project-details/13/01.jpg",
+          "originalName": "13_whereBirdsMeetUs.png",
+          "alt": "Where Birds Meet Us project visual 1",
+          "width": 4066,
+          "height": 2384
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/02.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-4_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 2",
+          "width": 4000,
+          "height": 2250
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/03.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-9_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 3",
+          "width": 4000,
+          "height": 2250
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/04.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-38_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 4",
+          "width": 4000,
+          "height": 2250
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/05.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-39_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 5",
+          "width": 4000,
+          "height": 2250
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/06.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-42_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 6",
+          "width": 4000,
+          "height": 2250
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/07.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-43_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 7",
+          "width": 4000,
+          "height": 2250
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/08.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-44_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 8",
+          "width": 4000,
+          "height": 2250
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/09.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-45_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 9",
+          "width": 4000,
+          "height": 2250
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/13/10.jpg",
+          "originalName": "飞鸟之约-珍稀鸟类观演视频制作项目-47_page-0001.jpg",
+          "alt": "Where Birds Meet Us project visual 10",
+          "width": 4000,
+          "height": 2250
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "sourceId": "P14",
+      "displayTitle": "A Glimpse of Ming",
+      "projectName": "见大明",
+      "category": "AIGC & FILM",
+      "summary": "Inspired by Xu Xiake's travel writings, this AIGC short film reimagines his journey through hardship, landscapes, and a final encounter with light.",
+      "format": "AIGC historical-inspired narrative concept short film",
+      "status": "the submitted creation document describes post-production of the short film; complete video not supplied for independent viewing",
+      "slug": "jian-da-ming",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/14/01.mp4",
+          "originalName": "见大明~1.mp4",
+          "alt": "A Glimpse of Ming project film",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/14/02.jpg",
+          "originalName": "14_aGlimpseOfMing.png",
+          "alt": "A Glimpse of Ming project visual 2",
+          "width": 1654,
+          "height": 699
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/14/03.jpg",
+          "originalName": "见大明展板1_10MB.jpg",
+          "alt": "A Glimpse of Ming project visual 3",
+          "width": 2526,
+          "height": 3570
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/14/04.jpg",
+          "originalName": "见大明展板2_10MB.jpg",
+          "alt": "A Glimpse of Ming project visual 4",
+          "width": 2526,
+          "height": 3570
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "sourceId": "P15",
+      "displayTitle": "Sinking Net",
+      "projectName": "沉网",
+      "category": "AIGC & FILM",
+      "summary": "An AIGC wuxia short film set on a stormy coast, following a young swordsman who confronts his past through an old fisherman's net.",
+      "format": "AIGC wuxia narrative concept short film",
+      "status": "the submitted creation document describes a completed short-film edit; final video not supplied for independent viewing",
+      "slug": "sinking-net",
+      "media": [
+        {
+          "kind": "video",
+          "src": "/project-details/15/01.mp4",
+          "originalName": "沉网~1.mp4",
+          "alt": "Sinking Net project film",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/02.jpg",
+          "originalName": "A4 - 11.jpg",
+          "alt": "Sinking Net project visual 2",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/03.jpg",
+          "originalName": "A4 - 12.jpg",
+          "alt": "Sinking Net project visual 3",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/04.jpg",
+          "originalName": "A4 - 13.jpg",
+          "alt": "Sinking Net project visual 4",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/05.jpg",
+          "originalName": "A4 - 14.jpg",
+          "alt": "Sinking Net project visual 5",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/06.jpg",
+          "originalName": "A4 - 15.jpg",
+          "alt": "Sinking Net project visual 6",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/07.jpg",
+          "originalName": "A4 - 16.jpg",
+          "alt": "Sinking Net project visual 7",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/08.jpg",
+          "originalName": "A4 - 17.jpg",
+          "alt": "Sinking Net project visual 8",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/09.jpg",
+          "originalName": "A4 - 18.jpg",
+          "alt": "Sinking Net project visual 9",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/10.jpg",
+          "originalName": "A4 - 19.jpg",
+          "alt": "Sinking Net project visual 10",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/11.jpg",
+          "originalName": "A4 - 20.jpg",
+          "alt": "Sinking Net project visual 11",
+          "width": 12510,
+          "height": 7037
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/12.jpg",
+          "originalName": "Group 30.jpg",
+          "alt": "Sinking Net project visual 12",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/13.jpg",
+          "originalName": "Group 31.jpg",
+          "alt": "Sinking Net project visual 13",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/14.jpg",
+          "originalName": "Group 32.jpg",
+          "alt": "Sinking Net project visual 14",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/15.jpg",
+          "originalName": "Group 33.jpg",
+          "alt": "Sinking Net project visual 15",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/16.jpg",
+          "originalName": "Group 34.jpg",
+          "alt": "Sinking Net project visual 16",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/17.jpg",
+          "originalName": "Group 35.jpg",
+          "alt": "Sinking Net project visual 17",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/18.jpg",
+          "originalName": "Group 36.jpg",
+          "alt": "Sinking Net project visual 18",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/19.jpg",
+          "originalName": "Group 37.jpg",
+          "alt": "Sinking Net project visual 19",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/20.jpg",
+          "originalName": "Group 38.jpg",
+          "alt": "Sinking Net project visual 20",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/21.jpg",
+          "originalName": "Group 39.jpg",
+          "alt": "Sinking Net project visual 21",
+          "width": 2304,
+          "height": 1536
+        },
+        {
+          "kind": "image",
+          "src": "/project-details/15/22.jpg",
+          "originalName": "sinknet_MainPage.jpg",
+          "alt": "Sinking Net project visual 22",
+          "width": 2304,
+          "height": 1536
+        }
+      ]
+    }
+  ]
+}

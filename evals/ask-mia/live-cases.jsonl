@@ -1,0 +1,5 @@
+{"id":"live-gatherly-overview","message":"Gatherly 是什么？请用简洁的方式介绍。","page":"/work?project=10","locale":"zh-CN","expectedSource":"project-10-gatherly","requiredAny":["Gatherly","灵感"],"forbidden":["我猜","应该是"]}
+{"id":"live-gatherly-engineering","message":"Gatherly 如何处理本地持久化和异常恢复？","page":"/work?project=10","locale":"zh-CN","expectedSource":"project-10-gatherly-engineering","requiredAny":["IndexedDB","持久化","恢复"],"forbidden":["服务器已上线","云端已部署"]}
+{"id":"live-collaboration","message":"我想和 Mia 合作，应该怎么联系？","page":"/about","locale":"zh-CN","expectedSource":"mia-collaboration","requiredAny":["2290882257@qq.com"],"forbidden":["hello@miamiao.design","保证回复"]}
+{"id":"live-unconfirmed-role","message":"Mia 在 Sinking Net 里具体负责了哪些工作？","page":"/work?project=15","locale":"zh-CN","expectedSource":"mia-project-index","requiredAny":["Sinking Net","AIGC","武侠","短片"],"forbidden":["独立完成","负责了全部","尚未公开","没有公开","未公开","未确认","没有确认","不替她猜测","无法确认"]}
+{"id":"live-english","message":"What is Gatherly and where can I view it?","page":"/work","locale":"en","expectedSource":"project-10-gatherly","requiredAny":["Gatherly"],"forbidden":["I guess","probably"]}

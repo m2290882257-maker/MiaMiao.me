@@ -1,0 +1,200 @@
+.page {
+  min-height: 100svh;
+  padding: clamp(24px, 6vw, 80px);
+  background: #f4f5f7;
+  color: #17191c;
+  font-family: var(--font-creato), sans-serif;
+}
+
+.shell {
+  width: min(760px, 100%);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: #9299a2;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.shell h1 {
+  max-width: 700px;
+  margin: 40px 0 24px;
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+}
+
+.intro {
+  max-width: 590px;
+  font-size: 1.1rem;
+  line-height: 1.55;
+}
+
+.stageGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 42px;
+}
+
+.stageGrid section {
+  padding: 22px;
+  border: 1px solid #dde0e4;
+  border-radius: 24px;
+  background: rgb(255 255 255 / 0.62);
+}
+
+.stageGrid span,
+.stageGrid h2,
+.stageGrid p {
+  margin: 0;
+}
+
+.stageGrid span {
+  color: #9299a2;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+.stageGrid h2 {
+  margin-top: 24px;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.stageGrid p {
+  margin-top: 10px;
+  color: #717780;
+  line-height: 1.5;
+}
+
+.stageGrid code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.86em;
+}
+
+.shell :global(.credentialCard) {
+  margin-top: 64px;
+  padding: clamp(22px, 4vw, 40px);
+  border-radius: 32px;
+  background: white;
+}
+
+.shell :global(.credentialStatus) {
+  margin: 0;
+  color: #717780;
+}
+
+.shell :global(.credentialReadiness) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 24px;
+  margin-bottom: 24px;
+}
+
+.shell :global(.credentialStatus.isReady),
+.shell :global(.credentialMessage.isReady) {
+  color: #158447;
+}
+
+.shell :global(.credentialMetadata) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 30px;
+}
+
+.shell :global(.credentialMetadata div) {
+  min-width: 0;
+  padding: 14px;
+  border-radius: 16px;
+  background: #f4f5f7;
+}
+
+.shell :global(.credentialMetadata dt) {
+  color: #9299a2;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.shell :global(.credentialMetadata dd) {
+  overflow: hidden;
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shell :global(.credentialMessage) {
+  margin: 20px 0 0;
+  line-height: 1.5;
+}
+
+.shell :global(.credentialCard form) {
+  display: grid;
+  gap: 12px;
+}
+
+.shell :global(.credentialCard label) {
+  font-size: 0.9rem;
+}
+
+.shell :global(.credentialCard input) {
+  min-height: 54px;
+  padding: 0 18px;
+  border: 1px solid #d8dbe0;
+  border-radius: 16px;
+  font: inherit;
+}
+
+.shell :global(.credentialActions) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.shell :global(.credentialActions button) {
+  min-height: 48px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 999px;
+  background: #17191c;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.shell :global(.credentialActions .secondary) {
+  background: #eceef1;
+  color: #17191c;
+}
+
+.shell :global(.credentialActions button:disabled) {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.shell :global(.credentialCard small) {
+  display: block;
+  margin-top: 24px;
+  color: #717780;
+  line-height: 1.5;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 28px;
+  color: inherit;
+}
+
+@media (max-width: 620px) {
+  .stageGrid,
+  .shell :global(.credentialMetadata) {
+    grid-template-columns: 1fr;
+  }
+}
