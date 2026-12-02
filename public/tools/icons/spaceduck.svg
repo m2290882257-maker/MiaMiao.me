@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="SpaceDuck">
+  <rect width="128" height="128" rx="28" fill="#171717"/>
+  <path fill="#ffd65a" d="M36 67c0-20 12-35 29-35 15 0 27 10 30 25l14 6-14 7c-2 17-14 27-31 27-17 0-28-11-28-30Z"/>
+  <circle cx="71" cy="53" r="5" fill="#171717"/>
+  <path d="M47 79c8 7 20 8 30 2" fill="none" stroke="#171717" stroke-width="6" stroke-linecap="round"/>
+</svg>

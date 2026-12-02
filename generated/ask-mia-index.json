@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 2,
+  "knowledgeVersion": "2026-12-02.3",
+  "generatedAt": "2026-12-02T12:13:11.997Z",
+  "documents": [
+    {
+      "id": "mia-public-profile",
+      "title": "Mia Miao — Public Profile",
+      "documentType": "profile",
+      "sourcePriority": 300,
+      "locale": "en",
+      "routes": [
+        "/about",
+        "/"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/profile.md"
+    },
+    {
+      "id": "mia-collaboration",
+      "title": "Collaboration and Contact",
+      "documentType": "collaboration",
+      "sourcePriority": 300,
+      "locale": "en",
+      "routes": [
+        "/about",
+        "/work"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/collaboration.md"
+    },
+    {
+      "id": "mia-site-map",
+      "title": "Website Map",
+      "documentType": "navigation",
+      "sourcePriority": 300,
+      "locale": "en",
+      "routes": [
+        "/"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/site-map.md"
+    },
+    {
+      "id": "mia-current-site-content",
+      "title": "Current Public Website Content",
+      "documentType": "site-summary",
+      "sourcePriority": 100,
+      "locale": "en",
+      "routes": [
+        "/",
+        "/work",
+        "/about",
+        "/awards",
+        "/travel",
+        "/photos",
+        "/tools"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/current-site-content.md"
+    },
+    {
+      "id": "mia-project-index",
+      "title": "Work Project Index",
+      "documentType": "project-index",
+      "sourcePriority": 320,
+      "locale": "en",
+      "routes": [
+        "/work"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/projects/project-index.md"
+    },
+    {
+      "id": "project-10-gatherly",
+      "title": "Gatherly",
+      "documentType": "project",
+      "sourcePriority": 500,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=10"
+      ],
+      "aliases": [
+        "Gatherly",
+        "AestheticBoard",
+        "审美白板",
+        "灵感白板"
+      ],
+      "sourcePath": "knowledge/public/projects/10-gatherly/10-gatherly.md"
+    },
+    {
+      "id": "project-10-gatherly-engineering",
+      "title": "Gatherly 工程实践档案",
+      "documentType": "project-evidence",
+      "sourcePriority": 480,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=10"
+      ],
+      "aliases": [
+        "Gatherly engineering",
+        "Gatherly 工程案例",
+        "Durable Media",
+        "Codex 协作开发"
+      ],
+      "sourcePath": "knowledge/public/projects/10-gatherly/gatherly-engineering-cases.md"
+    },
+    {
+      "id": "project-14-a-glimpse-of-ming",
+      "title": "A Glimpse of Ming｜见大明",
+      "documentType": "project",
+      "sourcePriority": 360,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=14"
+      ],
+      "aliases": [
+        "A Glimpse of Ming",
+        "见大明",
+        "徐霞客",
+        "AIGC短片",
+        "项目14",
+        "14号作品"
+      ],
+      "sourcePath": "knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/14-a-glimpse-of-ming.md"
+    },
+    {
+      "id": "project-14-a-glimpse-of-ming-practice",
+      "title": "见大明 AIGC 创作实践案例",
+      "documentType": "project-practice",
+      "sourcePriority": 350,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=14"
+      ],
+      "aliases": [
+        "A Glimpse of Ming",
+        "见大明",
+        "徐霞客",
+        "AIGC实践",
+        "角色一致性",
+        "项目14"
+      ],
+      "sourcePath": "knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/aigc-practice-cases.md"
+    }
+  ],
+  "assets": [
+    {
+      "id": "project-10-gatherly-visual-evidence:aesthetic-archive.html",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/aesthetic-archive.html",
+      "mimeType": "text/html",
+      "bytes": 922555,
+      "sha256": "35d69b38aaa0db5e9841331355ae6ff3f50a89c65b8e219fef02ae034daa1df2",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:engineering-cases.html",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/engineering-cases.html",
+      "mimeType": "text/html",
+      "bytes": 968983,
+      "sha256": "59e4d2e7f476b827f0eba554acfa0f9ff2356cc18f9b7ffd3958ad424c637889",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:01-capture-comparison.svg",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/01-capture-comparison.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 3590,
+      "sha256": "36dc05b3ca36d8adf3c13348263cf02f0fa905e2cd67db2f10b7e792ea0dbc04",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:01b-capture-lifecycle.svg",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/01b-capture-lifecycle.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 3038,
+      "sha256": "e5d0aebb1eb23397dff72d63893029c4dffdfcd8a7110e4214e828b17907f65e",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:02-persistence.svg",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/02-persistence.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 3445,
+      "sha256": "eb591a0d777a207dc07ae12ab4a233bccfa3d43f8cf1be8517096de75cce7770",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:03-ai-review.svg",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/03-ai-review.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 5141,
+      "sha256": "245da3f73e1d05f4c739b46ebbea5654b5d060595d499e82e3ab51ff369487fc",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:04-canvas-performance.svg",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/04-canvas-performance.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 7166,
+      "sha256": "416284f51c43c8709aed03744f1890edeb39ae3a8d63faa6fa980fc476fe1984",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:05-development-governance.svg",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/05-development-governance.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 4490,
+      "sha256": "6e6f5a8fa8e063cfc981c02809794e67b0e6e5ea3f784877adee7dfd0dc89e5f",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:06-aesthetic-structure.svg",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/06-aesthetic-structure.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 2546,
+      "sha256": "0e47f543a81700b1b233a5f2a1546a7ba0ee3a0123619bab3bce6b0a8907e8b0",
+      "indexedForModel": false
+    },
+    {
+      "id": "project-10-gatherly-visual-evidence:07-aesthetic-to-product.svg",
+      "collectionId": "project-10-gatherly-visual-evidence",
+      "route": "/work?project=10",
+      "sourcePath": "knowledge/public/projects/10-gatherly/07-aesthetic-to-product.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 4008,
+      "sha256": "550e71d133d94e7823552d179747134d950053001c76dedf90947793bbeb75f2",
+      "indexedForModel": false
+    }
+  ],
+  "chunks": [
+    {
+      "id": "mia-public-profile#1",
+      "documentId": "mia-public-profile",
+      "documentType": "profile",
+      "sourcePriority": 300,
+      "title": "Mia Miao — Public Profile",
+      "locale": "en",
+      "route": "/about",
+      "routes": [
+        "/about",
+        "/"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/profile.md",
+      "text": "# Mia Miao\n\nMia Miao is a designer and creative technologist based in Shanghai, China.\n\nShe designs and builds digital experiences across product, visual systems and creative technology. Her practice moves from research and strategy through interaction, motion and implementation. She works between disciplines, turning complex ideas into clear, characterful systems that people can understand and use.\n\nHer current focus includes independent projects, cultural storytelling and creative code. Away from the screen, she collects observations through travel and photography.\n\n## Public contact\n\n- Email: `2290882257@qq.com`\n- Location: Shanghai, China\n\n## Answering note\n\nUse this profile to introduce Mia's practice, current focus, location and contact route. Project-specific answers should use the corresponding project source."
+    },
+    {
+      "id": "mia-collaboration#1",
+      "documentId": "mia-collaboration",
+      "documentType": "collaboration",
+      "sourcePriority": 300,
+      "title": "Collaboration and Contact",
+      "locale": "en",
+      "route": "/about",
+      "routes": [
+        "/about",
+        "/work"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/collaboration.md",
+      "text": "# Collaboration\n\nFor collaboration or project enquiries, direct visitors to:\n\n`2290882257@qq.com`\n\nAsk Mia AI may briefly describe Mia's public practice areas, but must not promise availability, pricing, delivery dates, scope, response time or willingness to accept a project.\n\nRecommended reply:\n\n> 如果你想聊合作，可以直接发邮件到 2290882257@qq.com，并简单介绍项目背景、时间和希望一起解决的问题。"
+    },
+    {
+      "id": "mia-site-map#1",
+      "documentId": "mia-site-map",
+      "documentType": "navigation",
+      "sourcePriority": 300,
+      "title": "Website Map",
+      "locale": "en",
+      "route": "/",
+      "routes": [
+        "/"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/site-map.md",
+      "text": "# Website map\n\n- `/` — Home: introduction, selected work and life photographs.\n- `/work` — Work: the full fifteen-project archive and in-page project details.\n- `/about` — About: public bio, practice and reports.\n- `/awards` — Awards: public award certificates and structured award information.\n- `/travel` — Travel: upcoming and visited places.\n- `/photos` — Photos: visual notebook and photo archive.\n- `/tools` — Tools: software used for creativity, coding, AI, browsers and management.\n\nProject details remain part of the website rather than separate external sites. Current deep links use `/work?project={number}`."
+    },
+    {
+      "id": "mia-current-site-content#1",
+      "documentId": "mia-current-site-content",
+      "documentType": "site-summary",
+      "sourcePriority": 100,
+      "title": "Current Public Website Content",
+      "locale": "en",
+      "route": "/",
+      "routes": [
+        "/",
+        "/work",
+        "/about",
+        "/awards",
+        "/travel",
+        "/photos",
+        "/tools"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/current-site-content.md",
+      "text": "# Current public website content\n\n## Home\n\nThe main introduction is “I craft digital experiences for humans.” The current selected projects are:\n\n- 10 — Gatherly\n- 14 — A Glimpse of Ming\n- 15 — Sinking Net\n- 13 — Where Birds Meet Us\n- 07 — Gait Planet\n- 06 — SURBABEL\n\nThe home photo section is a life record titled “Life, as I see it.”\n\n## Work\n\nThe Work page contains fifteen projects, numbered 15 to 01. The canonical names, categories and summaries are maintained in `projects/project-index.md` and the website source data.\n\n## About\n\nThe About page contains Mia's public bio, practice focus, personal observations and Reports. Only the text currently published on the page is considered confirmed.\n\n## Awards\n\nAwards certificates, competition names, award levels and dates shown on the Awards page are public. When exact award data is needed, the structured website source remains canonical until it is exported to a dedicated knowledge document.\n\n## Travel and Photos\n\nTravel destinations and photo captions already rendered on the website are public. Approximate travel dates must not be made more precise unless Mia confirms them."
+    },
+    {
+      "id": "mia-current-site-content#2",
+      "documentId": "mia-current-site-content",
+      "documentType": "site-summary",
+      "sourcePriority": 100,
+      "title": "Current Public Website Content",
+      "locale": "en",
+      "route": "/",
+      "routes": [
+        "/",
+        "/work",
+        "/about",
+        "/awards",
+        "/travel",
+        "/photos",
+        "/tools"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/current-site-content.md",
+      "text": "## Tools\n\nThe Tools page groups publicly listed tools under Used often, Creativity, Coding, Artificial intelligence, Browsers, Management and Other. Being listed means Mia publicly includes the tool in her directory; it does not by itself prove a proficiency level, certification or use on a specific project.\n\n## Answering focus\n\nAsk Mia AI should lead with the most relevant public project facts and guide visitors to the corresponding work page when they want to explore further."
+    },
+    {
+      "id": "mia-project-index#1",
+      "documentId": "mia-project-index",
+      "documentType": "project-index",
+      "sourcePriority": 320,
+      "title": "Work Project Index",
+      "locale": "en",
+      "route": "/work",
+      "routes": [
+        "/work"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/projects/project-index.md",
+      "text": "# Project index"
+    },
+    {
+      "id": "mia-project-index#2",
+      "documentId": "mia-project-index",
+      "documentType": "project-index",
+      "sourcePriority": 320,
+      "title": "Work Project Index",
+      "locale": "en",
+      "route": "/work",
+      "routes": [
+        "/work"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/projects/project-index.md",
+      "text": "| No. | Project | Category | Public summary | Route |\n| --- | --- | --- | --- | --- |\n| 15 | Sinking Net | AIGC & Film | An AIGC wuxia short film set on a stormy coast, following a young swordsman who confronts his past through an old fisherman's net. | `/work?project=15` |\n| 14 | A Glimpse of Ming | AIGC & Film | Inspired by Xu Xiake's travel writings, this AIGC short film reimagines his journey through hardship, landscapes, and a final encounter with light. | `/work?project=14` |\n| 13 | Where Birds Meet Us | Spatial Experience | A site-specific 3D media experience blending bird habitats with sculptural pathways and architectural screens, inviting visitors into the world of birds. | `/work?project=13` |\n| 12 | Gardenie | Service & System Design | A smart gardening service connecting rural growers with urban homes through IoT-based farm management, modular planters, and a companion app. | `/work?project=12` |\n| 11 | Mist Canvas | Creative Coding | A playful digital canvas that recreates drawing on a fogged-up window, with expressive marks made by hand. | `/work?project=11` |\n| 10 | Gatherly | AI & Product Design | A private inspiration workspace that gathers visual references and uses AI to turn images into reusable design keywords. | `/work?project=10` |\n| 09 | XIYOUJI | Cultural & Creative Design | A colorful tabletop game bringing Wuxi's local landmarks and folk traditions to life through playful characters, maps, and cards. | `/work?project=09` |\n| 08 | FireLocator | System & Interaction Design | A conceptual fire-rescue system combining drone reconnaissance, personnel positioning, and MR interfaces to support situational awareness and coordinated response. | `/work?project=08` |\n| 07 | Gait Planet | Product & System Design | A smart footwear and companion-app concept combining pressure sensing, gait feedback, and guided exercises to help users better understand their walking patterns. | `/work?project=07` |\n| 06 | SURBABEL | Game Design | A sci-fi narrative game exploring civilization and survival through rhythm-based resonance, interwoven worlds, and player choice. | `/work?project=06` |\n| 05 | Where We Belong | Stop-Motion Animation | A stop-motion story about a traveler and a boy who waits in an abandoned village, asking what it means to call a place home. | `/work?project=05` |\n| 04 | Car Chase | 3D & Motion Design | A rainy-night car-chase animation exploring vehicle rigging, camera choreography, and cinematic atmosphere through materials and lighting. | `/work?project=04` |\n| 03 | The Last Dance | Motion Design | A particle-based moving image tracing the Chinese white dolphin's life cycle, visualizing the effects of water pollution to raise awareness of marine conservation. | `/work?project=03` |\n| 02 | Canalways | Digital Product Design | An AI-powered Grand Canal travel app concept connecting cultural collections, guided exploration, and personalized trip planning in one experience. | `/work?project=02` |\n| 01 | Paprika · Dream Kaleidoscope | Object & Mixed Media | A kaleidoscope inspired by Paprika, combining a handcrafted reflective object with TouchDesigner visuals to evoke shifting dreamscapes. | `/work?project=01` |"
+    },
+    {
+      "id": "mia-project-index#3",
+      "documentId": "mia-project-index",
+      "documentType": "project-index",
+      "sourcePriority": 320,
+      "title": "Work Project Index",
+      "locale": "en",
+      "route": "/work",
+      "routes": [
+        "/work"
+      ],
+      "aliases": [],
+      "sourcePath": "knowledge/public/projects/project-index.md",
+      "text": "## Important limitation\n\nThe index confirms names, display numbers, categories and public summaries only. It does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status."
+    },
+    {
+      "id": "project-10-gatherly#1",
+      "documentId": "project-10-gatherly",
+      "documentType": "project",
+      "sourcePriority": 500,
+      "title": "Gatherly",
+      "locale": "zh-CN",
+      "route": "/work?project=10",
+      "routes": [
+        "/work?project=10"
+      ],
+      "aliases": [
+        "Gatherly",
+        "AestheticBoard",
+        "审美白板",
+        "灵感白板"
+      ],
+      "sourcePath": "knowledge/public/projects/10-gatherly/10-gatherly.md",
+      "text": "# Gatherly\n\n- 编号：10\n- Canonical name：Gatherly\n- 别名：AestheticBoard、审美白板、灵感白板\n- 性质：个人 AI 应用开发实践\n- 更新日期：2026-12-02\n- 状态：confirmed；本轮已授权公开产品、技术、个人贡献及思考方式\n\n## 背景与目标\n\nGatherly 是 Mia 私人灵感库构想的基础层，服务于 Vibe Coding 的视觉语言表达与日常灵感管理。需求来自真实创作过程中发现的问题和提效机会。Mia 通过与 AI 讨论逐步明确需求、产品范围和交互逻辑。\n\n## Mia 的角色\n\nMia 主导需求发现、产品规划、交互与视觉设计，负责优先级、技术方案的最终取舍、主要人工 QA 和验收。她通过 Pinterest 收藏研究个人审美与安全感来源，并将发现用于视觉和交互设计。Codex 主要承担技术方案设计与实现、代码开发、自动检查、修复和工程文档同步。Mia 希望继续深入理解选型、开发及测试方法。\n\n## 产品与交付\n\n当前为 Mia 日常使用的 Windows Electron 应用。核心方向为 capture-first、temporal、spatial、local-first。已实现 Day Canvas 平移缩放、素材采集、对象空间关系、Quick Note、关键词候选审阅、时间导航、本地搜索、导入导出、备份恢复及小窗口采集。\n\n## 技术实现\n\n- HTML/CSS/JavaScript、Node.js、Electron、SQLite；Renderer 经 Preload 白名单 IPC 调用 Main，主进程集中管理媒体、持久化、网络和 AI。\n- JSON 快照为权威画布状态；SQLite 为结构化投影、搜索及恢复镜像；文件系统保存媒体。采用 typed mutation、revision ACK、原子写入、retry queue、WAL 与恢复机制。SQLite 搜索使用 LIKE。\n- Durable Media：magic bytes 校验、SHA-256 去重、original/working/thumbnail 分层、采集生命周期及修复。工作图最长边 1440，缩略图 360。\n- Qwen3.7 Flash 连接器已实现，通过 DashScope OpenAI-compatible Chat Completions API 调用；默认 local-mock 为离线模拟。GPT-5.7 Luna 是禁用占位。Mia 于 2026-12-02 确认真实 Qwen 调用已成功，并已长期日常使用。\n- 外部 AI 默认关闭，显式授权后处理工作图及有限文本上下文；密钥保留在主进程并使用 safeStorage 加密。模型候选经过结构校验、去重与用户 Accept/Pin，持久化 ACK 后进入正式搜索索引。"
+    },
+    {
+      "id": "project-10-gatherly#2",
+      "documentId": "project-10-gatherly",
+      "documentType": "project",
+      "sourcePriority": 500,
+      "title": "Gatherly",
+      "locale": "zh-CN",
+      "route": "/work?project=10",
+      "routes": [
+        "/work?project=10"
+      ],
+      "aliases": [
+        "Gatherly",
+        "AestheticBoard",
+        "审美白板",
+        "灵感白板"
+      ],
+      "sourcePath": "knowledge/public/projects/10-gatherly/10-gatherly.md",
+      "text": "## 过程与贡献\n\nMia 通过与 AI 讨论澄清模糊需求，享受思维碰撞；同时关注与 Codex 开发、测试及纠错中形成的技术经验。项目以规格文档与可独立验收的 vertical slices 推进。设计工程规范引入 LOCKED / PROVISIONAL / OPEN / EXCLUDED，结合产品约束转译 Emil Kowalski Skills、Fluent 2、WCAG 与 MDN 的方法。高频画布操作保持即时，拖动 1:1 跟手，AI 异步反馈不阻塞画布。规范与实际验收记录分别管理。\n\n## Agent 回答边界\n\n可依据项目事实介绍 Mia 的产品定义、交互设计、人机协作与验收经验。准确描述 Codex 的工程执行贡献，并聚焦当前已经实现和正在使用的产品能力。\n\n## 确认记录\n\n- confirmed：Mia 本轮及上一轮明确确认的产品定位、个人职责、日常使用状态与协作经验；四份技术文档记录的实现事实；2026-12-02 确认真实 Qwen 调用成功及长期使用，并授权公开产品技术、个人认知和思考方式。\n- private：未明确指定；凭据、私人素材、账号身份细节及未经授权的仓库信息不进入公开稿。\n- 当前公开知识路径：`knowledge/public/projects/10-gatherly/10-gatherly.md`。\n\n## 证据底稿\n\n- 最终模型及API选型.md（2026-11-26）\n- 具体代码贡献与开发分工.md（2026-11-26）\n- 数据库与存储架构.md（2026-11-26）\n- 专业设计工程规范.md（v0.2）\n- Mia 在知识库访谈中的自述（2026-11-26、2026-12-02）"
+    },
+    {
+      "id": "project-10-gatherly-engineering#1",
+      "documentId": "project-10-gatherly-engineering",
+      "documentType": "project-evidence",
+      "sourcePriority": 480,
+      "title": "Gatherly 工程实践档案",
+      "locale": "zh-CN",
+      "route": "/work?project=10",
+      "routes": [
+        "/work?project=10"
+      ],
+      "aliases": [
+        "Gatherly engineering",
+        "Gatherly 工程案例",
+        "Durable Media",
+        "Codex 协作开发"
+      ],
+      "sourcePath": "knowledge/public/projects/10-gatherly/gatherly-engineering-cases.md",
+      "text": "# Gatherly 工程实践档案\n\n2026-12-02 访谈确认五类工程实践可以公开。以下内容聚焦已经形成的技术机制、产品判断和验收方法。\n\n## Case 01｜图片采集与数据可靠性\n关联能力：技术理解 · 产品可靠性 · 异常状态设计\n\n**核心问题：** 用户看到图片出现在画布上，怎样保证它真的被保存了？\n\n![图片采集与数据可靠性](./01-capture-comparison.svg)\n\n![图片采集与数据可靠性](./01b-capture-lifecycle.svg)\n\n**工程实现：** 建立统一的 Durable Media 管线，完成真实格式校验、SHA-256 去重、原图本地保存、工作图与缩略图生成。通过采集生命周期处理下载失败、中断恢复及对象级修复。QUEUED → RESOLVING → LOCALIZING → DURABLE；另有 FAILED 与 ABANDONED 状态。\n\n**面试价值：** 界面显示成功需要与真实数据保存结果对应。这个案例涉及状态机、异步任务、持久化、异常恢复。\n\n**实践重点：** 把界面中的“已经出现”与数据层的“已经持久保存”明确区分，并为失败、中断和修复设计可见状态。\n\n**证据：** 《数据库与存储架构》媒体存储、采集状态与恢复；《具体代码贡献与开发分工》Durable Media 管线。\n\n## Case 02｜自动保存、状态一致性与故障恢复\n关联能力：数据架构 · 技术取舍 · 产品风险判断\n\n**核心问题：** 频繁移动和缩放图片时，怎样兼顾交互流畅性与数据安全？\n\n![自动保存、状态一致性与故障恢复](./02-persistence.svg)\n\n**工程实现：** Renderer 先更新界面，再通过 typed mutation envelope 向 Main 提交结构化修改。主进程约 180 ms 合并写入、原子替换 JSON 快照、记录 mutation log，并维护失败重试队列及 SQLite 投影；返回 revision ACK。JSON 快照缺失可尝试从 SQLite 镜像恢复。JSON 成功而 SQLite 失败时，搜索投影可能短期滞后。\n\n**面试价值：** 适合讨论响应速度、可靠性、数据一致性、故障恢复、双写成本及技术债务。\n\n**实践重点：** 高频交互先保持响应，再用 revision ACK、重试队列和恢复镜像保证最终一致性。\n\n**证据：** 《数据库与存储架构》写入与恢复链路、一致性与故障语义。"
+    },
+    {
+      "id": "project-10-gatherly-engineering#2",
+      "documentId": "project-10-gatherly-engineering",
+      "documentType": "project-evidence",
+      "sourcePriority": 480,
+      "title": "Gatherly 工程实践档案",
+      "locale": "zh-CN",
+      "route": "/work?project=10",
+      "routes": [
+        "/work?project=10"
+      ],
+      "aliases": [
+        "Gatherly engineering",
+        "Gatherly 工程案例",
+        "Durable Media",
+        "Codex 协作开发"
+      ],
+      "sourcePath": "knowledge/public/projects/10-gatherly/gatherly-engineering-cases.md",
+      "text": "## Case 03｜AI 输出的可控性与用户决定权\n关联能力：AI 产品设计 · Human-in-the-loop · 模型能力判断\n\n**核心问题：** 怎样让模型生成的视觉关键词成为用户真正有用的审美知识？\n\n![AI 输出的可控性与用户决定权](./03-ai-review.svg)\n\n**工程实现：** Qwen3.7 Flash 经 DashScope API 执行视觉关键词任务。版本化 Prompt、JSON 输出契约、候选校验与去重、长度数量限制、置信度处理，以及 Accept / Pin / Dismiss 审阅共同约束输出。用户接受或固定并持久化后才进入正式搜索索引。外部 AI 默认关闭；失败局限于任务，基础白板继续可用。Mia 已确认真实调用成功并长期使用。\n\n**面试价值：** 将模型的不确定输出组织成可审核、可纠正、可检索的工作流，保留用户决定权。\n\n**实践重点：** 模型只生成候选，最终进入审美知识库的内容由用户审阅、接受或固定。\n\n**证据：** 《最终模型及API选型》请求与响应契约、失败处理、权限；Mia 2026-12-02 自述。\n\n## Case 04｜无限画布的交互性能与设计取舍\n关联能力：体验判断 · 性能意识 · 设计工程\n\n**核心问题：** 怎样让大量图片的灵感白板保持安静、流畅和可控？\n\n![无限画布的交互性能与设计取舍](./04-canvas-performance.svg)\n\n**工程实现：** 现有实现包含工作图、缩略图、图片解码队列、内存预算、轻量占位与 Large Day Overview。设计规范要求拖动 1:1 跟手、释放即落定，Pan / Zoom 保持即时；高频状态减少展示型动效，玻璃感限于悬浮系统操作。Sparse（3–5 张）、Working（15–25 张）、Dense（50+ 张）、Zoomed-out、Async 作为分层验证场景。\n\n**面试价值：** 设计规则延伸至输入可靠性、渲染成本和交互性能；专业 Skill 应结合产品语境转译。\n\n**实践重点：** 把性能与交互质量放在同一套验收里，用不同素材密度和缩放状态检查真实体验。\n\n**证据：** 《具体代码贡献与开发分工》画布交互；《专业设计工程规范》直接操控、性能及原型验证。"
+    },
+    {
+      "id": "project-10-gatherly-engineering#3",
+      "documentId": "project-10-gatherly-engineering",
+      "documentType": "project-evidence",
+      "sourcePriority": 480,
+      "title": "Gatherly 工程实践档案",
+      "locale": "zh-CN",
+      "route": "/work?project=10",
+      "routes": [
+        "/work?project=10"
+      ],
+      "aliases": [
+        "Gatherly engineering",
+        "Gatherly 工程案例",
+        "Durable Media",
+        "Codex 协作开发"
+      ],
+      "sourcePath": "knowledge/public/projects/10-gatherly/gatherly-engineering-cases.md",
+      "text": "## Case 05｜让 Codex 开发过程可控、可验收\n关联能力：AI 协作 · 工程管理 · 测试与验收\n\n**核心问题：** 复杂需求中，如何让 AI 编码工具稳定执行产品意图？\n\n![让 Codex 开发过程可控、可验收](./05-development-governance.svg)\n\n**工程实现：** 以 PRD 为产品事实来源，IA、Interaction Flow、Architecture 承接结构与规格。LOCKED / PROVISIONAL / OPEN / EXCLUDED 管理决策状态；vertical slices 推进独立验收；自动检查、恢复夹具、回归脚本及人工 QA 验证。设计审查使用 Before / After / Why 与 Block / Approve。Mia 负责产品取舍、优先级和最终验收，Codex 主要执行工程实现。\n\n**面试价值：** 体现规格驱动开发、范围治理、验收与回归意识。\n\n**实践重点：** 用明确的决策状态、垂直切片和回归验收，让 Codex 的工程执行持续对齐产品意图。\n\n**证据：** 《具体代码贡献与开发分工》开发分工；《专业设计工程规范》规则状态、开发审查与验收。"
+    },
+    {
+      "id": "project-14-a-glimpse-of-ming#1",
+      "documentId": "project-14-a-glimpse-of-ming",
+      "documentType": "project",
+      "sourcePriority": 360,
+      "title": "A Glimpse of Ming｜见大明",
+      "locale": "zh-CN",
+      "route": "/work?project=14",
+      "routes": [
+        "/work?project=14"
+      ],
+      "aliases": [
+        "A Glimpse of Ming",
+        "见大明",
+        "徐霞客",
+        "AIGC短片",
+        "项目14",
+        "14号作品"
+      ],
+      "sourcePath": "knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/14-a-glimpse-of-ming.md",
+      "text": "# A Glimpse of Ming｜见大明\n\n- 编号：14；英文名：A Glimpse of Ming（人工确认清单 P-14）\n- 类型：AIGC 剧情向概念短片\n- 视觉风格：东方美学 / 中式江湖 / 浪漫主义\n- Slogan：以一身风霜，丈量天下大明\n- 状态：confirmed；2026-12-02 经 Mia 确认，项目文字与五个实践 Case 允许公开\n- 来源：创作说明第1–11页、展板1及2\n\n## 背景与目标\n以《徐霞客游记》为蓝本，围绕“受难与奇观”展开。将22岁放弃科举的意气与52岁仍赴西南探索的执拗凝聚为精神性的角色形象。大明同时指向历史时代与天地之明。\n\n## 叙事与场景\n熄灯（剥离）：书房、油灯、典籍与出走；凿暗（淬炼）：江南、群山、冰雪、溶洞与攀爬；见明（神迹）：洞口与玉龙雪山的空间缝合。以身体行动、光影、色彩和空间尺度表现精神跨越。具体创作判断见 creative-rationale.md。\n\n## 工具与流程\nGemini Gem 与深度思考用于剧本和考据；Genspark、Nano Banana 生成视觉资产；Nano Banana Pro 局部重绘，Photoshop 精修；可灵、即梦作为主要视频引擎，豆包与 FuserAI 用于局部特写；Gemini 音乐分析、Suno 音乐生成；剪映剪辑混音，AI 与 Illustrator 参与书法标题设计。Mia 独立负责全流程，使用不同 AIGC 平台生成制作素材。\n\n## Mia 的角色与贡献\nMia 于2026年1月至2月左右独立创作本片，后用于参赛。她独立构思主题、剧本、角色、分镜与视觉表达，承担从构思、提示词设计、图像和视频生成、音乐音效到剪辑成片的所有环节。不同 AIGC 平台根据她的指令生成素材，由她筛选、调整和整合。核心灵感来自徐霞客及其冒险历程。\n\n## 交付与结果\n已完成成片，后用于参赛，并形成创作说明和两张展板。\n\n## Agent 问答\n\n### 见大明讲什么？\n这是一部以《徐霞客游记》为蓝本的 AIGC 剧情短片。作品通过出走、艰难攀爬和抵达雪山的过程，讲述行者的精神追求。\n\n### 作品有什么创作特点？\n它把地貌、身体动作和光影组织成一条情绪线。高潮将幽闭的西南溶洞与辽阔的玉龙雪山连接起来，以空间反差表现精神跨越。\n\n### 使用了哪些 AI？\n项目将语言模型、图像生成、图生视频和音乐生成结合起来，各环节以分镜脚本、关键帧和剪辑时间轴衔接。\n\n### Mia 具体负责什么？\n她独立负责从创意构思到最终成片的全部环节，以提示词、参考资产与分镜组织不同 AI 工具的生成任务。\n\n## 检索别名\n见大明；A Glimpse of Ming；徐霞客；AIGC短片；地理蒙太奇；东方浪漫主义；角色一致性；音画同步。\n\n## 关联\ncreative-rationale.md / aigc-practice-cases.md / reusable-methods.md / intake/review.md"
+    },
+    {
+      "id": "project-14-a-glimpse-of-ming#2",
+      "documentId": "project-14-a-glimpse-of-ming",
+      "documentType": "project",
+      "sourcePriority": 360,
+      "title": "A Glimpse of Ming｜见大明",
+      "locale": "zh-CN",
+      "route": "/work?project=14",
+      "routes": [
+        "/work?project=14"
+      ],
+      "aliases": [
+        "A Glimpse of Ming",
+        "见大明",
+        "徐霞客",
+        "AIGC短片",
+        "项目14",
+        "14号作品"
+      ],
+      "sourcePath": "knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/14-a-glimpse-of-ming.md",
+      "text": "## AI 应用能力\n五个实践案例已确认：结构化任务拆解、角色一致性、视频任务拆分与工具选择、Suno 分段音乐生成、人工参与的混合工作流。详见 aigc-practice-cases.md。模型评估体系是基于实践由 AI 协助整理的个人方法知识。\n\n## V0.3 原始过程证据\nGemini 原始19轮对话记录补充了 Mia 的创意方向、候选方案选择、三幕分镜细化、历史依据要求、片尾文案纠偏、音乐约束以及命名取舍。Turn 7 形成20个编号镜头的计划脚本，Turn 12 形成配乐蓝图。Turn 18 的本人输入明确记录 Genspark、Nano Banana、Photoshop、可灵、即梦、豆包、FuserAI、Suno、剪映。详见 [决策时间线](creative-decisions/decision-timeline.md)、[完整分镜](storyboard/master-storyboard.md) 与 [原始证据](source-records/gemini-original-conversation.md)（内部）。"
+    },
+    {
+      "id": "project-14-a-glimpse-of-ming-practice#1",
+      "documentId": "project-14-a-glimpse-of-ming-practice",
+      "documentType": "project-practice",
+      "sourcePriority": 350,
+      "title": "见大明 AIGC 创作实践案例",
+      "locale": "zh-CN",
+      "route": "/work?project=14",
+      "routes": [
+        "/work?project=14"
+      ],
+      "aliases": [
+        "A Glimpse of Ming",
+        "见大明",
+        "徐霞客",
+        "AIGC实践",
+        "角色一致性",
+        "项目14"
+      ],
+      "sourcePath": "knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/aigc-practice-cases.md",
+      "text": "# AIGC 创作实践案例\n\n状态 confirmed；2026-12-02 Mia 确认五个 Case 的实践与决策逻辑，允许公开。生成成功率、成本及模型对照测试结果仍未知。\n\n## Case 01｜从开放创意到可执行分镜\n- 问题：历史题材需要统一精神命题、地貌和视听节奏。\n- 方案：Gemini Gem 多轮结构化对话，设定受难与奇观；先发散视觉锚点，再收束三幕与逐秒脚本。\n- 机制：镜号 / 景别 / 光影 / 声音 / 时长作为跨工具交接字段。\n- 证据：说明第1–3页，图1-1-1至1-1-4。\n- 复用：先固定叙事目标和输出结构，再进入生成。\n- Mia 贡献：Mia 已意识到结构化分析能增强多模态生成任务的确定性，借助 Gemini 完成结构化分析与分镜。\n\n## Case 02｜角色一致性与关键帧治理\n- 问题：多景别、多光照下人物与服饰漂移；手部、鞋绳等局部畸变。\n- 方案：Genspark 文生图构建场景；定妆图和图生图约束角色；Nano Banana Pro 局部重绘；Photoshop 全局调色和精修。\n- 机制：统一参考 → 场景变体 → 局部修复 → 精修关键帧 → 视频输入。\n- 证据：说明第3–7页，图2-1及2-2系列。\n- 复用：将角色参考和关键帧作为视觉资产控制点。\n- Mia 贡献：Mia 确认参考资产、固定与可变信息管理及局部修改的决策逻辑；补充口述平台 Laberate、jazz spark，名称待核对。\n\n## Case 03｜克制的动态与多模型协作\n- 问题：影像需要表达环境阻力、微观发力及空间感。\n- 方案：精修关键帧图生视频；运动幅度、方向、运动笔刷控制；可灵与即梦承担主力镜头，豆包与 FuserAI 生成局部特写；独立拟音及空间混响。\n- 机制：从分镜意图拆成主体动作、环境动作、镜头运动、物理触感。\n- 证据：说明第7–8页，图3-1-1。\n- 复用：按镜头需求选择工具与运动约束；模型效果对比和失败样本待补。\n- Mia 贡献：Mia 确认考虑动态复杂度、拆分镜头和工具选择的思考。具体平台性能排名尚无对照证据。\n\n## Case 04｜音乐结构与情绪弧线\n- 问题：音乐需对应三幕的压抑、跌落、挣扎、释放。\n- 方案：Gemini 拆解风格、乐器、节奏；Suno 分段生成与音频延展；在深渊及出洞等节点改变节奏与配器。\n- 机制：第一幕低音提琴、古琴与滴水；第二幕电子低频、弦乐、耳鸣、鼓与呼吸；第三幕铜管、唢呐、二胡进入明亮和声，尺八与古筝收尾。\n- 证据：说明第9–10页，图4-1-1、4-1-2。\n- 复用：音乐提示词按段落、节奏、配器和转折节点组织。\n- Mia 贡献：Mia 确认使用 Suno 生成和制作音乐，采用分段与延展策略。"
+    },
+    {
+      "id": "project-14-a-glimpse-of-ming-practice#2",
+      "documentId": "project-14-a-glimpse-of-ming-practice",
+      "documentType": "project-practice",
+      "sourcePriority": 350,
+      "title": "见大明 AIGC 创作实践案例",
+      "locale": "zh-CN",
+      "route": "/work?project=14",
+      "routes": [
+        "/work?project=14"
+      ],
+      "aliases": [
+        "A Glimpse of Ming",
+        "见大明",
+        "徐霞客",
+        "AIGC实践",
+        "角色一致性",
+        "项目14"
+      ],
+      "sourcePath": "knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/aigc-practice-cases.md",
+      "text": "## Case 05｜时间轴整合与最终质量控制\n- 问题：不同来源的视听素材需要形成统一节奏与画面风格。\n- 方案：剪映铺设音乐底轨，按 Cue 点对齐视频并调速，叠加环境与动作音，调整混响和声相；硬切、黑屏与音画同步；AI 与 Illustrator 参与标题，字幕与原典溯源对齐。\n- 机制：时间轴是异构生成资产的整合控制点。\n- 证据：说明第10–11页，图5-1-1。\n- 复用：将叙事节奏、音画关系和局部瑕疵作为终检项。原始材料涉及平台水印处理，公开前需核查授权与平台条款；不作为推荐操作。\n- Mia 贡献：Mia 确认人工参与、按控制精度分配工具及阶段性筛选的工作流。\n\n## V0.3 原始证据补充\nCase 01：Gemini Turn 1–7、18；Case 02：Turn 18；Case 03：Turn 3–7、18；Case 04：Turn 12–14、18；Case 05：Turn 18–19。具体判断与产出见 [决策时间线](creative-decisions/decision-timeline.md)。这些记录补强原先已确认的案例，仍不构成模型间性能对照。"
+    }
+  ]
+}

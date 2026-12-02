@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "knowledge_version": "2026-12-02.3",
+  "default_locale": "zh-CN",
+  "visibility": "public",
+  "provider": {
+    "name": "siliconflow",
+    "display_model": "DeepSeek-V4.1-Flash-1017",
+    "api_model": "deepseek-ai/DeepSeek-V4.1-Flash"
+  },
+  "privacy": {
+    "anonymous_conversation_logging": true,
+    "retention_days": 30
+  },
+  "documents": [
+    "public/profile.md",
+    "public/collaboration.md",
+    "public/site-map.md",
+    "public/current-site-content.md",
+    "public/projects/project-index.md",
+    "public/projects/10-gatherly/10-gatherly.md",
+    "public/projects/10-gatherly/gatherly-engineering-cases.md",
+    "public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/14-a-glimpse-of-ming.md",
+    "public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/aigc-practice-cases.md"
+  ],
+  "supporting_assets": [
+    {
+      "id": "project-10-gatherly-visual-evidence",
+      "status": "confirmed",
+      "visibility": "public",
+      "route": "/work?project=10",
+      "index_for_model": false,
+      "files": [
+        "public/projects/10-gatherly/aesthetic-archive.html",
+        "public/projects/10-gatherly/engineering-cases.html",
+        "public/projects/10-gatherly/01-capture-comparison.svg",
+        "public/projects/10-gatherly/01b-capture-lifecycle.svg",
+        "public/projects/10-gatherly/02-persistence.svg",
+        "public/projects/10-gatherly/03-ai-review.svg",
+        "public/projects/10-gatherly/04-canvas-performance.svg",
+        "public/projects/10-gatherly/05-development-governance.svg",
+        "public/projects/10-gatherly/06-aesthetic-structure.svg",
+        "public/projects/10-gatherly/07-aesthetic-to-product.svg"
+      ]
+    }
+  ],
+  "pending": [
+    "Per-project roles and contributions",
+    "Confirmed outcomes and metrics",
+    "Final production budget threshold"
+  ]
+}
+
