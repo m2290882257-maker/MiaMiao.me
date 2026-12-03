@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "knowledge_version": "2026-12-02.3",
+  "schema_version": 2,
+  "knowledge_version": "2026-12-03.1",
   "default_locale": "zh-CN",
   "visibility": "public",
   "provider": {
@@ -22,6 +22,63 @@
     "public/projects/10-gatherly/gatherly-engineering-cases.md",
     "public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/14-a-glimpse-of-ming.md",
     "public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/aigc-practice-cases.md"
+  ],
+  "project_bundles": [
+    {
+      "id": "project-06-surbabel",
+      "directory": "public/projects/06-surbabel",
+      "status": "confirmed",
+      "visibility": "public",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "aliases": ["SURBABEL", "逆巴别塔", "太阳朋克", "MR 混合现实"],
+      "source_priority": 440,
+      "documents": ["overview.md", "01-evolution-2024.md", "02-research-and-design-decisions.md", "03-world-and-gameplay.md", "04-technical-implementation.md", "05-aigc-and-production.md", "06-agent-qa.md"]
+    },
+    {
+      "id": "project-07-gait-planet",
+      "directory": "public/projects/07-gait-planet",
+      "status": "confirmed",
+      "visibility": "public",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "aliases": ["Gait Planet", "智能步态矫正系统", "青少年智能步态", "AIoT 智能步态"],
+      "source_priority": 430,
+      "documents": ["overview.md", "02-industry-and-market.md", "03-user-research.md", "04-product-decisions.md", "05-technical-architecture.md", "06-prd-and-mvp.md", "07-product-case-library.md", "08-interview-and-reflection.md"]
+    },
+    {
+      "id": "project-08-firelocator",
+      "directory": "public/projects/08-firelocator",
+      "status": "confirmed",
+      "visibility": "public",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "aliases": ["FireLocator", "FIRE LOCATOR", "智能消防定位", "消防协同救援"],
+      "source_priority": 430,
+      "documents": ["overview.md", "02-industry-and-scenario.md", "03-user-research.md", "04-product-decisions.md", "05-technical-architecture.md", "06-service-blueprint-and-prd.md", "07-product-case-library.md", "08-interview-and-reflection.md"]
+    },
+    {
+      "id": "project-12-gardenie",
+      "directory": "public/projects/12-gardenie",
+      "status": "confirmed",
+      "visibility": "public",
+      "locale": "zh-CN",
+      "route": "/work?project=12",
+      "aliases": ["Gardenie", "智能园艺", "智慧农业", "模块化园艺"],
+      "source_priority": 430,
+      "documents": ["overview.md", "02-industry-and-user-research.md", "03-product-decisions.md", "04-system-architecture.md", "05-service-and-business-model.md", "06-product-case-library.md", "07-agent-qa.md"]
+    },
+    {
+      "id": "project-13-where-birds-meet-us",
+      "directory": "public/projects/13-where-birds-meet-us",
+      "status": "confirmed",
+      "visibility": "public",
+      "locale": "zh-CN",
+      "route": "/work?project=13",
+      "aliases": ["Where Birds Meet Us", "飞鸟之约", "鸟秀剧场", "窑湖小镇"],
+      "source_priority": 450,
+      "documents": ["overview.md", "05-contribution-and-cases.md", "06-agent-qa.md", "08-aigc-workflow.md"]
+    }
   ],
   "supporting_assets": [
     {
@@ -45,7 +102,7 @@
     }
   ],
   "pending": [
-    "Per-project roles and contributions",
+    "Roles and contributions for projects not yet confirmed",
     "Confirmed outcomes and metrics",
     "Final production budget threshold"
   ]

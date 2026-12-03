@@ -16,11 +16,16 @@ knowledge/
     site-map.md
     current-site-content.md
     projects/project-index.md
+    projects/06-surbabel/*.md
+    projects/07-gait-planet/*.md
+    projects/08-firelocator/*.md
     projects/10-gatherly/
       10-gatherly.md
       gatherly-engineering-cases.md
       *.html
       *.svg
+    projects/12-gardenie/*.md
+    projects/13-where-birds-meet-us/*.md
     projects/14-A_Glimpse_of_Ming_Archive_v0.3/
       14-a-glimpse-of-ming.md
       aigc-practice-cases.md
@@ -31,12 +36,16 @@ knowledge/
     chatgpt-project-setup.md
 ```
 
+`manifest.json` 支持普通文档和 `project_bundles`。普通文档适合全站资料；项目包把同一项目的 overview、研究、产品决策、技术、案例和 Agent 问答共享绑定到同一项目 ID、路由与别名，避免在每个文件重复元数据。
+
+当前已进入公开检索的详细项目包：SURBABEL（06）、Gait Planet（07）、FireLocator（08）、Gatherly（10）、Gardenie（12）、Where Birds Meet Us（13）与 A Glimpse of Ming（14）。Mist Canvas（11）仍等待公开范围确认，Sinking Net（15）仍为 review-only；它们的归档文件不会因为位于 `public/projects` 目录就自动进入模型上下文。
+
 ## 简单工作流
 
 1. 在独立聊天中复制 `intake/new-chat-starter.md` 的提示词。
 2. 每次只讨论一个项目，并用 `role-contribution-template.md` 记录。
 3. Mia 明确确认且允许公开后，才写入 `public/projects/`。
-4. 更新 `manifest.json` 的版本和文档登记。
+4. 更新 `manifest.json` 的版本，以及普通文档或 `project_bundles` 登记。
 5. 运行知识库构建与检索评测；通过后才让 Agent 使用新内容。
 
 ```powershell

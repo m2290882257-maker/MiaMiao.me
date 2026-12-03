@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "knowledgeVersion": "2026-12-02.3",
+  "knowledgeVersion": "2026-12-03.1",
   "documents": [
     {
       "id": "mia-public-profile",
@@ -141,6 +141,582 @@
         "项目14"
       ],
       "sourcePath": "knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/aigc-practice-cases.md"
+    },
+    {
+      "id": "project-06-surbabel",
+      "title": "SURBABEL",
+      "documentType": "project",
+      "sourcePriority": 460,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "逆巴别塔",
+        "跨媒介交互游戏",
+        "SURBABEL 混合现实交互作品"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/overview.md"
+    },
+    {
+      "id": "project-06-surbabel-01-evolution-2024",
+      "title": "第一阶段：逆巴别塔主题叙事游戏（2024）",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/01-evolution-2024.md"
+    },
+    {
+      "id": "project-06-surbabel-02-research-and-design-decisions",
+      "title": "第二阶段：研究与设计判断（2024 年末—2025）",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/02-research-and-design-decisions.md"
+    },
+    {
+      "id": "project-06-surbabel-03-world-and-gameplay",
+      "title": "第二阶段：世界观、玩法与交互系统",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/03-world-and-gameplay.md"
+    },
+    {
+      "id": "project-06-surbabel-04-technical-implementation",
+      "title": "技术实现与个人贡献",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/04-technical-implementation.md"
+    },
+    {
+      "id": "project-06-surbabel-05-aigc-and-production",
+      "title": "AIGC 创作与开发协同",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/05-aigc-and-production.md"
+    },
+    {
+      "id": "project-06-surbabel-06-agent-qa",
+      "title": "Ask Mia：候选问答与检索意图",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/06-agent-qa.md"
+    },
+    {
+      "id": "project-07-gait-planet",
+      "title": "Gait Planet",
+      "documentType": "project",
+      "sourcePriority": 450,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "智能步态矫正系统",
+        "青少年智能步态矫正系统",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/overview.md"
+    },
+    {
+      "id": "project-07-gait-planet-02-industry-and-market",
+      "title": "行业研究与市场机会",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/02-industry-and-market.md"
+    },
+    {
+      "id": "project-07-gait-planet-03-user-research",
+      "title": "用户研究与需求洞察",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/03-user-research.md"
+    },
+    {
+      "id": "project-07-gait-planet-04-product-decisions",
+      "title": "产品决策链路",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/04-product-decisions.md"
+    },
+    {
+      "id": "project-07-gait-planet-05-technical-architecture",
+      "title": "AIoT 技术架构与模型认知",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/05-technical-architecture.md"
+    },
+    {
+      "id": "project-07-gait-planet-06-prd-and-mvp",
+      "title": "PRD 复原与 MVP 验证",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/06-prd-and-mvp.md"
+    },
+    {
+      "id": "project-07-gait-planet-07-product-case-library",
+      "title": "六个产品实践 Case",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/07-product-case-library.md"
+    },
+    {
+      "id": "project-07-gait-planet-08-interview-and-reflection",
+      "title": "面试与产品复盘",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/08-interview-and-reflection.md"
+    },
+    {
+      "id": "project-08-firelocator",
+      "title": "FireLocator｜智能消防定位与协同救援系统",
+      "documentType": "project",
+      "sourcePriority": 450,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/overview.md"
+    },
+    {
+      "id": "project-08-firelocator-02-industry-and-scenario",
+      "title": "行业背景、场景与业务约束",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/02-industry-and-scenario.md"
+    },
+    {
+      "id": "project-08-firelocator-03-user-research",
+      "title": "用户研究与任务分析",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/03-user-research.md"
+    },
+    {
+      "id": "project-08-firelocator-04-product-decisions",
+      "title": "产品决策与设计推导",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/04-product-decisions.md"
+    },
+    {
+      "id": "project-08-firelocator-05-technical-architecture",
+      "title": "技术构想与系统架构",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/05-technical-architecture.md"
+    },
+    {
+      "id": "project-08-firelocator-06-service-blueprint-and-prd",
+      "title": "服务蓝图与产品需求复盘",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/06-service-blueprint-and-prd.md"
+    },
+    {
+      "id": "project-08-firelocator-07-product-case-library",
+      "title": "六个产品实践 Case",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/07-product-case-library.md"
+    },
+    {
+      "id": "project-08-firelocator-08-interview-and-reflection",
+      "title": "Agent 问答与面试复盘",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/08-interview-and-reflection.md"
+    },
+    {
+      "id": "project-12-gardenie",
+      "title": "Gardenie｜面向城乡协同的智能模块化园艺服务系统",
+      "documentType": "project",
+      "sourcePriority": 450,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/overview.md"
+    },
+    {
+      "id": "project-12-gardenie-02-industry-and-user-research",
+      "title": "Gardenie｜产业与用户研究",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/02-industry-and-user-research.md"
+    },
+    {
+      "id": "project-12-gardenie-03-product-decisions",
+      "title": "Gardenie｜产品决策库",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/03-product-decisions.md"
+    },
+    {
+      "id": "project-12-gardenie-04-system-architecture",
+      "title": "Gardenie｜系统与技术架构",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/04-system-architecture.md"
+    },
+    {
+      "id": "project-12-gardenie-05-service-and-business-model",
+      "title": "Gardenie｜服务设计与商业模式",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/05-service-and-business-model.md"
+    },
+    {
+      "id": "project-12-gardenie-06-product-case-library",
+      "title": "Gardenie｜实践 Case",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/06-product-case-library.md"
+    },
+    {
+      "id": "project-12-gardenie-07-agent-qa",
+      "title": "Gardenie｜Ask Mia 问答",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/07-agent-qa.md"
+    },
+    {
+      "id": "project-13-where-birds-meet-us",
+      "title": "Where Birds Meet Us｜飞鸟之约",
+      "documentType": "project",
+      "sourcePriority": 470,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=13"
+      ],
+      "aliases": [
+        "Where Birds Meet Us",
+        "飞鸟之约",
+        "鸟秀剧场",
+        "窑湖小镇"
+      ],
+      "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/overview.md"
+    },
+    {
+      "id": "project-13-where-birds-meet-us-05-contribution-and-cases",
+      "title": "个人贡献与实践 Case",
+      "documentType": "project-detail",
+      "sourcePriority": 450,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=13"
+      ],
+      "aliases": [
+        "Where Birds Meet Us",
+        "飞鸟之约",
+        "鸟秀剧场",
+        "窑湖小镇"
+      ],
+      "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/05-contribution-and-cases.md"
+    },
+    {
+      "id": "project-13-where-birds-meet-us-06-agent-qa",
+      "title": "Agent 问答",
+      "documentType": "project-detail",
+      "sourcePriority": 450,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=13"
+      ],
+      "aliases": [
+        "Where Birds Meet Us",
+        "飞鸟之约",
+        "鸟秀剧场",
+        "窑湖小镇"
+      ],
+      "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/06-agent-qa.md"
+    },
+    {
+      "id": "project-13-where-birds-meet-us-08-aigc-workflow",
+      "title": "AIGC 工作流",
+      "documentType": "project-detail",
+      "sourcePriority": 450,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=13"
+      ],
+      "aliases": [
+        "Where Birds Meet Us",
+        "飞鸟之约",
+        "鸟秀剧场",
+        "窑湖小镇"
+      ],
+      "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/08-aigc-workflow.md"
     }
   ],
   "assets": [
@@ -378,7 +954,7 @@
       ],
       "aliases": [],
       "sourcePath": "knowledge/public/projects/project-index.md",
-      "text": "## Important limitation\n\nThe index confirms names, display numbers, categories and public summaries only. It does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status."
+      "text": "## Important limitation\n\nThis index confirms names, display numbers, categories and public summaries for all 15 projects. Detailed confirmed dossiers for projects 06, 07, 08, 10, 12, 13 and 14 additionally confirm the explicitly documented role, process, technical scope and outcome boundaries. For every other project, this index alone does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status."
     },
     {
       "id": "project-10-gatherly#1",
@@ -567,6 +1143,743 @@
       ],
       "sourcePath": "knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/aigc-practice-cases.md",
       "text": "## Case 05｜时间轴整合与最终质量控制\n- 问题：不同来源的视听素材需要形成统一节奏与画面风格。\n- 方案：剪映铺设音乐底轨，按 Cue 点对齐视频并调速，叠加环境与动作音，调整混响和声相；硬切、黑屏与音画同步；AI 与 Illustrator 参与标题，字幕与原典溯源对齐。\n- 机制：时间轴是异构生成资产的整合控制点。\n- 证据：说明第10–11页，图5-1-1。\n- 复用：将叙事节奏、音画关系和局部瑕疵作为终检项。原始材料涉及平台水印处理，公开前需核查授权与平台条款；不作为推荐操作。\n- Mia 贡献：Mia 确认人工参与、按控制精度分配工具及阶段性筛选的工作流。\n\n## V0.3 原始证据补充\nCase 01：Gemini Turn 1–7、18；Case 02：Turn 18；Case 03：Turn 3–7、18；Case 04：Turn 12–14、18；Case 05：Turn 18–19。具体判断与产出见 [决策时间线](creative-decisions/decision-timeline.md)。这些记录补强原先已确认的案例，仍不构成模型间性能对照。"
+    },
+    {
+      "id": "project-06-surbabel#1",
+      "documentId": "project-06-surbabel",
+      "documentType": "project",
+      "sourcePriority": 460,
+      "title": "SURBABEL",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "逆巴别塔",
+        "跨媒介交互游戏",
+        "SURBABEL 混合现实交互作品"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/overview.md",
+      "text": "# SURBABEL\n\n## 基本信息\n\nSURBABEL 是 Mia 在本科阶段持续推进的团队游戏项目。2024 年起于整合创新课程，2024 年末至 2025 年发展为本科毕业设计，以 Unity 开发混合现实（MR）跨媒介交互游戏。两个阶段均由 Mia 担任组长和游戏策划。早期作品集记录三人团队，毕业答辩分工页记录四人团队。[S0/S1 p1/S3 p21]\n\n## 背景与目标\n\n项目围绕文明进化、技术理性、人类意识及个体与集体关系展开。早期通过能源危机和意识上传构建叙事困境；毕业设计以太阳朋克为世界观，探索情感被剥除后的文明如何恢复行动能力和存在实感。核心体验是跨时空穿梭：让现实中的玩家接受来自另一时空的 NPC META 的邀请，通过自己的身体行动进入故事，参与文明再启蒙。[S0/S2 pp15–18]\n\n## Mia 的角色与贡献\n\n| 阶段 | Mia 口述确认的职责 | 材料补充与确认范围 |\n|---|---|---|\n| 2024 课程 | 组长、游戏策划；世界观、角色、玩法、视觉风格、游戏机制确定 | 早期作品集另列研究、场景设计、UI设计、概念及逻辑开发 |\n| 2025 毕设 | 组长、游戏策划；世界观、角色、机制、交互逻辑；AI视频创作；协调美术特效和程序；参与对话树与角色动态跟随系统开发 | 已确认论文所记个人实践：角色绑定与动画系统、AI语音、隧道模型与基础材质及粒子制作、过场动画；答辩另列游戏音效音频 |\n\nMia 的主要贡献集中于系统策划（核心玩法）、关卡策划（布局与任务流程）、文案策划（背景、角色、剧情分支）、交互体验设计与跨职能推进。她也进入引擎实现环节，构建 NPC 对话和跟随逻辑，使叙事需求可以落实到玩家行为、角色状态和反馈中。[S0/S2 pp23–29/S3 p21]\n\n## 核心设计判断\n\n- MR 的价值可以通过玩法体现：现实空间、虚拟空间和虚拟世界中的意识空间共同构成故事，玩家跨越空间的动作本身推动叙事。\n- 玩家以自身身份进入异世界，META 通过传送门发出邀请；ARG 纸媒、档案与伪宣传片提前建立世界的可信度。\n- 太阳朋克手环承担能力道具、进度提示和空间切换条件：探索与交互获得情感模块，充能后开启传送门。\n- 将抽象主题落实为可体验的行为：花梯了解文明，量子花园收集情感，沉滞之海面对文明命运的选择。\n\n## 技术与方法\n\n项目采用 Unity；团队材料记载 Unity XR、Meta SDK、Passthrough、Stencil、Shader Graph、Particle System 等。Mia 的个人开发涉及 VIDE 对话树、Blaze AI 导航与陪伴逻辑；论文还记载 Blender、Auto Rig Pro、NLA、FBX、Animator、Timeline、Cinemachine、GPT-SoVITS 和 AI 视频工具实践，详细归属见技术文档。[S2 ch4/S3 pp7–18/S4 技术路径]"
+    },
+    {
+      "id": "project-06-surbabel#2",
+      "documentId": "project-06-surbabel",
+      "documentType": "project",
+      "sourcePriority": 460,
+      "title": "SURBABEL",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "逆巴别塔",
+        "跨媒介交互游戏",
+        "SURBABEL 混合现实交互作品"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/overview.md",
+      "text": "## 交付与结果\n\n2024 年课程阶段完成 Demo。2025 年团队完成 Unity MR 游戏开发，基本实现 AR → VR → AR 体验循环，并已正式展出。论文、答辩 PPT 和案例申报书记录实机效果与展陈材料。[S5]论文同时记录时间、体量与技术经验限制导致部分规划功能缩减。具体关卡及结局的实装范围、展览名称日期、商业上线及申报入选情况尚未知。奖项不作为本轮公开介绍重点。申报书中的效率、成本、帧率等数字暂不作为已验证成效。\n\n## 能力关联（基于事实的概括）\n\nSURBABEL 适合解释 Mia 如何把新技术的能力转化成体验机制，如何协调系统策划与美术、程序工作，以及如何通过亲自开发理解设计与实现之间的约束。具体例子优先选手环、MR 穿梭或 META 对话与跟随系统。\n\n## Agent 可回答边界\n\n用户已确认本人参与的内容真实且允许公开（S5）；材料所载团队技术按团队归属表达；未获证实的成果为 unknown；原始论文个人标识与申报内部信息不进入公开检索。不得将团队技术全部归为 Mia 个人成果；NPC META 是虚构 AI 角色，已记载的运行逻辑为行为树和对话树，不宣称使用 LLM 自主生成对话。\n\n## 确认记录\n\n- 确认人：Mia（口述角色与项目演进，2026-12-02）\n- 状态：confirmed / 已确认，个人实践允许公开（2026-12-02）\n- 建议写入：knowledge/public/projects/06-surbabel.md\n- 来源编号见 07-evidence-and-review.md。"
+    },
+    {
+      "id": "project-06-surbabel-01-evolution-2024#1",
+      "documentId": "project-06-surbabel-01-evolution-2024",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "第一阶段：逆巴别塔主题叙事游戏（2024）",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/01-evolution-2024.md",
+      "text": "# 第一阶段：逆巴别塔主题叙事游戏（2024）\n\n状态：confirmed；来源 S0、S1、S5；个人实践允许公开。\n\n## 起点与研究\n\n整合创新课程团队项目，Mia 任组长与游戏策划。作品集以星球困境、巴别塔、《银河系搭车客指南》作为灵感入口，并调研文明遗迹、科技和能源关系。星球困境提出维持生存与维持文化认知能力的冲突；巴别塔提供语言、创造力极限以及人神关系的象征；《银河系搭车客指南》引入对生命、宇宙及存在意义的追问。材料以功利主义、康德伦理及存在主义组织思辨，提出生存与文明延续的价值选择。[S1 pp2–3]\n\n原展板含史前文明消亡比例、物联网能源消耗、GPT-3 水耗及模型碳排放等数字，原始出处和统计口径尚不足，均留作历史研究线索，不作为 Agent 外部事实。\n\n## 世界观与角色\n\n后人类时代联邦通过逻辑树管理能源。达尔文计划推动意识上传，Cyberman 失控和消失引起计划停止；游牧者支持机器意识演进，定居者强调保存人类意识。后人类纪年76年，逻辑树崩溃、能源失控，初代 Cyberman 柯林斯（原材料拼写 Colins）接受调查任务。其能力包括与晶体波共鸣、穿梭世界。失踪的塞特勒、程序错误和摩斯密码构成悬念。[S1 pp1,4–5]\n\n## 玩法与机制\n\n核心为波形节奏识别、晶体激活及能力切换。β、δ、θ 波在虚构世界中分别对应逻辑、平静、精神控制等设定（非医学结论）。玩家通过空格长短按、方向及组合键激活增益、防御、突破晶体。激活节奏以摩斯电码记录，与前情线索呼应形成叙事闭环。[S1 pp6–7]\n\n| 场景 | 功能与体验 |\n|---|---|\n| 逻辑树 | 接受任务、确立角色身份，展示联邦管理系统 |\n| 风车之口 | 学习节奏、照明及增益晶体 |\n| 风暴之心 | 学习防御与突破，面对程序风暴 |\n| 终焉之地 | 组合能力唤醒神经树、重启类脑核芯 |\n\n视觉从具象的图灵架构走向抽象的类脑架构；以蓝青、发光晶体和程序结构建立符号联系。[S1 pp8–9]\n\n## 设计意图与演进联系\n\n原作品希望选择能够带来观察角度、价值观及维度变化，激发玩家追问困境成因。2025 版本继承了文明、意识、技术伦理以及穿梭主题，重新定义玩家身份、世界观和交互媒介。此为对两份材料的回顾性比较；具体转向原因及迭代会议记录尚未知。\n\n## 角色与成果\n\nMia 确认负责世界观、角色、玩法、机制和视觉风格确定，任团队组长。作品集还列出场景设计、UI设计、研究及概念逻辑开发，待用户确认具体范围。2024 年课程版本已完成 Demo（S5）；具体引擎、可玩范围、完成关卡和测试情况未知。"
+    },
+    {
+      "id": "project-06-surbabel-02-research-and-design-decisions#1",
+      "documentId": "project-06-surbabel-02-research-and-design-decisions",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "第二阶段：研究与设计判断（2024 年末—2025）",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/02-research-and-design-decisions.md",
+      "text": "# 第二阶段：研究与设计判断（2024 年末—2025）\n\n状态：confirmed；来源 S0、S2 第1–2章、S4、S5；回顾性映射保留分析属性。\n\n## 核心研究问题\n\nMia 关注 MR 怎样通过玩家的亲身行动形成跨时空体验。研究以亨利·詹金斯的跨媒介叙事理论为框架，将叙事碎片、叙事维度、叙事主权连接到具身交互。目标是通过空间、机制和认知共同建立故事，平衡叙事信息密度与交互节奏。\n\n## 调研路径与设计映射\n\n下表为对论文原有分析的结构化归纳，映射关系属于回顾性整理，不视为当时逐条决策日志。原文案例分析保留为2025年的研究记录，不替代对案例本身的独立核验。\n\n| 研究问题 | 原论文案例/理论 | 提炼的设计方向 | SURBABEL 对应实践 |\n|---|---|---|---|\n| 怎样构建科技与自然共生世界 | 太阳朋克；《风之谷》《无人深空》《来自深渊》、Cloud Gardens | 自然、技术与未来生态视觉统一 | 量子花园、生态植物与方舟形态 |\n| 怎样让操作表达世界观 | SUPERHOT；《半条命：艾莉克斯》 | 空间规则、身体行为与叙事身份联动 | 玩家亲历穿梭、探索与收集 |\n| 怎样在行动中认知时空 | The Last Clock Winder | 时间与空间结构共同承担叙事 | 多层空间及其交互关系 |\n| 怎样让不同媒介构成共同故事 | Jenkins；ARG；《巴别塔圣歌》；《妖怪号谋杀案》；《蝙蝠侠：黑暗骑士》 | 统一符号、分布叙事信息 | 纸媒、实体档案、PV、花窗、手环 |\n| 怎样保持空间切换的认知连续 | 《艾迪芬奇的记忆》《超阈限空间》《盗梦空间》 | 以身体与连续视觉作为转换线索 | 传送门、隧道、虚实空间遮罩 |\n| 怎样组织具身交互 | 梅洛-庞蒂《知觉现象学》；张云鹏、盛歆漪（2023）具身视角下VR交互设计研究 | 交互目的、动作、场景共同服务叙事 | 手柄抓取、敲击、瞬移及NPC反馈 |\n\n来源：S2 pp7–14（论文印刷页码）。另有 Snatcher、System Shock、The Talos Principle、Stray、Cyberpunk 2077、SIMA、Inworld Beyond 2024 等主题和技术研究线索（pp2–5），无证据显示其直接集成于项目。\n\n## 核心判断与取舍\n\n1. 玩家身份：从早期扮演柯林斯发展为现实中的玩家自身。让来自未来的 META 主动发出邀请，使设备佩戴、现实空间、玩家身份都进入剧情逻辑。\n2. 穿梭连续性：传送门预览、接触触发、隧道加速和落地反馈组成完整事件。论文记录直接切换效果过于简单，Mia 与程序同学商议加入隧道。\n3. 轻量交互与叙事：玩家自由决定观看、停留和探索节奏；使用植物互动与手环反馈承载进度，降低界面解释负担。关卡遵循线性整体进程，局部开放探索。\n4. 跨媒介叙事：实体巴别塔、镜面、纸媒、META来信、玩家ID卡及概念PV共同建立故事的现实入口。\n\n## 调研与验证边界\n\n论文记录了竞品与案例研究、Quest 3 白盒动线测试、方案推敲。现有资料未提供正式用户研究样本、招募流程、量表、测试结果或对照实验。沉浸感、疗愈、认知连续性属于设计目标及体验判断；不宣称已经量化验证。"
+    },
+    {
+      "id": "project-06-surbabel-03-world-and-gameplay#1",
+      "documentId": "project-06-surbabel-03-world-and-gameplay",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "第二阶段：世界观、玩法与交互系统",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/03-world-and-gameplay.md",
+      "text": "# 第二阶段：世界观、玩法与交互系统\n\n状态：confirmed；来源 S2 第3章、S3 pp2–6,14,17,19、S5；整体 AR → VR → AR 循环基本实现，细分关卡仍按设计方案记录。\n\n## 世界观与角色\n\n太阳朋克文明通过人脑与 AI 双向接入，以脑力作为核心能源，实现人与自然共生。为追求能源纯粹及效率，人类自愿剥除非理性要素，逐渐丧失行动能力与存在实感。原供人类体验情感、社交娱乐的量子花园遭到废弃。深爱人类的 AI META 将被抛弃的情感模块散布在植物中，并秘密培育意识胚胎。META 邀请另一时空中保有完整情感与理性的玩家，执行收集能源、唤醒文明的任务。\n\nMETA 的三重身份：玩家的引导者；文明管理系统的一部分及情感模块的非法持有者；文明再启蒙的潜在执行者。玩家是异常因子，以自己的身份进入世界。项目意图传达“错、爱、诗、死”的根体验，探索理性与情感共存。\n\n## 体验流程\n\n| 体验节点 | 玩家行为 | 反馈及叙事目的 |\n|---|---|---|\n| 现实展陈/AR | 阅读档案、观察布景；使用手柄抓取并佩戴虚拟手环；点击 META 掌心 | 传送门打开、穿梭特效启动，建立异界访客身份 |\n| 花梯（教学） | 自主观看四个花台关联花窗视频、掌握瞬移与视角切换、跟随 META | 认识文明历史与停滞原因；空间状态改变、手环高亮 |\n| 量子花园（开放探索） | 探索植物、辨识音阶、敲打共鸣菌菇；抓取并击破落泪乔果实 | 音光反馈、情感模块收集、手环逐步充能、空气墙消散 |\n| 沉滞之海（终局决策） | 听取 META 对真相的说明，选择是否放入手环 | 设计两条结局：唤醒文明或在故障状态中告别 |\n| 回到现实 | 由VR返回AR | 形成虚实穿梭闭环（整体循环已基本实现，S5） |\n\n论文同时使用三个宏观空间与五个关卡的口径，具体量子花园区域与关卡编号存在表述差异。Agent 优先使用三大场景的叙述；不保证全部五关已实装。\n\n## 核心循环与状态\n\n探索 → 解谜交互 → 情感模块收集 → 手环充能 → 场景切换 → 新叙事信息及 NPC 反馈 → 继续探索。\n\n太阳朋克手环：灰色（不可穿梭）→ 同心环部分高亮（充能中）→ 发光流动纹理及粒子环绕（可穿梭）。既是世界观中脑能结晶，又承担进度可视化与下一步引导。\n\n## 跨媒介关系\n\n展陈档案/来信/ID卡建立玩家任务身份；概念PV和花窗影像交代文明历史；空间、植物、手环承载交互；NPC 对话与终局选择揭示真相。不同媒介围绕同一故事内核分配信息。\n\n## 回答注意\n\nNPC META 与 Meta SDK 是不同概念；虚构的脑能与情感模块为故事设定；手环是虚拟游戏道具，不能描述成已制造独立硬件；玩家拯救几千人为口述的故事设想，具体人数未获文本佐证，暂不写成精确数字。"
+    },
+    {
+      "id": "project-06-surbabel-04-technical-implementation#1",
+      "documentId": "project-06-surbabel-04-technical-implementation",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "技术实现与个人贡献",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/04-technical-implementation.md",
+      "text": "# 技术实现与个人贡献\n\n状态：confirmed；S0、S2 第4章、S3 制作过程及分工、S4 技术路径、S5。未获得 Unity 工程源码；技术描述基于当时项目记录。\n\n## MR 技术链（团队实现）\n\n| 模块 | 实现记录 | 体验作用 |\n|---|---|---|\n| 空间锚点 | Unity XR / Meta SDK，Unity 世界坐标及头显地面参照系 | 手环与传送门定位在现实空间 |\n| 透视现实 | Passthrough + Stencil 材质，限制虚拟物体可见区域 | 从现实窗口窥视虚拟空间，反向亦可 |\n| 空间切换 | Shader Graph 节点承接遮罩范围，代码改变控制空间大小 | 不同场景逐步显现与切换 |\n| 穿梭隧道 | Blender 模型、贴图烘焙、Unity 发光材质与粒子；Animation、Constant Force、运动曲线、落地镜头惯性模拟 | 增强跨时空移动的视觉连续性 |\n| 交互特效 | Particle System 多层粒子，VFX Property Binder 绑定起终点坐标 | 植物反馈及引导 |\n\nS3 p21 将空间切换效果、Unity 材质、游戏特效等列在技术美术同学的分工中。S2 p27 记载 Mia 制作隧道模型、基础材质与隧道粒子；穿梭方案与程序同学共同讨论。具体代码作者待确认。\n\n## Mia 的 NPC 系统开发\n\n用户已确认亲自搭建对话树及部分角色动态跟随系统。\n\n- VIDE：配置花台触发、视频播放、引导与分支对话，按玩家行为决定反馈；共鸣菇关卡区分正确、单次错误、多次错误和引导返回等情况；沉滞之海根据玩家选择切换结局分支。\n- Blaze AI：构建等待、陪伴、导航、引导等行为逻辑，与 Unity Animator 状态配合，按当前交互状态切换动画。\n- 数据关系（概念归纳）：玩家事件 → 条件判断 → 对话节点/行为状态 → 动画、音频或世界反馈。实际脚本结构及参数未提供。\n\n来源 S2 p28、S3 p18及p21。NPC 行为使用规则化对话树及行为逻辑；资料未记载运行时接入大语言模型。\n\n## 动画管线（论文个人实践，已由 Mia 确认）\n\nBlender 模型及UV → Auto Rig Pro绑定/体素蒙皮/权重调整 → 动作库筛选（Mixamo、Animcraft、Cascadeur）→ 骨骼重定向 → NLA 拼接与节奏调整 → FBX → Unity AnimationClip → Animator 参数及过渡 → Timeline 过场 → Cinemachine 镜头与 Audio Track 配合。\n\n具体技术经验：FBX 动作存放在 NLA 或骨骼驱动器下时选择对应导出方式；检查 Unity 能识别的动画数据命名；异形 NPC 需要重新调整模型、绑定及权重；角色位移动画可以通过独立根骨骼轨道调整对齐。论文记载使用 Timeline 制作三段过场动画，以 GPT-SoVITS 制作 META-01 声音模型，按文本生成角色语音。[S2 pp24–27]"
+    },
+    {
+      "id": "project-06-surbabel-04-technical-implementation#2",
+      "documentId": "project-06-surbabel-04-technical-implementation",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "技术实现与个人贡献",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/04-technical-implementation.md",
+      "text": "## 工具使用层次\n\n个人口述明确：Unity、AI视频创作、对话树和跟随系统实践。论文明确记录的个人工具细节如上；Mia 已确认论文所载本人参与的实践真实且允许公开。Meta SDK、Stencil、Shader Graph 等作为团队项目技术记录；个人掌握程度及代码归属另行确认。Quest 3 为材料所载白盒测试设备，不能外推其他设备兼容性。"
+    },
+    {
+      "id": "project-06-surbabel-05-aigc-and-production#1",
+      "documentId": "project-06-surbabel-05-aigc-and-production",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "AIGC 创作与开发协同",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/05-aigc-and-production.md",
+      "text": "# AIGC 创作与开发协同\n\n状态：confirmed；S0、S2 pp19,23–29、S3 p21、S4、S5。\n\n## AIGC 在项目中的位置\n\nMia 负责 AI 视频创作。花梯视频作为环境叙事的一部分，承担文明历史交代、玩家使命感建立以及太阳朋克美学表达。AIGC 工作流与游戏叙事、三维场景和后期剪辑协同。\n\n| 环节 | 工作方式（论文记录） |\n|---|---|\n| 剧本与分镜 | AI 辅助剧本和分镜概念生成；Shotdeck 查找构图、光影及镜头运动参考 |\n| 视觉统一 | 建立透视与视觉符号体系，Midjourney 迭代概念图 |\n| 视频生成 | 尝试 Sora、可灵 AI、即梦 AI、Runway、海螺 AI、Vidu AI 等平台 |\n| 按镜头选择工具 | 当时即梦用于首尾帧及过渡；海螺用于低视角大场景镜头运动；可灵用于主体运动轨迹控制 |\n| 后期 | 剪映处理碎片化片段的节奏、衔接及特效 |\n| 角色语音 | GPT-SoVITS 自练 META-01 声音模型（论文所载） |\n\n工具比较仅反映2025年项目中的体验，不作为当前版本能力判断。未提供原始提示词、生成成本、生成成功率、视频数量或音频训练数据授权记录。\n\n## 团队协同与交付流程\n\n论文记录的流程：策划按关卡输出需求表（道具、交互行为、交互形式、NPC 行为、程序实现、剧情反馈）→ Quest 3 白盒动线测试 → AI辅助概念设计 → Blender单体建模 → Unity地编、渲染和功能开发。[S2 p19]\n\nMia 负责策划以及协调美术特效与程序。答辩分工页还记录技术美术负责游戏特效、地编、Unity材质、道具动画及空间切换；概念原画和建模展陈成员承担概念、美术资产、角色/场景建模与展陈相关职责。团队分工以职能描述保留，姓名暂不进入公开库。\n\n## 开发困难与复盘（当时论文自述）\n\n- 前期方案反复调整，开发周期被压缩；团队首次做 MR 交互游戏，开发流程有摸索期，低估项目难度与体量，部分功能和构想缩减。\n- 异形 NPC 使动作库直接复用受限，重新绑骨、刷权及动画处理耗时。\n- Blender 与 Unity 的动画桥接及空间穿梭的前中后状态处理导致中期返工。\n\n可复用经验（回顾性归纳，非 Mia 当时原话）：早期优先打通 MR 穿梭与 NPC 反馈的最小体验闭环；用白盒验证动线和关键状态，再扩展美术与内容；策划需求表同时表达玩家动作、系统条件、角色行为及剧情反馈，减少跨职能歧义。以上建议属于回顾性分析，不写成当时已经采取的措施。\n\n申报材料中的美术周期缩短50%、成本减少40%尚无原始测量依据，暂不用于简历或 Agent 量化成效。"
+    },
+    {
+      "id": "project-06-surbabel-06-agent-qa#1",
+      "documentId": "project-06-surbabel-06-agent-qa",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "Ask Mia：候选问答与检索意图",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/06-agent-qa.md",
+      "text": "# Ask Mia：候选问答与检索意图\n\n状态：confirmed；基于获授权事实的候选回答。回答使用第三人称，直接给出重点与具体证据。\n\n## SURBABEL 是什么？\nSURBABEL 是 Mia 从本科整合创新课程持续推进到毕业设计的团队游戏项目。2025 年的版本以 MR 跨时空穿梭为核心，玩家接受来自未来世界的 AI 角色 META 的邀请，通过探索、情感模块收集与最终选择，参与一个太阳朋克文明的再启蒙过程。\n\n## Mia 在项目里具体做了什么？\n她在两个阶段都担任组长和游戏策划，负责世界观、角色、玩法及核心机制。毕业设计中她还负责交互逻辑和 AI 视频创作，协调美术特效与程序，并参与 Unity 中的 NPC 对话树和动态跟随系统开发。\n\n## 这个项目最有意思的设计是什么？\n是把 MR 的空间能力变成游戏的核心玩法。玩家在现实空间接到 META 的邀请，借助手环和传送门进入虚拟世界，在探索过程中通过收集情感模块获得下一次穿梭能力。玩家的行动、空间变化和故事进度因此建立了联系。\n\n## 她理解 MR 技术吗？\n有实际项目经验。SURBABEL 围绕现实空间与虚拟空间之间的穿梭展开，团队通过空间锚点、透视现实、传送门和过渡隧道组织体验。Mia 负责策划与交互逻辑，也参与了部分 Unity 系统开发。\n\n## 她会做游戏程序吗？\n她有具体的 Unity 开发实践。在 SURBABEL 中，她参与搭建 NPC 的对话树和动态跟随系统，让角色根据玩家的行为进行引导、陪伴及反馈。她还参与了角色绑定、Unity 动画系统和过场动画制作，使用 VIDE 与 Blaze AI 组织对话和角色行为。\n\n## 她如何使用 AI？\n她负责过游戏中的 AI 视频创作，把生成式影像放进花梯的环境叙事中，让玩家在探索时了解太阳朋克文明的发展过程。这个项目适合说明她怎样将 AIGC 组织进已有的游戏生产流程。\n\n## 她有团队推进能力吗？\nSURBABEL 是一个典型例子。她从课程项目阶段就担任组长，毕业设计阶段继续负责游戏策划与交互逻辑，并协调美术特效与程序。她也亲自参与对话及跟随系统的实现，能够在策划与开发之间进行具体沟通。\n\n## META 是实时生成式 AI 吗？\nMETA 是故事中的 AI 角色。项目材料记载的实际交互方式是对话树、行为逻辑及动画状态切换，未记录实时 LLM 对话接入。\n\n## 项目上线了吗？\n2024 年课程版本完成了 Demo。2025 年毕业设计完成 Unity MR 游戏开发，基本实现 AR → VR → AR 的体验循环，并已正式展出。公开商业发行、当前下载渠道和申报入选情况尚未知。\n\n## 项目最终完成到什么程度？\n2024 年完成课程 Demo；2025 年完成 MR 毕业设计，基本实现从现实进入虚拟世界再返回现实的体验循环，并正式展出。具体关卡及结局的实装范围尚未逐项确认。"
+    },
+    {
+      "id": "project-06-surbabel-06-agent-qa#2",
+      "documentId": "project-06-surbabel-06-agent-qa",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "Ask Mia：候选问答与检索意图",
+      "locale": "zh-CN",
+      "route": "/work?project=06",
+      "routes": [
+        "/work?project=06"
+      ],
+      "aliases": [
+        "SURBABEL",
+        "逆巴别塔",
+        "太阳朋克",
+        "MR 混合现实"
+      ],
+      "sourcePath": "knowledge/public/projects/06-surbabel/06-agent-qa.md",
+      "text": "## 检索关键词\nSURBABEL / 逆巴别塔 / 太阳朋克 / Solarpunk / MR / 混合现实 / 跨时空穿梭 / ARG / Meta / NPC / Unity / 游戏策划 / 组长 / 对话树 / VIDE / Blaze AI / 具身交互 / 跨媒介叙事 / AIGC / 花梯 / 量子花园 / 沉滞之海 / 手环 / 团队协作。"
+    },
+    {
+      "id": "project-07-gait-planet#1",
+      "documentId": "project-07-gait-planet",
+      "documentType": "project",
+      "sourcePriority": 450,
+      "title": "Gait Planet",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "智能步态矫正系统",
+        "青少年智能步态矫正系统",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/overview.md",
+      "text": "# Gait Planet\n\nGait Planet 是 Mia 于2025年参与的高校合作产品实践，面向青少年步态健康管理，以无感监测和实时干预为核心，结合智能运动鞋、步态识别模型和伴生 APP，构建日常行为监测与训练指导的产品链路。\n\n## 角色与贡献\n\nMia 主要负责技术方案和交互方案的推导，以及产品策划。她参与团队用户研究，将步态问题转化为可采集的信号、可判断的状态和可执行的反馈，梳理智能鞋与 APP 的功能分工、核心链路和交互方案。\n\n团队研究包含147人问卷、20人行为观察及10人访谈。项目完成了机器学习模型、硬件反馈机制原型及 APP 信息架构与高保真设计。模型训练数据属于保密信息。项目处于高校研究与原型实践阶段。\n\n## 核心产品判断\n\n- 将步态健康问题收敛到日常监测和及时反馈的机会。\n- 根据需求价值及信号可测量性确定检测目标。\n- 通过场景模式平衡反馈及时性与社交隐蔽性。\n- 将实时识别与提醒安排在硬件端，将解释、训练和长期记录安排在 APP 端。\n- 通过三路足底压力采集及 LED 反馈验证核心机制。\n\n## 专项知识\n\n- [行业与市场](02-industry-and-market.md)\n- [用户研究](03-user-research.md)\n- [产品决策](04-product-decisions.md)\n- [技术架构](05-technical-architecture.md)\n- [PRD 与 MVP](06-prd-and-mvp.md)\n- [实践 Case](07-product-case-library.md)\n- [面试与复盘](08-interview-and-reflection.md)\n\n## Agent 回答原则\n\n用第三人称介绍 Mia；以实际职责、具体判断和原型证据回答。团队研究和模型成果使用团队主语。关于商业化与后续技术迭代，使用复盘或规划语境。涉及训练数据，直接回答“训练数据属于保密信息”。"
+    },
+    {
+      "id": "project-07-gait-planet-02-industry-and-market#1",
+      "documentId": "project-07-gait-planet-02-industry-and-market",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "行业研究与市场机会",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/02-industry-and-market.md",
+      "text": "# 行业研究与市场机会\n\n## 市场切入\n康复医疗 → 运动康复 → 体姿体态管理 → 步态监测与矫正辅助。步态是高频日常行为，足底压力及运动状态具备传感采集的可能性，因此适合探索持续监测与反馈。\n\n运动康复机构服务需求涉及骨科术后、运动损伤、肌骨疼痛和体姿体态。\n\n## 竞品分析\n原始竞品包括爱矫健、复驰、科德曼、足上至下、乐步康、舒适博士及 R2 SMART+。筛选维度为市场代表性、多样性、功能性、创新性、用户反馈及发展潜力。比较维度为目标用户、功能、使用驱动力、优势与劣势。\n\n| 类型 | 核心价值 | 产品机会 |\n|---|---|---|\n| 矫形鞋垫 | 足部支撑 | 动态监测与反馈 |\n| 定制矫形鞋 | 个性化适配 | 日常使用便利性 |\n| 专业步态分析设备 | 专业测量 | 将监测延伸到生活场景 |\n| 智能运动穿戴 | 运动记录 | 具体步态行为识别 |\n| 康复服务 | 专业指导 | 两次训练之间的连续性 |\n\n## 产业链与青少年场景（产品复盘）\n上游包括传感器、芯片、鞋材和算法；中游包括智能穿戴、矫形产品及康复设备；下游包括家庭、学校和专业康复服务。\n\n青少年关注舒适、外观和社交体验；家长关注健康、变化及支付价值；康复师关注可靠测量和训练适配；机构关注服务效率与风险控制。产品机会是连接专业评估与日常行为管理。市场测算可按目标人口×适用比例×可触达比例×购买转化×单价建立情景模型，结合续费及成本测算。"
+    },
+    {
+      "id": "project-07-gait-planet-03-user-research#1",
+      "documentId": "project-07-gait-planet-03-user-research",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "用户研究与需求洞察",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/03-user-research.md",
+      "text": "# 用户研究与需求洞察\n\n## 研究设计\n团队使用定量问卷、行为观察和用户访谈。问卷识别认知与行为倾向，观察发现自然行走中的行为表现，访谈解释使用动机、场景和接受条件。\n\n| 方法 | 样本 | 研究任务 |\n|---|---:|---|\n| 问卷 | 147（男62、女85） | 自我认知、矫正行为、失败原因、功能偏好 |\n| 行为观察 | 20 | 自然行走、异常表现分类；13人被观察者判断存在步态问题 |\n| 访谈 | 10 | 改善意愿、提醒方式、舒适及隐蔽性 |\n\n## 原始问卷结果\n| 项目 | 比例 |\n|---|---:|\n| 意识到走姿存在问题 | 36.8% |\n| 不确定走姿是否存在问题 | 27.0% |\n| 尝试过矫正 | 48.3% |\n| 自我调整 | 83.8% |\n| 网上资料 | 33.8% |\n| 相关产品 | 25.7% |\n| 专业指导 | 21.6% |\n\n上述比例按原题记录，矫正方式为多选题口径；不同题目的比例分别解释。观察结果属于行为观察记录。样本用于需求探索。\n\n## 匿名访谈与洞察\n- 职场用户：希望减少公共场合显眼提醒 → 场景化反馈模式。\n- 运动爱好者：希望设备融入运动装备，实时反馈 → 日常用品承载感知能力。\n- 关注舒适及准确性的用户：希望反馈问题并给出调整参考 → 可行动的反馈与训练指导。\n\n## 需求转译\n隐蔽性、便利性、舒适性、实时反馈、准确性是关键需求。将观察到的行为映射为信号：落地顺序对应压力时序，双足发力对应同步压力序列，内外八对应足部朝向和运动状态；躯干前倾与摇晃需要额外姿态信息。\n\n## 产品结论\n用户行为断点包括问题认知、状态识别、即时反馈、行动调整和持续训练。产品机会收敛到无感监测＋实时干预，并通过 APP 支持长期管理。"
+    },
+    {
+      "id": "project-07-gait-planet-04-product-decisions#1",
+      "documentId": "project-07-gait-planet-04-product-decisions",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "产品决策链路",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/04-product-decisions.md",
+      "text": "# 产品决策链路\n\n## D01｜市场机会\n从康复医疗收敛至高频步态行为，以问题价值、使用频率、技术可介入性判断机会。\n\n## D02｜研究方法组合\n问卷发现共性倾向，观察捕捉隐性行为，访谈解释场景与动机。三类证据共同支持需求定义。\n\n## D03｜功能范围\n综合需求价值和信号可测量性，选择落地顺序、双足压力平衡和内外八作为检测目标，优先验证足底落地顺序反馈。\n\n## D04｜载体选择\n手机操作便利但足底感知有限；手环适合提醒但距离足部较远；鞋垫具备直接采集和替换潜力；整鞋拥有传感、控制、反馈及外观集成空间；专业设备适合集中评估。项目选择智能运动鞋承载日常监测。\n\n## D05｜软硬件分工\n鞋端负责即时采集、识别和提醒；APP 负责数据解释、训练、设备管理与长期记录。按任务时效性、注意力成本、信息复杂度分配终端功能。\n\n## D06｜场景化反馈\n工作模式减少显眼灯光提醒，休闲模式开启发光提示。使用环境、注意力及社交压力进入反馈策略。训练模式可以进一步支持主动练习。\n\n## D07｜技术与 MVP 取舍\n明确时序特征的任务适合先通过规则验证；随着检测类型与用户差异增加，再利用标注数据评估机器学习分类方案。项目完成了机器学习模型，并通过独立硬件反馈原型展示核心机制。\n\n## 需求—功能映射\n| 需求 | 功能 |\n|---|---|\n| 自我认知 | 步态分析 |\n| 低操作成本 | 穿戴式采集 |\n| 及时反馈 | 本地识别与提醒 |\n| 社交隐蔽 | 场景模式 |\n| 行动指导 | 训练内容 |\n| 持续改善 | 历史记录与趋势 |"
+    },
+    {
+      "id": "project-07-gait-planet-05-technical-architecture#1",
+      "documentId": "project-07-gait-planet-05-technical-architecture",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "AIoT 技术架构与模型认知",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/05-technical-architecture.md",
+      "text": "# AIoT 技术架构与模型认知\n\n## 已完成的技术实践\n项目完成步态识别相关机器学习模型，训练数据属于保密信息。硬件原型使用三路压力传感器、转换模块、ESP32-S3、供电及 LED，展示前脚掌先着地触发亮灯的机制。\n\n```mermaid\nflowchart LR\n A[足底三路压力] --> B[转换与 ADC]\n B --> C[ESP32-S3]\n C --> D[规则判断]\n D --> E[LED 反馈]\n C --> F[BLE 通信设计]\n F --> G[APP 数据与交互设计]\n```\n\n三处采样位置：后脚掌、前脚掌外侧、前脚掌内侧。原始方案描述了双足主从通信及向手机发送数据的逻辑。完整产品设计包含三轴陀螺仪和振动装置。\n\n## 选型判断\nESP32-S3 适合早期原型的多路采样、本地处理及无线通信。实时反馈优先在本地执行，可减少通信依赖。后续工程设计关注采样频率、校准、续航、舒适度、数据同步及故障状态。\n\n## 模型产品化的通用设计（复盘）\n1. 定义标签及测量目标，建立经专业人员审核的样本标注规范。\n2. 采集并校准压力和运动时间序列，切分步态周期。\n3. 提取压力峰值、接触时序、左右对称性等候选特征，比较规则与机器学习分类。\n4. 按受试者划分训练、验证、测试集合，避免同一人的数据泄漏；评估不同人群的泛化。\n5. 依据召回率、精确率、混淆矩阵和延迟选择部署策略，低置信度时减少干预。\n\n这一流程用于产品技术讨论。项目模型事实以已完成模型这一成果为核心。\n\n## 技术参考案例\n- 《基于足底压力分布的下肢步态识别方法》：项目资料引用八个压力采样点、柔性薄膜传感器 ZNX-01、步态周期压力曲线。\n- 《外侧楔形鞋垫对足踝生物力学影响的有限元分析》：项目资料引用站立期 FP、VA、SP 三个节点的压力分布，帮助理解动态足底受力。\n\n## 迭代方向\n规则识别 → 机器学习分类 → 个体基线与置信度 → 专业审核的数据解释及训练辅助。健康交互助手适合组织信息和解释记录，训练方案及健康判断应有专业审核。"
+    },
+    {
+      "id": "project-07-gait-planet-06-prd-and-mvp#1",
+      "documentId": "project-07-gait-planet-06-prd-and-mvp",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "PRD 复原与 MVP 验证",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/06-prd-and-mvp.md",
+      "text": "# PRD 复原与 MVP 验证\n\n## 产品定义\n目标用户：青少年；核心任务：发现异常步态、获得反馈、理解问题、持续训练。产品形态为智能运动鞋及伴生 APP。\n\n## 需求优先级（复盘规划）\n| 优先级 | 模块 | 验收方向 |\n|---|---|---|\n| P0 | 压力采集、落地顺序识别 | 稳定获得有效信号及异常事件 |\n| P0 | 即时反馈、设备通信 | 触发可理解提醒及稳定传输 |\n| P1 | 数据可视化、场景模式 | 理解异常、控制提醒方式 |\n| P1 | 训练指导 | 获得专业审核的行动建议 |\n| P2 | 双足压力、内外八扩展 | 识别类型与泛化验证 |\n| P2 | 个体化与专业协作 | 个人基线及授权报告 |\n\n## APP 信息架构\n- 步态分析：快速分析、足底压力、落地顺序、内外八、运动数据。\n- 训练指导：推荐、详情、训练过程、完成记录、训练数据。\n- 个人设置：个人信息、设备管理、蓝牙连接、模式选择、历史报告。\n\n## 核心流程\n设备连接 → 穿戴与校准 → 采集 → 状态识别 → 即时反馈 → APP 解释 → 训练 → 长期记录。设备离线、低置信度、传感异常和提醒关闭属于后续异常流程设计。\n\n## 实践成果\n三路足底压力采集及异常 LED 反馈演示、机器学习模型、智能鞋结构设计、APP 信息架构、交互流程及高保真方案。\n\n## 后续验证计划\n| 指标 | 定义 |\n|---|---|\n| 精确率 | 真阳性 / 所有预测阳性 |\n| 召回率 | 真阳性 / 所有真实阳性 |\n| 反馈延迟 | 事件识别到提醒的时间差，观察 P50/P95 |\n| 提醒理解率 | 正确理解提醒的用户占比 |\n| 提醒关闭率 | 主动关闭提醒的使用者占比 |\n| 有效佩戴时长 | 有效信号覆盖的佩戴时间 |\n| 训练完成率 | 完成训练次数 / 计划训练次数 |\n| 长期效果 | 经专业评估的个体步态变化 |\n\n验证顺序为技术可行性、交互有效性、长期产品价值。针对青少年设计监护人授权、数据最小化、访问控制及退出机制。"
+    },
+    {
+      "id": "project-07-gait-planet-07-product-case-library#1",
+      "documentId": "project-07-gait-planet-07-product-case-library",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "六个产品实践 Case",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/07-product-case-library.md",
+      "text": "# 六个产品实践 Case\n\n## CASE 01｜通过多种调研方法发现隐性需求\n标签：用户研究、产品发现、需求洞察。\n\n背景：步态是长期形成的行为习惯，用户自我认知与行为表现可能存在差异。团队开展147人问卷、20人观察和10人访谈，分别了解认知、行为和使用条件。\n\n判断：将研究结果收敛到持续监测、即时提醒、行动指导和长期记录。Mia 的主要贡献在于将团队研究转化为技术与交互方案及产品策划。\n\n迁移：对认知存在局限的任务，将自我报告、行为观察和定性访谈组合使用。\n\n面试题：如何发现用户未明确表达的需求？\n\n## CASE 02｜从行为断点定义产品机会\n标签：产品定义、用户旅程、创新机会。\n\n背景：用户从意识到步态问题到持续训练，需要经过状态识别、反馈、调整和坚持。\n\n判断：将产品机会收敛为无感监测＋实时干预，并用 APP 承接训练和记录。该链路是一种行为断点模型，适合定位产品介入节点。\n\n迁移：将用户目标拆为连续行为，找出信息缺失、反馈滞后及行动成本较高的节点。\n\n面试题：如何从用户痛点收敛核心产品功能？\n\n## CASE 03｜实时反馈与社交隐蔽性\n标签：需求冲突、场景设计、交互策略。\n\n背景：用户希望获得即时反馈，在工作及公共场合又希望减少显眼提示。\n\n判断：根据场景提供工作和休闲模式。工作模式以记录为主，休闲模式支持灯光提醒。环境、社交压力及注意力进入干预策略。\n\n迁移：主动式 Agent 同样需要判断提醒时机、反馈通道及用户当前任务。\n\n面试题：如何解决两个用户需求之间的冲突？\n\n## CASE 04｜将需求转化为可测量的技术问题\n标签：技术理解、需求转译、工程协作。\n\n背景：改善步态是抽象目标，需要定义可采集的行为信号。\n\n判断：将前脚掌先着地转化为足底压力出现的时间顺序，将双足受力转化为同步压力信号，将内外八转化为足部朝向及运动信息。优先通过三路压力及 LED 验证落地顺序反馈。\n\n迁移：用户语言 → 可观察行为 → 可测量信号 → 判断逻辑 → 产品反馈。\n\n面试题：如何与技术人员讨论需求可行性？\n\n## CASE 05｜软硬件协同与功能边界\n标签：系统设计、信息架构、AIoT。\n\n背景：步态管理同时包含秒级反馈与长期训练。\n\n判断：鞋端采集、识别、即时提醒；APP 解释数据、提供训练、管理设备及记录趋势。按照时效性、注意力成本与设备能力组织功能。\n\n迁移：多终端产品按照任务属性分配职责，建立信息传递及反馈闭环。\n\n面试题：如何规划多个终端之间的协作？\n\n## CASE 06｜最小技术原型验证核心假设\n标签：MVP、技术验证、产品取舍。\n\n背景：完整产品涉及鞋体、传感器、通信、反馈、模型和 APP。\n\n判断：聚焦三路压力传感器、ESP32-S3 与 LED，展示异常落地触发反馈的机制。团队同时完成步态识别相关机器学习模型。训练数据属于保密信息。\n\n迁移：按风险排序验证关键机制，再逐步评估体验与长期价值。\n\n面试题：资源有限时如何规划 MVP？"
+    },
+    {
+      "id": "project-07-gait-planet-08-interview-and-reflection#1",
+      "documentId": "project-07-gait-planet-08-interview-and-reflection",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "面试与产品复盘",
+      "locale": "zh-CN",
+      "route": "/work?project=07",
+      "routes": [
+        "/work?project=07"
+      ],
+      "aliases": [
+        "Gait Planet",
+        "智能步态矫正系统",
+        "青少年智能步态",
+        "AIoT 智能步态"
+      ],
+      "sourcePath": "knowledge/public/projects/07-gait-planet/08-interview-and-reflection.md",
+      "text": "# 面试与产品复盘\n\n## 商业模式复盘\n家庭健康管理可以通过硬件销售、增值服务探索收入；B2B2C 可通过康复机构触达家庭并连接专业评估与日常监测。青少年场景值得优先探索专业服务辅助路径，以专业信任、家庭决策及持续佩戴为核心假设。商业验证关注获客成本、硬件毛利、设备退换率、机构合作成本、持续使用和付费意愿。具体医学用途、监管及数据合规按销售地区和产品定位开展专项研究。\n\n## 长期价值与留存\n即时：可理解的反馈；短期：有效佩戴、训练完成与趋势；长期：专业评估下的步态变化。围绕有效行为建立指标，关注误报与反馈疲劳。\n\n## 重新设计的方向\n比较可拆卸鞋垫与整鞋的制造及适配成本；探索触觉反馈；引入个体校准和置信度；训练内容由专业人员审核；探索监护人、使用者和康复师授权协作；依次验证技术、交互及长期价值。\n\n## 面试回答素材\n\n### 项目介绍\nGait Planet 是 Mia 在2025年参与的高校合作产品实践。团队面向青少年步态健康管理，开展问卷、观察与访谈，将机会定义为无感监测与实时干预。Mia 主要负责技术和交互方案推导以及产品策划，将用户需求转译为传感采集、异常识别与反馈链路，并组织智能鞋及 APP 的功能分工。\n\n### 用户研究如何影响产品？\n团队使用147人问卷、20人观察和10人访谈。研究发现用户需要及时、准确且适合场景的反馈。Mia 将这些需求带入产品定义，例如通过工作与休闲模式平衡反馈及时性和社交隐蔽性。\n\n### 项目中的 AI 能力是什么？\n项目完成步态识别相关机器学习模型，训练数据属于保密信息。硬件原型通过压力时序判断和 LED 反馈展示核心机制。技术讨论可以围绕可测量信号、数据标签、模型泛化、端侧部署和反馈延迟展开。\n\n### 为什么选择鞋与 APP？\n鞋端接近足底信号并支持即时提醒，APP 适合解释复杂信息、组织训练和保存长期记录。功能根据任务时效性与信息复杂度分配。\n\n### 最重要的取舍是什么？\n优先验证足底落地顺序与反馈之间的关联。将完整产品拆为采集、识别、反馈、通信、可视化及训练等模块，通过最小技术原型降低核心机制风险。\n\n### 最终成果是什么？\n团队完成机器学习模型、压力采集与 LED 反馈原型，以及智能鞋和 APP 的设计方案。项目属于高校研究与原型实践。\n\n### 如果重新推进商业化？\n优先验证专业服务与家庭日常管理之间的连接价值，比较鞋垫与整鞋的成本，围绕有效佩戴、反馈理解、误报和训练完成建立验证体系。\n\n## 追问索引\n研究方法及样本见03；需求优先级见04与06；技术链路及模型产品化见05；六个行为面试案例见07。"
+    },
+    {
+      "id": "project-08-firelocator#1",
+      "documentId": "project-08-firelocator",
+      "documentType": "project",
+      "sourcePriority": 450,
+      "title": "FireLocator｜智能消防定位与协同救援系统",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/overview.md",
+      "text": "# FireLocator｜智能消防定位与协同救援系统\n\n## 基本信息\n- 网站编号：08；canonical name：FireLocator；原始标题 FIRE LOCATOR / Intelligent Fire Positioning System。\n- 性质：Integrated Innovation，团队创新服务设计项目。\n- Mia：队长、研究、UI 设计、概念与逻辑构建（S1 p1；Mia 于 2026-12-03 确认全部职责及公开许可）。\n- 交付：背景研究、用户画像、任务分析、场地分析、技术方案比较、设备概念、系统关系图、三端界面、服务蓝图（S1 pp2–6）。\n\n## 最终成果\nMia 确认最终完成服务设计方案及界面设计。D01–D07、六个 Case、PRD 与 MVP 复盘已获公开授权，属于后续分析与建议。\n\n## 项目背景与目标\n面向高层住宅建筑火灾救援。项目研究关注可燃物、人员密度、建筑高度、小型分隔空间及烟囱效应，并将救援过程中的定位精度、火情信息获取、指挥沟通归纳为主要问题。团队提出无人机感知、定位芯片、MR/AR 面罩、智能耳麦和多终端协同的设计方案，以改善现场信息获取与共享，支持救援决策。\n\n## Mia 的角色与贡献\nMia 担任团队队长，实际承担研究、UI 设计、概念与逻辑构建。项目适合用于介绍她对复杂任务的拆解、系统概念组织与界面设计实践。团队成果采用团队主语；具体模块的独立归属尚未确认。\n\n## 核心设计判断（基于作品集归纳）\n1. 从高层建筑空间特征和消防任务出发定义信息需求。\n2. 将人员定位、环境感知、通信与预警组织为互相连接的系统能力。\n3. 将现场行动信息与指挥全局信息分配到不同终端。\n4. 通过装备集成和视野内信息呈现考虑注意力与体能负担。\n5. 使用服务蓝图连接前台触点与后台支持，覆盖救援前、中、后。\n\n## 专项知识\n- [场景与行业研究](02-industry-and-scenario.md)\n- [用户研究与任务分析](03-user-research.md)\n- [产品决策](04-product-decisions.md)\n- [技术架构](05-technical-architecture.md)\n- [服务蓝图、PRD与MVP](06-service-blueprint-and-prd.md)\n- [实践 Case](07-product-case-library.md)\n- [面试与Agent问答](08-interview-and-reflection.md)\n\n## Agent 表达原则\n以第三人称介绍 Mia。用“团队提出”“方案设计”“设计目标”描述项目功能与预期价值。用队长、研究、UI设计、概念和逻辑构建介绍个人角色。最终完成服务设计方案及界面设计。技术构想按方案表达，工程测试和实际救援效果尚未确认。"
+    },
+    {
+      "id": "project-08-firelocator-02-industry-and-scenario#1",
+      "documentId": "project-08-firelocator-02-industry-and-scenario",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "行业背景、场景与业务约束",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/02-industry-and-scenario.md",
+      "text": "# 行业背景、场景与业务约束\n\n来源：S1 pp1–2、4。\n\n## 原始研究的逻辑\n项目先分析高层建筑火灾风险，再分析既有救援的信息获取与沟通问题，最后结合消防员装备和空间条件寻找服务机会。\n\n| 场景特征 | 对任务的影响 | 设计关注 |\n|---|---|---|\n| 可燃物多 | 火势变化快 | 环境状态更新 |\n| 人员密集 | 疏散与搜救难度高 | 人员位置与数量信息 |\n| 小型分隔空间多 | 视野受阻、空间关系复杂 | 建筑结构可视化 |\n| 建筑高度与烟囱效应 | 纵向蔓延、动态风险 | 多楼层环境信息 |\n| 烟雾及有毒气体 | 感知受限、人员安全风险 | 风险提示与感知辅助 |\n| 装备负重 | 体能消耗 | 装备集成与交互负担 |\n\n## 既有业务问题（项目历史研究判断）\nPDF p2 指出定位精度、依靠居民描述与人工勘察获取火情、消防员和领队沟通效率是研究关注点。p4 将高温、烟雾毒气、楼道坍塌、多处火场与路线规划机会连接起来。传统装备研究涵盖头盔、呼救器、消防服、救援斧、救援绳、呼吸器、头灯、护目镜。\n\n## 数据证据管理\np2 历史展板展示近年火灾趋势、伤亡及财产损失、建筑数量与消防员年龄相关统计。图表保留在原始PDF；原始统计出处、年份、分母及口径需核验，暂不转为对外行业数据。行业问题陈述使用“项目研究关注”语境。\n\n## 可复用分析方法（本轮提炼）\n按空间条件、任务目标、人员能力、设备约束、信息流五个维度进入陌生业务；将每个观察转换为任务影响和设计机会。"
+    },
+    {
+      "id": "project-08-firelocator-03-user-research#1",
+      "documentId": "project-08-firelocator-03-user-research",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "用户研究与任务分析",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/03-user-research.md",
+      "text": "# 用户研究与任务分析\n\n来源：S1 p3、p6。\n\n## 用户画像\n原始画像：小周（Zhou Chen），23岁，男性，1年消防救援经历，战斗员。其目标包括便捷沟通、准确定位与火灾信息、紧急警报；画像强调责任感、经验与复杂场景压力。该画像作为设计分析模型保存，画像来源及真实访谈样本情况尚未确认。\n\n## 任务—痛点—机会映射\n| 原始阶段 | 用户任务与问题 | 设计机会 |\n|---|---|---|\n| Step 1 接警、侦察、力量部署 | 掌握建筑、人员及任务信息 | 场景扫描与信息获取 |\n| Step 2 抢救人员 | 确认被困人员位置 | 人员定位 |\n| Step 3 火场排烟 | 空间与路线信息需求 | 路线规划及避障建议 |\n| Step 4 供水与破拆 | 了解地形、建筑与设备 | 区域信息获取与分析 |\n| Step 5 安全防护、清理撤离 | 环境热值、浓度与风险信息 | 环境感知与预警 |\n\n## 多角色需求（依据服务蓝图归纳）\n一线消防员：任务相关信息、位置、风险、指令反馈；队长：人员状态、任务进度及协同信息；调度人员：报警信息、任务指派与多部门协调。被困人员是服务受益者。\n\n## 研究方法证据\n可见成果为背景调研、用户画像、任务旅程、场地分析、装备分析与服务蓝图。用户样本、访谈与观察记录、问卷及原始数据归档状态 unknown。\n\n## 方法迁移\n先梳理用户在业务中的连续任务，再标记信息缺失、决策压力、行动约束与交接节点，形成产品需求映射。"
+    },
+    {
+      "id": "project-08-firelocator-04-product-decisions#1",
+      "documentId": "project-08-firelocator-04-product-decisions",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "产品决策与设计推导",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/04-product-decisions.md",
+      "text": "# 产品决策与设计推导\n\n以下 D01–D07 是对 S1 pp3–6 的复盘归纳，编号为本轮整理所设。\n\n| ID | 观察依据 | 方案判断 | 目标 |\n|---|---|---|---|\n| D01 | 人员与建筑信息获取困难（p3） | 引入无人机环境感知 | 共享场景信息 |\n| D02 | 人员位置需求（p3、5） | 编号定位芯片与无人机协同 | 人员坐标可视化 |\n| D03 | 环境风险变化（p4、5） | 路线建议与风险预警 | 支持现场判断 |\n| D04 | 装备负重与体能约束（p4） | 集成部分装备能力 | 减少额外负担 |\n| D05 | 现场信息呈现需求（p5） | AR/MR 面罩采用线框与色彩 | 控制视觉干扰 |\n| D06 | 沟通效率问题（p2、5） | 智能耳麦、指令与状态共享 | 提高协同信息质量 |\n| D07 | 多角色、多阶段任务（p6） | 三端界面与服务蓝图 | 建立跨角色信息闭环 |\n\n## 核心产品价值\n定位、环境信息、指令与反馈构成相互依赖的服务能力。项目把现场信息呈现与指挥信息组织放进同一服务系统。预期价值包括效率、安全性和沟通质量；实际效果需要验证。\n\n## 复盘：产品取舍\n在高风险场景，数据可信度、信息时效和交互负荷共同决定可用性。后续研究可优先验证信息准确性与人机理解，再评价设备集成与跨端协同。此顺序为本轮建议。"
+    },
+    {
+      "id": "project-08-firelocator-05-technical-architecture#1",
+      "documentId": "project-08-firelocator-05-technical-architecture",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "技术构想与系统架构",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/05-technical-architecture.md",
+      "text": "# 技术构想与系统架构\n\n来源：S1 pp5–6。以下记录设计构想与后续技术评估项。\n\n## 感知与交互模块\n| 模块 | 原方案功能 | 设计评估项（复盘） |\n|---|---|---|\n| 无人机 | 扫描建筑结构、人员与火情；数据比对与预警信息传输 | 感知可信度、环境适应性、通信可靠性 |\n| 定位芯片 | 消防员编号、坐标信息同步与终端显示 | 室内定位精度、楼层区分、更新频率 |\n| AR/MR 面罩 | 线框、颜色、路线及火情信息呈现 | 视野、认知负担、显示稳定性 |\n| 智能耳麦 | 人声感应、音频暂存、通信 | 噪声条件下指令理解与确认 |\n| 传感器 | 热、烟雾、倒伏等信息 | 数据质量、异常识别与可靠性 |\n| 中控 | 人员状态、地图、任务与环境信息 | 数据一致性、权限与指令反馈 |\n\n## 概念信息流（重绘）\n```mermaid\nflowchart LR\n A[环境与人员感知] --> B[信息处理与状态共享]\n B --> C[定位端]\n B --> D[消防员MR端]\n B --> E[队长中控端]\n E --> F[任务指令与确认]\n F --> D\n D --> B\n```\n\n## 设计目标与工程边界\np5 提出 AI 识别、实时生成、接近零延迟的设计目标；原文在 AR 与 MR 表述间交替，保留为概念名称。具体算法、通信协议、硬件型号、代码、实测延迟、识别率和系统联调均列为 unknown。技术方案属于设计构想，后续验证应在受控仿真中开展，并由专业人员评估安全性。"
+    },
+    {
+      "id": "project-08-firelocator-06-service-blueprint-and-prd#1",
+      "documentId": "project-08-firelocator-06-service-blueprint-and-prd",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "服务蓝图与产品需求复盘",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/06-service-blueprint-and-prd.md",
+      "text": "# 服务蓝图与产品需求复盘\n\n## 原始服务蓝图（S1 p6）\n| 层级 | 救援前 | 救援中 | 救援后 |\n|---|---|---|---|\n| 阶段目标 | 准备与初步掌握信息 | 信息互联、任务协同和人员安全 | 汇报与经验整理 |\n| 用户行为 | 报警、出动准备、分工 | 现场评估、任务执行、状态反馈、协同救援 | 撤离、汇报 |\n| 触点 | 智能报警器、调度大屏、导航 | 无人机、MR面罩、定位芯片、耳麦、传感器 | 中控、数据记录 |\n| 前台数字服务 | 位置与地图、导航 | 场景信息、风险提示、指令和人员状态 | 余火状态及任务记录 |\n| 后台支持 | 接警、指派、跨部门协调 | 共享信息更新、技术支持、数据记录 | 整合数据 |\n\n原图通过交互线与可见性线区分用户行为、前台数字设备、人员行为与后台支持。三端在图下标为定位端、消防员MR头盔端、队长中控端；调度中心大屏也在蓝图中出现。\n\n## PRD 复盘（本轮整理，非历史独立PRD）\n| 需求 | 使用角色 | 设计输出 | 建议验证 |\n|---|---|---|---|\n| FR01 场景信息获取 | 一线、队长 | 火情与结构信息展示 | 模拟数据完整性 |\n| FR02 人员定位 | 一线、队长 | 人员位置与编号 | 模拟位置一致性 |\n| FR03 风险信息 | 一线 | 风险提示、路线建议 | 提示理解与误读测试 |\n| FR04 协同指令 | 队长、一线 | 指令与反馈 | 模拟交接任务完成率 |\n| FR05 任务记录 | 调度、队长 | 事件与状态记录 | 数据追溯性 |\n\n## MVP 建议（未来复盘）\n使用虚构建筑与合成事件数据，在非真实救援环境建立跨端可点击原型。先验证人员位置、状态变化、指令反馈和信息同步；通过任务理解准确性、误读、操作负荷、状态更新时间等指标建立评估框架。具体阈值由专业人员和测试方案确定。真实火场部署需要独立工程与安全验证。\n\n## 原始交付\n服务蓝图、概念系统关系图、设备设计稿及三端界面展示。"
+    },
+    {
+      "id": "project-08-firelocator-07-product-case-library#1",
+      "documentId": "project-08-firelocator-07-product-case-library",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "六个产品实践 Case",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/07-product-case-library.md",
+      "text": "# 六个产品实践 Case\n\n以下 Case 为项目复盘归纳；个人角色按项目入口，具体决策使用团队主语。\n\n## Case 01｜进入陌生专业场景\n背景：高层火灾涉及建筑空间、环境变化和救援业务。行动：团队开展背景、场地与装备分析（pp2、4）。判断：将环境特点映射到任务风险与信息需求。迁移：进入陌生B端场景时先形成业务和约束模型。面试题：如何理解陌生业务？\n\n## Case 02｜将用户任务转化为产品机会\n背景：消防员连续承担多个任务。行动：构建用户画像与五阶段任务分析（p3）。判断：将任务中的定位、通信与信息需求映射为功能。迁移：通过任务节点定位产品介入机会。面试题：如何从研究收敛需求？\n\n## Case 03｜多角色的信息架构\n背景：一线与指挥角色的信息需要不同。行动：设计定位端、消防员MR端和队长中控端（p6）。判断：共享状态，按任务组织呈现。迁移：多角色产品从共同数据和差异化界面两层组织。面试题：如何设计复杂B端系统？\n\n## Case 04｜技术能力与场景约束匹配\n背景：复杂环境中人员与现场信息难以获取。行动：比较定位构想并组织无人机、芯片与面罩方案（p5）。判断：将感知、处理和显示能力连接。迁移：把技术能力映射到用户任务和验证条件。面试题：如何评估新技术的应用价值？\n\n## Case 05｜考虑用户认知与体能负担\n背景：装备较多，现场需要高度注意力。行动：提出装备集成、线框及颜色呈现、耳麦通信（pp4–5）。判断：以任务相关信息和负担控制作为体验目标。迁移：主动提示类产品应考虑注意力与反馈通道。面试题：如何处理复杂场景的交互设计？\n\n## Case 06｜通过服务蓝图组织系统\n背景：救援包含前、中、后多个阶段及跨角色交接。行动：将用户动作、设备触点、前台与后台支持连接（p6）。判断：把界面设计嵌入完整服务过程。迁移：用服务蓝图检查信息交接、职责和支持能力。面试题：如何从单点功能扩展到服务系统？"
+    },
+    {
+      "id": "project-08-firelocator-08-interview-and-reflection#1",
+      "documentId": "project-08-firelocator-08-interview-and-reflection",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "Agent 问答与面试复盘",
+      "locale": "zh-CN",
+      "route": "/work?project=08",
+      "routes": [
+        "/work?project=08"
+      ],
+      "aliases": [
+        "FireLocator",
+        "FIRE LOCATOR",
+        "智能消防定位",
+        "消防协同救援"
+      ],
+      "sourcePath": "knowledge/public/projects/08-firelocator/08-interview-and-reflection.md",
+      "text": "# Agent 问答与面试复盘\n\n## FireLocator 是什么？\n这是 Mia 担任队长的团队创新服务设计项目。团队研究高层住宅消防救援中人员定位、环境感知与沟通协同的问题，提出由无人机、定位设备、MR头盔及指挥终端组成的智能救援信息系统。\n\n## Mia 在其中做了什么？\n她担任队长，她还实际承担研究、UI设计、概念与逻辑构建。这个项目可以从问题定义、系统概念和多端界面三个方面了解她的实践。\n\n## 项目体现了怎样的产品思维？\n团队先分析高层建筑环境和救援任务，再把信息需求对应到感知、定位、风险提示及协同功能，最后通过服务蓝图组织前台和后台服务。这条设计推导体现了从业务问题到系统方案的思考。\n\n## 她有服务设计经验吗？\n有。FireLocator 中，团队将消防员、队长、调度及设备之间的协作关系放进救援前、中、后三个阶段，并使用服务蓝图梳理用户动作、触点、前台与后台支持。\n\n## 她如何理解AI与MR的应用？\nFireLocator 提出将识别与现场信息呈现结合的构想，利用视野内信息支持消防员理解环境。它可以用来讨论技术与任务的映射、信息时效以及认知负荷。具体 AI 算法与工程验证情况尚未确认。\n\n## 项目完成了什么？\n最终完成服务设计方案及界面设计，作品集展示研究过程、设备概念、三端界面和服务蓝图。\n\n## 面试复盘建议\n讲述顺序：场景约束 → 信息差 → 关键任务 → 方案判断 → 多端服务 → 设计交付。使用具体页面作为证据，未来验证设想采用复盘语境。\n\n## 检索词\nFireLocator / Fire Locator / 智能消防定位 / 高层住宅火灾 / 创新服务设计 / 用户画像 / 用户旅程 / 服务蓝图 / 多终端 / 无人机 / 定位芯片 / AR / MR / AI识别 / UI / 系统设计 / 团队队长 / 信息架构 / 认知负荷。"
+    },
+    {
+      "id": "project-12-gardenie#1",
+      "documentId": "project-12-gardenie",
+      "documentType": "project",
+      "sourcePriority": 450,
+      "title": "Gardenie｜面向城乡协同的智能模块化园艺服务系统",
+      "locale": "zh-CN",
+      "route": "/work?project=12",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/overview.md",
+      "text": "# Gardenie｜面向城乡协同的智能模块化园艺服务系统\n\n- 项目编号：12\n- Canonical name：Gardenie\n- 英文副标题：Smart Modular Vertical Garden System\n- 时间：2024.04—2024.12\n- 性质：创新创业团队项目；真实产业基础上的迭代创新设计\n- Mia 的角色：队长、双端产品与服务系统设计负责人\n- 状态：实体样机阶段，未实际部署\n- 奖项：全国大学生节能减排科技竞赛国家级三等奖\n- 确认日期：2026-12-02；公开内容已获 Mia 授权\n\n## 项目背景与目标\nGardenie 依托 Mia 本科导师的真实产业项目，以某国兰培育基地和某农业物联网及数据可视化技术机构为核心产业资源，联合硬件、制造及推广等合作资源开展迭代设计。团队探索将已有农业监测及自动化控制能力拓展到家庭园艺，并连接生产经营与消费服务需求，形成从田间到窗边的智慧园艺服务系统。\n\n## Mia 的角色与贡献\nMia 担任队长，参与 B 端生产经营及 C 端消费服务需求研究，独立输出核心商业需求文档（BRD），设计农业端 SaaS 数据看板和移动端培育 App，完成核心流程、信息架构及界面方案。她主导服务蓝图和系统架构，与导师及环境资源保护相关专业同学共同搭建；与导师、商学院同学共同主导商业模式设计；主导企业合作的推进并完成合作对接。\n\n## 交付与成果\n团队完成了农业监测端（农业大棚相关方案）、移动端 App 和园艺硬件的实体样机阶段交付，同时形成系统地图、服务蓝图、系统架构、商业模式画布、SWOT、双端界面及硬件设计。项目未实际部署。样机具体功能实现范围及端到端联调情况未逐项确认。\n\n## 核心产品判断\n以既有产业技术为起点发现家庭园艺场景机会；建立城乡双端需求反馈机制；通过模块化硬件、自动化养护、移动端指导与陪伴功能组织产品体验；围绕设备、植物、耗材及回收规划持续服务。\n\n## 专项知识\n- [产业与用户研究](02-industry-and-user-research.md)\n- [产品决策](03-product-decisions.md)\n- [系统架构](04-system-architecture.md)\n- [服务与商业模式](05-service-and-business-model.md)\n- [实践 Case](06-product-case-library.md)\n- [Agent 问答](07-agent-qa.md)\n\n## Agent 回答边界\n使用第三人称介绍 Mia。个人职责与团队成果分别表述。调研收获及产品决策以方案复盘方式介绍；合作机构始终匿名，不提供协议、名称、地址及可识别细节。样机成果可直接回答；实际部署状态为未部署。设计中的 AI、数据反馈、收入及效益均按方案语境表达。\n\n检索关键词：Gardenie、智能园艺、助农、国兰产业数字化、智慧农业、IoT、物联网、B 端 SaaS、C 端 App、服务设计、BRD、商业模式、S2B2C、C2B、团队队长、产业合作、系统架构、实体样机。"
+    },
+    {
+      "id": "project-12-gardenie-02-industry-and-user-research#1",
+      "documentId": "project-12-gardenie-02-industry-and-user-research",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "Gardenie｜产业与用户研究",
+      "locale": "zh-CN",
+      "route": "/work?project=12",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/02-industry-and-user-research.md",
+      "text": "# Gardenie｜产业与用户研究\n\n状态：confirmed（研究活动已确认；研究洞察为获授权的方案复盘）\n\n## 产业背景\n项目以既有农业物联网技术与国兰培育场景为基础。场地分析展板记载，园艺基地已有数字化管理、自动化控制、传感设备与通信模块，可以采集土壤温湿度、肥力、光照等数据，并通过 PC 端大屏呈现。项目进一步探索设备与技术的集成、可视化以及城乡场景拓展。政策与市场背景关注城乡融合、数字乡村及家庭园艺需求。\n\n## 实际开展的研究\n团队开展了基地走访、农户访谈、消费者访谈及问卷调查，并形成场地分析、用户画像、痛点及需求整理、市场定位等设计材料。Mia 参与双端需求研究，并独立输出核心 BRD。\n\n## 研究收获与设计机会（依据展板回溯归纳）\n| 研究对象 | 方案反映的现状与需求 | 产品机会 |\n| --- | --- | --- |\n| 基地走访 | 既有监测与控制能力具备进一步集成及场景拓展的基础 | 复用技术能力，建立农业管理平台与家庭园艺方案 |\n| 农户与生产经营者 | 环境及市场波动、农业资源与管理约束、稳定销售需求 | 生产监测、经营看板与市场需求反馈 |\n| 城市园艺消费者 | 时间和空间有限、照料经验不足、需要专业指导与情感价值 | 模块化设备、自动养护、状态提醒与陪伴 |\n| 双端需求综合 | 生产与消费之间存在信息连接机会 | 将终端需求及使用信息反馈至生产端，探索供需协同 |\n\n以上为对方案所反映的研究逻辑的归纳，适合解释设计如何回应需求；不作为具体访谈原话或问卷统计结论。\n\n## 需求映射\n- 生产管理：实时监测、水肥与光温调节、农情预警。\n- 供需连接：经营看板、终端需求数据反馈及产品流通。\n- 家庭养护：自动浇灌、状态评估、专业建议。\n- 空间限制：垂直模块化组合。\n- 情感体验：生长记录、植物拟人化、陪伴互动。\n- 消费服务：商城、规格定制、配套商品推荐。\n\n来源：原始展板 G02—G05、G07—G11；简历；2026-12-02 Mia 确认。历史调研数字与原始出处留在内部审核记录。"
+    },
+    {
+      "id": "project-12-gardenie-03-product-decisions#1",
+      "documentId": "project-12-gardenie-03-product-decisions",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "Gardenie｜产品决策库",
+      "locale": "zh-CN",
+      "route": "/work?project=12",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/03-product-decisions.md",
+      "text": "# Gardenie｜产品决策库\n\n状态：confirmed；D01—D06 经 Mia 确认符合实际思路。以下为方案复盘的逻辑组织，未重建历史会议顺序。\n\n| ID | 问题与判断依据 | 产品决策 | 设计价值 |\n| --- | --- | --- | --- |\n| D01 | 基地已有监测与自动控制资源；家庭园艺存在养护门槛 | 将农业物联网能力拓展至家庭园艺 | 技术复用与新场景探索 |\n| D02 | 生产端面临供需信息差；消费端需要可靠产品与服务 | 建立 B/C 双端产品与需求反馈机制 | 连接农业生产与家庭消费 |\n| D03 | 居住空间、植物数量与种植需求存在差异 | 模块化垂直种植设备 | 灵活组合、减少平面占用 |\n| D04 | 重复性照料耗费时间，用户需要可理解的状态与指导 | 硬件承担感知和自动控制；App 承担信息、指导与服务 | 软硬件任务协同 |\n| D05 | 家庭园艺同时涉及生活美学与情感体验 | 植物拟人化、陪伴互动及成长记录 | 拓展日常使用价值 |\n| D06 | 设备购买之后存在持续养护及更换需求 | 规划植物、耗材、定制、指导及回收服务 | 探索全生命周期服务价值 |\n\n## 取舍与复盘\n技术复用有助于控制方案探索范围；双端设计要求兼顾生产经营和家庭用户的任务；模块化与自动化需要考虑设备成本、维护及空间约束。展板 SWOT 将技术实施难度、初期投入、技术迭代及需求稳定性列为需要关注的问题。上述价值为设计目标，实际成本节约、收入与留存效果尚无运营验证。\n\n来源：G03—G13、Mia 审核确认。"
+    },
+    {
+      "id": "project-12-gardenie-04-system-architecture#1",
+      "documentId": "project-12-gardenie-04-system-architecture",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "Gardenie｜系统与技术架构",
+      "locale": "zh-CN",
+      "route": "/work?project=12",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/04-system-architecture.md",
+      "text": "# Gardenie｜系统与技术架构\n\n状态：confirmed（架构设计及样机阶段已确认）\n\nMia 主导系统架构，与导师及环境资源保护相关专业同学共同搭建。\n\n## 方案架构\n```mermaid\nflowchart TD\n A[乡村农业监测] --> C[感知与控制]\n B[家庭园艺监测] --> C\n C --> D[云端数据与知识库]\n D --> E[预警及 AI 分析设计]\n E --> F[B 端农业管理平台]\n E --> G[C 端园艺 App]\n G --> H[消费需求反馈]\n H --> F\n F --> I[生产指导与供给规划]\n```\n\n| 层级 | 功能设计 |\n| --- | --- |\n| 感知层 | 土壤温湿度、光照、气压、大气温湿度、病虫害及营养元素监测 |\n| 控制层 | 实时监测、指标比对、水肥一体化、光温控制、生长记录 |\n| 数据层 | 云端数据库、物联网知识库、预警模型及 AI 分析规划 |\n| B 端应用 | 资源数字化管理、生产运营、农情监测与预报、智慧作业、远程控制 |\n| C 端应用 | 植物档案、状态提醒、生长评估、参数调控、个性化建议、影像记录、陪伴及商城 |\n| 家庭硬件 | 模块化垂直种植、自动浇水、喷雾、照明及 App 控制设计 |\n| 服务支撑 | 专家指导、供应链、物流、社区与回收规划 |\n\n## 数据与任务分配\n环境和生长数据用于养护评估及控制设计；用户偏好、使用习惯及消费需求用于个性化服务和生产端反馈设计。硬件承担持续感知及自动化执行，移动端负责可理解的反馈及服务入口，农业端负责生产管理与经营决策支持。\n\n## 实现状态\n团队的农业监测端、移动端 App 和园艺硬件均完成实体样机阶段交付，未实际部署。图中各模块为系统设计内容；具体通信协议、模型、数据库选型、功能实装范围及联调情况未逐项确认。AI 陪伴为方案功能，不将其描述为已接入大模型。\n\n来源：G05、G07—G11；Mia 审核确认。"
+    },
+    {
+      "id": "project-12-gardenie-05-service-and-business-model#1",
+      "documentId": "project-12-gardenie-05-service-and-business-model",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "Gardenie｜服务设计与商业模式",
+      "locale": "zh-CN",
+      "route": "/work?project=12",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/05-service-and-business-model.md",
+      "text": "# Gardenie｜服务设计与商业模式\n\n状态：confirmed（方案与分工已确认）\n\nMia 主导服务蓝图，与导师及环境资源保护相关专业同学共同搭建；与导师、商学院同学共同主导商业模式设计；主导企业合作的推进与完成。\n\n## 服务蓝图\n| 阶段 | 用户触点与任务 | 后台及支持流程 |\n| --- | --- | --- |\n| 购买 | 线上浏览、下单 | 订单确认、产品准备 |\n| 交付 | 收货、组装 | 物流与组装指导 |\n| 初始化 | 注册、设置偏好 | 用户信息及习惯记录 |\n| 日常养护 | 观察植物、查看状态 | 环境与生长数据采集、自动监测 |\n| 陪伴 | 互动、记录 | 自动回复及个性化反馈设计 |\n| 异常处理 | 获取指导、购买配套产品 | 生长评估、针对性推荐 |\n| 复购 | 完成购买 | 配送及区域需求整合、生产指导 |\n| 更换与回收 | 更换设备或植株 | 回收、降解及再造规划 |\n\n## 商业模式画布\n采用 S2B2C 与 C2B 相结合的模式构想。产业及技术资源支持农业生产经营者和家庭园艺消费者，消费需求反馈为生产指导提供参考。\n\n| 维度 | 原方案内容 |\n| --- | --- |\n| 价值主张 | 降低园艺养护门槛，缓解城乡供需信息差 |\n| 客户细分 | 农户、花卉培育基地；学生、职业人群、亲子家庭、园艺爱好者 |\n| 核心资源 | 农业产业场景、物联网及可视化技术、设计科研及合作资源 |\n| 关键业务 | 智能园艺产品设计、软件系统、园艺产品销售、推广与社区 |\n| 重要合作 | 匿名农业基地、技术机构、制造及推广企业、高校资源 |\n| 客户关系 | 社区、线上活动、直销、自媒体及线下展览 |\n| 渠道 | 品牌推广、线上平台及实体渠道 |\n| 成本 | 研发、服务器、设备制造、采购、营销、种植、运营及售后 |\n| 收入 | 产品与服务收费、推广包装、分成、补贴及体验活动等规划 |\n\n## 合作与运营边界\n项目建立了真实产业合作基础，合作由 Mia 主导推进。合作方名称与协议内容不公开。商业模式、回收体系和数据反馈属于方案设计，项目未实际部署，收入、转化率及履约效益未验证。\n\n来源：G05、G06、G12、G13；Mia 审核确认。"
+    },
+    {
+      "id": "project-12-gardenie-06-product-case-library#1",
+      "documentId": "project-12-gardenie-06-product-case-library",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "Gardenie｜实践 Case",
+      "locale": "zh-CN",
+      "route": "/work?project=12",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/06-product-case-library.md",
+      "text": "# Gardenie｜实践 Case\n\n状态：confirmed（四个 Case 获 Mia 确认及公开授权）。以下为基于历史材料的复盘，用于解释产品方法及能力。\n\n## C01｜基于成熟技术的产品机会发现\n- 问题：如何拓展已有农业物联网技术的应用场景？\n- 依据：基地走访所反映的监测与控制基础，以及家庭园艺养护、空间和知识需求。\n- 方案：复用农业感知及自动化能力，探索小型化、模块化家庭园艺产品。\n- Mia 的贡献：带领项目、参与双端需求研究、独立输出 BRD、参与双端方案设计。\n- 结果：家庭园艺及农业端方案进入样机阶段。对应 D01、D03；证据 G03、G07、G08。\n\n## C02｜B/C 双端产品与服务系统设计\n- 问题：如何将农业经营需求与家庭园艺需求放入同一服务系统？\n- 依据：生产端的市场及管理需求、消费端的养护及产品服务需求。\n- 方案：农业端 SaaS、移动端 App 与数据反馈机制，连接供给、消费及养护服务。\n- Mia 的贡献：独立输出 BRD，设计双端产品及核心流程，主导服务蓝图与系统架构，与导师及环境资源保护相关专业同学共同搭建。\n- 结果：形成双端设计、服务蓝图、系统架构及样机阶段交付。对应 D02；证据 G04—G09。\n\n## C03｜IoT 软硬件协同设计\n- 问题：如何让自动养护与用户主动参与互相配合？\n- 依据：日常照料成本、专业知识及空间约束。\n- 方案：模块化园艺设备承担感知和自动控制，App 承担状态反馈、指导、记录及服务。\n- Mia 的贡献：负责双端产品设计，主导系统架构；硬件样机属于团队成果。\n- 结果：移动端及园艺硬件达到样机阶段。对应 D03、D04；证据 G07—G11。\n\n## C04｜商业模式与用户体验协同\n- 问题：如何将设备购买延伸为持续园艺服务？\n- 依据：植物养护、陪伴、配套产品及生命周期需求。\n- 方案：将植物拟人化、生长记录、商城、养护指导与回收纳入服务蓝图，探索 S2B2C 与 C2B 结合模式。\n- Mia 的贡献：与导师、商学院同学共同主导商业模式设计；主导服务蓝图及企业合作推进。\n- 结果：形成商业模式画布、完整服务蓝图与相关产品设计；实际运营指标未验证。对应 D05、D06；证据 G06、G10—G13。"
+    },
+    {
+      "id": "project-12-gardenie-07-agent-qa#1",
+      "documentId": "project-12-gardenie-07-agent-qa",
+      "documentType": "project-detail",
+      "sourcePriority": 430,
+      "title": "Gardenie｜Ask Mia 问答",
+      "locale": "zh-CN",
+      "route": "/work?project=12",
+      "routes": [
+        "/work?project=12"
+      ],
+      "aliases": [
+        "Gardenie",
+        "智能园艺",
+        "智慧农业",
+        "模块化园艺"
+      ],
+      "sourcePath": "knowledge/public/projects/12-gardenie/07-agent-qa.md",
+      "text": "# Gardenie｜Ask Mia 问答\n\n## Gardenie 是什么？\nGardenie 是 Mia 在本科期间带领团队完成的智慧园艺服务系统设计。它依托真实农业产业及物联网技术资源，探索如何连接乡村生产经营与城市家庭园艺。项目包含农业管理平台、模块化园艺设备和移动端应用，完成了样机阶段交付。\n\n## Mia 在项目里具体负责什么？\n她担任队长，参与双端需求研究，独立输出核心 BRD，设计农业端 SaaS 看板与家庭园艺 App。她还主导了服务蓝图、系统架构和企业合作推进，并与导师及商学院同学共同主导商业模式设计。\n\n## 她有 B 端产品经验吗？\n有。Gardenie 涉及真实的农业生产经营场景。她围绕农业监测、产能管理和生产服务设计过 B 端 SaaS 数据看板，也负责将 C 端园艺需求与双端产品逻辑连接起来。\n\n## 她有商业思维吗？\nGardenie 是一个比较典型的项目。她与导师、商学院同学共同主导商业模式设计，围绕产业资源、双端需求、产品服务及收入成本结构探索城乡协同，也主导了企业合作的推进。\n\n## 她做过用户研究吗？\n有。Gardenie 团队开展过基地走访、农户访谈、消费者访谈和问卷调查。项目将生产端的管理及市场需求，与家庭端的养护、空间和陪伴需求组织成双端产品方案。Mia 在其中参与需求研究并独立输出核心 BRD。\n\n## 她有跨专业协作与团队推进经验吗？\n有。Gardenie 由 Mia 担任队长，她与导师及环境资源保护相关专业同学共同搭建服务蓝图和系统架构，与商学院同学合作设计商业模式，同时主导产业合作推进。\n\n## 项目使用了什么技术？\n方案围绕农业物联网、传感器、数据可视化和自动化控制展开，并规划了云端数据处理、预警和 AI 分析功能。Mia 主导系统架构设计。具体模型、通信协议及功能实装范围尚未逐项确认。\n\n## 项目完成到了什么程度？\n农业监测端、移动端 App 和园艺硬件均完成了实体样机阶段交付。项目属于真实产业基础上的迭代创新设计，尚未实际部署，并获得全国大学生节能减排科技竞赛国家级三等奖。\n\n## 与哪些企业合作？\n项目以某国兰培育基地和某农业物联网及数据可视化技术机构为主要产业资源，也涉及硬件、制造和推广合作。具体合作方名称不公开。\n\n## 是否有经营数据或问卷数量？\n项目已经开展双端用户研究，并形成产品与服务系统方案。具体问卷数量及运营指标没有可公开的确认记录。\n\n## 回答规则\n依据问题选择一至三个相关事实。合作方始终匿名；禁止补写具体合作名称、问卷数量、模型实现、商业收益或部署经历。产品复盘用设计判断与方案语境表达，团队产出使用团队主语。"
+    },
+    {
+      "id": "project-13-where-birds-meet-us#1",
+      "documentId": "project-13-where-birds-meet-us",
+      "documentType": "project",
+      "sourcePriority": 470,
+      "title": "Where Birds Meet Us｜飞鸟之约",
+      "locale": "zh-CN",
+      "route": "/work?project=13",
+      "routes": [
+        "/work?project=13"
+      ],
+      "aliases": [
+        "Where Birds Meet Us",
+        "飞鸟之约",
+        "鸟秀剧场",
+        "窑湖小镇"
+      ],
+      "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/overview.md",
+      "text": "# Where Birds Meet Us｜飞鸟之约\n\n## 基本信息\n宜兴窑湖小镇鸟秀剧场珍稀鸟类观演视频制作项目，真实商业文旅团队项目，已落地长期展演。Mia 是核心成员，个人参与周期为2025.06—2026.01；团队前期考察从2025年4月开始。\n\n## Mia 的角色与贡献\nMia 与技术团队共同制定实地校准＋数字遮罩建模流程，参与现场空间标定、勘测和数字化复现、UE5场景制作、AIGC影像创作与影像对位。她个人完成14条影像制作（8条构图相关影像、主屏6段长屏影像）和42条影像对位。42条包括上述14条，二者分别记录制作与定位适配工作，不相加。2025年9月底现场执行结束后至2026年1月，她参与后续材料与资料整理。\n\n## AI 应用\n使用GPT及即梦AI生成图像，使用可灵AI、即梦AI等生成动态影像，主要服务于项目影像制作。\n\n## 能力证据\n真实商业内容交付、物理空间约束转译、技术团队协作、数字影像制作与对位、生成式AI内容生产。能力概括来自已确认的个人行为。\n\n## 专项知识\n- [个人贡献与实践 Case](05-contribution-and-cases.md)\n- [AIGC 工作流](08-aigc-workflow.md)\n- [Agent 问答](06-agent-qa.md)\n\n## Agent 回答原则\n以第三人称介绍Mia；优先使用个人实际行为和交付证据。团队成果保持团队主语。14条制作与42条对位存在包含关系。制作效率数字不进入回答。团队专项材料的公开范围另行审核。"
+    },
+    {
+      "id": "project-13-where-birds-meet-us-05-contribution-and-cases#1",
+      "documentId": "project-13-where-birds-meet-us-05-contribution-and-cases",
+      "documentType": "project-detail",
+      "sourcePriority": 450,
+      "title": "个人贡献与实践 Case",
+      "locale": "zh-CN",
+      "route": "/work?project=13",
+      "routes": [
+        "/work?project=13"
+      ],
+      "aliases": [
+        "Where Birds Meet Us",
+        "飞鸟之约",
+        "鸟秀剧场",
+        "窑湖小镇"
+      ],
+      "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/05-contribution-and-cases.md",
+      "text": "# 个人贡献与实践 Case\n\n## CASE 01｜物理约束转化为数字制作条件\nMia与技术团队共同制定实地校准＋数字遮罩建模流程，参与勘测和数字化复现。可迁移启发：将终端空间限制转化为可执行的制作输入。面试题：如何处理实际工程条件与设计需求？\n\n## CASE 02｜空间影像制作与适配\nMia参与UE5场景与影像制作，个人完成14条影像，其中8条构图相关影像、主屏6段长屏影像；完成42条影像对位，包含上述14条。可迁移启发：分别管理内容制作和目标环境适配。面试题：如何让数字内容适应真实空间？\n\n## CASE 03｜真实商业交付与协作\nMia参与现场标定、影像制作及对位，现场执行结束后继续参与材料与资料整理至2026年1月。项目已落地长期展演。可迁移启发：将制作、适配、归档纳入交付链路。面试题：你有哪些真实商业交付经历？\n\n## CASE 04｜生成式AI进入商业内容制作\nMia使用GPT和即梦AI生图，使用可灵AI、即梦AI等进行动态影像生成。主要服务于影像制作。可迁移启发：根据图像与动态内容的不同任务选择工具。面试题：如何在真实项目中使用AI？\n\n以上迁移启发为基于经历的整理归纳，不作为历史个人观点或测量结果。"
+    },
+    {
+      "id": "project-13-where-birds-meet-us-06-agent-qa#1",
+      "documentId": "project-13-where-birds-meet-us-06-agent-qa",
+      "documentType": "project-detail",
+      "sourcePriority": 450,
+      "title": "Agent 问答",
+      "locale": "zh-CN",
+      "route": "/work?project=13",
+      "routes": [
+        "/work?project=13"
+      ],
+      "aliases": [
+        "Where Birds Meet Us",
+        "飞鸟之约",
+        "鸟秀剧场",
+        "窑湖小镇"
+      ],
+      "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/06-agent-qa.md",
+      "text": "# Agent 问答\n\n## Mia有真实商业落地经验吗？\n有。《飞鸟之约》是宜兴窑湖小镇已经落地并长期展演的商业文旅项目。Mia是核心成员，参与现场标定、数字遮罩建模、UE5与AIGC影像创作，个人完成14条影像制作和42条影像对位。\n\n## 她具体交付了什么？\n她制作了14条影像，其中8条构图相关影像、主屏6段长屏影像。她还完成42条影像对位，其中包含这14条。两项数据分别对应制作与定位适配。\n\n## 她如何在商业项目中使用AI？\n她用GPT和即梦AI生成图片，用可灵AI、即梦AI等生成动态影像，主要服务于《飞鸟之约》的商业影像制作。\n\n## 她如何处理真实空间约束？\n她与技术团队共同制定实地校准和数字遮罩建模流程，将现场屏幕边界转化为数字制作条件，并参与后续影像制作及对位。\n\n## 她参与了多久？\n2025年6月至2026年1月。团队4月开始前期考察，9月底现场执行完成后，她继续参与后续材料和资料整理。\n\n## 检索词\nWhere Birds Meet Us / 飞鸟之约 / 宜兴窑湖小镇 / 鸟秀剧场 / 商业文旅 / 真实交付 / 异形屏 / 空间标定 / 数字遮罩 / UE5 / AIGC / GPT / 即梦AI / 可灵AI / 图生视频 / 影像对位 / 14条 / 42条。"
+    },
+    {
+      "id": "project-13-where-birds-meet-us-08-aigc-workflow#1",
+      "documentId": "project-13-where-birds-meet-us-08-aigc-workflow",
+      "documentType": "project-detail",
+      "sourcePriority": 450,
+      "title": "AIGC 工作流",
+      "locale": "zh-CN",
+      "route": "/work?project=13",
+      "routes": [
+        "/work?project=13"
+      ],
+      "aliases": [
+        "Where Birds Meet Us",
+        "飞鸟之约",
+        "鸟秀剧场",
+        "窑湖小镇"
+      ],
+      "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/08-aigc-workflow.md",
+      "text": "# AIGC 工作流\n\nMia在《飞鸟之约》中使用GPT和即梦AI生成图片，再使用可灵AI、即梦AI等生成动态影像。主要应用目标为商业文旅影像内容制作。\n\n```mermaid\nflowchart TD\n A[GPT / 即梦AI 生图] --> B[数字图像素材]\n B --> C[可灵AI / 即梦AI 图生视频]\n C --> D[商业文旅影像内容]\n```\n该图为本轮口述的概括，不指定每条影像的具体工具组合。个人同时有UE5场景制作及影像对位实践。14条制作不能全部归为AI生成，具体AI内容占比未确认。无可靠效率测量，不主动描述效率提升数字。"
     }
   ]
 }

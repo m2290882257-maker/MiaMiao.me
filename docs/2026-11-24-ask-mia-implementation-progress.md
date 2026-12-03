@@ -32,9 +32,9 @@
 
 | 检查 | 结果 |
 | --- | --- |
-| 知识索引 | 通过：9 documents / 17 chunks / 10 audited assets |
-| JSONL 结构 | 通过：63 cases |
-| 检索排序 | 通过：55/55 Top-1；55/55 Recall@3 |
+| 知识索引 | 通过：43 documents / 54 chunks / 10 audited assets |
+| JSONL 结构 | 通过：78 cases |
+| 检索排序 | 通过：70/70 Top-1；70/70 Recall@3 |
 | 人格契约 | 通过：`style-only`、源 SHA-256 一致、12 组禁用表达 |
 | 安全、SSE 与邮箱一致性 | 通过：8 + 3 + 4 + 5 项 |
 | 硅基流动连接 | 通过：`siliconflow / deepseek-ai/DeepSeek-V4.1-Flash / ready` |
@@ -87,6 +87,13 @@ Windows 下旧构建目录可能被已运行的 Next 进程锁住并出现 `EPER
 - 未把原始对话、分镜源文件、HTML、SVG 或待审项目加入模型上下文；Mist Canvas 的状态仍是 `public-draft-pending-scope-review`，继续隔离。
 - 知识库版本升级为 `2026-12-02.2`，当前索引为 9 documents / 17 chunks / 10 audited assets。
 - 检索集增加《见大明》概览、Mia 角色、工具、角色一致性和音乐结构用例；55/55 Top-1 与 55/55 Recall@3 均通过。
+
+## 本轮完成：第 09 步主要项目知识库
+
+- 将 SURBABEL、Gait Planet、FireLocator、Gardenie 和 Where Birds Meet Us 的 confirmed/public 交付包从嵌套归档整理到统一项目目录。
+- `manifest.json` 使用 `project_bundles` 共享项目 ID、路由、别名和公开状态；原始材料、内部审核、保密训练数据及未授权团队细节不进入索引。
+- Mist Canvas 仍等待公开范围确认；Sinking Net 保持 draft/review-only，均未进入 Agent 上下文。
+- 新增 15 条项目细节检索用例，知识索引和检索评测结果见上表。
 - 新增 5 条真实模型人格用例与 `npm run eval:ask-mia:persona`，检查来源、第三人称、最多 3 个来源、直接开场、禁用表达及人格版本。
 - 在线人格评测已执行：硅基流动连接 `ready`，live 5/5 与 persona 5/5 均通过，平均响应约 3.0–3.3 秒。
 

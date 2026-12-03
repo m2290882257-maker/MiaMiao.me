@@ -50,10 +50,10 @@ function parseScalar(value) {
   return trimmed.replace(/^["']|["']$/g, "");
 }
 
-function parseDocument(raw, sourcePath) {
+function parseDocument(raw, sourcePath, defaults = {}) {
   const normalizedRaw = raw.replace(/\r\n?/g, "\n");
   const frontmatter = normalizedRaw.match(/^---\n([\s\S]*?)\n---\n?/);
-  const metadata = {};
+  const metadata = { ...defaults };
   let body = normalizedRaw;
   if (frontmatter) {
     for (const line of frontmatter[1].split("\n")) {
@@ -76,6 +76,42 @@ function parseDocument(raw, sourcePath) {
     sourcePriority: Number.isFinite(metadata.source_priority) ? metadata.source_priority : 0,
     body: body.trim(),
   };
+}
+
+function expandManifestDocuments(manifest) {
+  const entries = manifest.documents.map((documentPath) => ({ path: documentPath, defaults: {} }));
+  for (const bundle of manifest.project_bundles || []) {
+    if (!bundle || typeof bundle !== "object" || !Array.isArray(bundle.documents)) {
+      throw new Error("manifest.project_bundles entries must define documents");
+    }
+    const baseId = String(bundle.id || "").trim();
+    const directory = String(bundle.directory || "").trim();
+    if (!baseId || !directory) throw new Error("Project bundle must define id and directory");
+    for (const item of bundle.documents) {
+      const descriptor = typeof item === "string" ? { path: item } : item;
+      const relativePath = String(descriptor?.path || "").trim();
+      if (!relativePath) throw new Error(`Project bundle ${baseId} contains an empty document path`);
+      const stem = path.basename(relativePath, path.extname(relativePath))
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+      const overview = relativePath === "overview.md";
+      entries.push({
+        path: normalizeRelativePath(path.join(directory, relativePath)),
+        defaults: {
+          id: descriptor.id || (overview ? baseId : `${baseId}-${stem}`),
+          type: descriptor.type || (overview ? "project" : "project-detail"),
+          status: bundle.status || "confirmed",
+          visibility: bundle.visibility || "public",
+          locale: bundle.locale || manifest.default_locale || "zh-CN",
+          routes: bundle.route ? [bundle.route] : [],
+          aliases: Array.isArray(bundle.aliases) ? bundle.aliases : [],
+          source_priority: Number(bundle.source_priority || 0) + (overview ? 20 : 0),
+        },
+      });
+    }
+  }
+  return entries;
 }
 
 function splitIntoChunks(document, sourcePath) {
@@ -171,13 +207,14 @@ const documents = [];
 const chunks = [];
 const documentIds = new Set();
 const documentPaths = new Set();
-for (const listedPath of manifest.documents) {
+for (const entry of expandManifestDocuments(manifest)) {
+  const listedPath = entry.path;
   const { absolute, normalized } = resolvePublicPath(listedPath, "Knowledge document");
   if (path.extname(normalized).toLowerCase() !== ".md") throw new Error(`Knowledge document must be Markdown: ${normalized}`);
   if (documentPaths.has(normalized)) throw new Error(`Duplicate knowledge document: ${normalized}`);
   documentPaths.add(normalized);
   const sourcePath = normalizeRelativePath(path.join("knowledge", normalized));
-  const document = parseDocument(await fs.readFile(absolute, "utf8"), sourcePath);
+  const document = parseDocument(await fs.readFile(absolute, "utf8"), sourcePath, entry.defaults);
   if (document.status !== "confirmed" || document.visibility !== "public") {
     throw new Error(`Manifest document must be confirmed and public: ${sourcePath}`);
   }
