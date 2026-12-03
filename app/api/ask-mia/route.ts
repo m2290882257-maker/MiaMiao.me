@@ -103,11 +103,9 @@ export async function POST(request: NextRequest) {
   const startedAt = Date.now();
   const sessionHash = hashAskMiaSession(request.headers.get("x-ask-mia-session"));
   const streaming = wantsStream(request);
-  let rate;
   let circuit;
   let budget;
   try {
-    rate = await checkAskMiaRateLimit(clientIdentifier(request));
     circuit = await checkAskMiaCircuit();
     budget = await checkAskMiaBudget();
   } catch (error) {
@@ -116,10 +114,6 @@ export async function POST(request: NextRequest) {
     }
     throw error;
   }
-  if (!rate.allowed) {
-    return json(requestId, { error: "RATE_LIMITED", message: "提问有点频繁，请稍后再试。" }, 429, { "Retry-After": String(rate.retryAfter) });
-  }
-
   if (!circuit.allowed) {
     return json(requestId, { error: "SERVICE_RECOVERING", message: "Ask Mia AI 正在短暂恢复，请稍后重试。" }, 503, { "Retry-After": String(circuit.retryAfter) });
   }
@@ -154,10 +148,17 @@ export async function POST(request: NextRequest) {
   let providerStream;
   try {
     const apiKey = await getApiKey();
+    const rate = await checkAskMiaRateLimit(clientIdentifier(request));
+    if (!rate.allowed) {
+      return json(requestId, { error: "RATE_LIMITED", message: "Ask Mia AI 本月的试运行额度已用完。" }, 429, { "Retry-After": String(rate.retryAfter) });
+    }
     provider = getAskMiaProvider(apiKey);
     const prompt = buildAskMiaPrompt(input.message, input.locale, chunks);
     providerStream = await provider.streamResponse({ requestId, system: prompt.system, user: prompt.user, signal: request.signal });
   } catch (error) {
+    if (error instanceof AskMiaStateUnavailableError) {
+      return json(requestId, { error: "SERVICE_RECOVERING", message: "Ask Mia AI 正在短暂恢复，请稍后重试。" }, 503, { "Retry-After": "30" });
+    }
     void recordAskMiaFailure().catch(() => undefined);
     const failure = publicError(error);
     void record({ requestId, sessionHash, question: input.message, answer: null, sources, model: askMiaConfig.model, startedAt, status: "failed", errorCode: failure.code });

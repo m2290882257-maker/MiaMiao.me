@@ -1,0 +1,49 @@
+name: Build Linux deployment artifact
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - codex/production-deployment-gates
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26.14.0
+
+      - name: Install pinned pnpm
+        run: npm install --global pnpm@11.25.0
+
+      - name: Install clean dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Run production gates
+        run: pnpm check
+
+      - name: Build and verify Linux standalone output
+        run: pnpm build:deploy
+
+      - name: Package deployment artifact
+        shell: bash
+        run: |
+          artifact="mia-portfolio-linux-x64-${GITHUB_SHA}.tar.gz"
+          tar --create --gzip --file "$artifact" --directory .next/standalone .
+          sha256sum "$artifact" > "$artifact.sha256"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mia-portfolio-linux-x64-${{ github.sha }}
+          path: |
+            mia-portfolio-linux-x64-${{ github.sha }}.tar.gz
+            mia-portfolio-linux-x64-${{ github.sha }}.tar.gz.sha256
+          if-no-files-found: error
+          retention-days: 14

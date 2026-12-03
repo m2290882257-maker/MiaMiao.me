@@ -12,6 +12,7 @@ WorkingDirectory=/opt/mia/current
 Environment=NODE_ENV=production
 Environment=HOSTNAME=127.0.0.1
 Environment=PORT=3000
+Environment=NODE_OPTIONS=--max-old-space-size=768
 EnvironmentFile=/etc/mia-portfolio/runtime.env
 LoadCredentialEncrypted=siliconflow-api-key:/etc/credstore.encrypted/mia-portfolio-siliconflow
 ExecStart=/usr/bin/node server.js
@@ -28,7 +29,11 @@ ProtectKernelLogs=true
 ProtectKernelModules=true
 ProtectKernelTunables=true
 RestrictSUIDSGID=true
-MemoryMax=1400M
+CacheDirectory=mia-portfolio
+CacheDirectoryMode=0750
+BindPaths=/var/cache/mia-portfolio:/opt/mia/current/.next/cache
+MemoryHigh=900M
+MemoryMax=1100M
 
 [Install]
 WantedBy=multi-user.target

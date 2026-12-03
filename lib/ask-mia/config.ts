@@ -39,6 +39,9 @@ export const askMiaConfig = {
   monthlyBudgetCny: decimal("ASK_MIA_MONTHLY_BUDGET_CNY", 30, 1, 10000),
   circuitFailureThreshold: integer("ASK_MIA_CIRCUIT_FAILURE_THRESHOLD", 3, 1, 20),
   circuitResetMs: integer("ASK_MIA_CIRCUIT_RESET_MS", 60000, 5000, 600000),
+  ipMonthlyLimit: integer("ASK_MIA_IP_MONTHLY_LIMIT", 10, 1, 1000),
+  globalMonthlyLimit: integer("ASK_MIA_GLOBAL_MONTHLY_LIMIT", 100, 1, 100_000),
+  quotaTimeZone: process.env.ASK_MIA_QUOTA_TIME_ZONE || "Asia/Shanghai",
   rateLimitWindowMs: integer("ASK_MIA_RATE_LIMIT_WINDOW_MS", 5 * 60 * 1000, 10_000, 60 * 60 * 1000),
   rateLimitMaximum: integer("ASK_MIA_RATE_LIMIT_MAXIMUM", 20, 1, 1000),
 } as const;

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "persona_version": "2026-12-02.2",
   "source_file": "knowledge/style/Mia Agent.md",
-  "source_sha256": "55fafd88dd2b563d06cb5dbe2e86c145d5b0083955de64325fc8397bf1fa01e0",
+  "source_sha256": "a75d4823961e4ba551ef801518468e5f8b00c45e610ed853b09d99800332ac28",
   "scope": "style-only",
   "factual_authority": false,
   "rules": {

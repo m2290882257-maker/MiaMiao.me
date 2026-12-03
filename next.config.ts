@@ -19,6 +19,9 @@ const contentSecurityPolicy = [
 const nextConfig: NextConfig = {
   distDir: process.env.NEXT_DIST_DIR || ".next",
   output: "standalone",
+  outputFileTracingExcludes: {
+    "/*": ["./.data/**/*", "./scripts/windows-credential.ps1"],
+  },
   poweredByHeader: false,
   reactStrictMode: true,
   async headers() {

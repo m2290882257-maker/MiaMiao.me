@@ -6,8 +6,8 @@ const root = process.cwd();
 const contractPath = path.join(root, "knowledge", "style", "mia-agent-runtime.json");
 const contract = JSON.parse(await readFile(contractPath, "utf8"));
 const sourcePath = path.join(root, ...contract.source_file.split("/"));
-const source = await readFile(sourcePath);
-const sourceSha256 = createHash("sha256").update(source).digest("hex");
+const source = (await readFile(sourcePath, "utf8")).replace(/\r\n?/g, "\n");
+const sourceSha256 = createHash("sha256").update(source, "utf8").digest("hex");
 
 if (contract.scope !== "style-only" || contract.factual_authority !== false) {
   throw new Error("Persona contract must remain style-only and non-factual");

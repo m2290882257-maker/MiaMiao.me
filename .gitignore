@@ -5,6 +5,7 @@ node_modules/
 .next-ask-mia-check/
 .next-ask-mia-34-check/
 .preview/
+.artifacts/
 .data/
 out/
 dist/

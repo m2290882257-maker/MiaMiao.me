@@ -1,5 +1,6 @@
 import "server-only";
 import { askMiaConfig } from "@/lib/ask-mia/config";
+import { monthlyQuotaLua, monthlyQuotaWindow } from "@/lib/ask-mia/monthly-quota.mjs";
 import { getAskMiaRedis, redisKey, usesRedisState } from "@/lib/ask-mia/state/redis";
 
 type Bucket = { count: number; resetAt: number };
@@ -7,13 +8,22 @@ const buckets = new Map<string, Bucket>();
 
 export async function checkAskMiaRateLimit(identifier: string) {
   if (usesRedisState()) {
+    const window = monthlyQuotaWindow(new Date(), askMiaConfig.quotaTimeZone);
     const result = await (await getAskMiaRedis()).eval(
-      "local count=redis.call('INCR',KEYS[1]); if count==1 then redis.call('PEXPIRE',KEYS[1],ARGV[1]) end; return {count,redis.call('PTTL',KEYS[1])}",
-      { keys: [redisKey("rate", identifier)], arguments: [String(askMiaConfig.rateLimitWindowMs)] },
-    ) as [number, number];
+      monthlyQuotaLua,
+      {
+        keys: [redisKey("quota", window.period, "ip", identifier), redisKey("quota", window.period, "global")],
+        arguments: [
+          String(askMiaConfig.ipMonthlyLimit),
+          String(askMiaConfig.globalMonthlyLimit),
+          String(Math.ceil(window.resetAt / 1000)),
+        ],
+      },
+    ) as [number, number, number, number];
     return {
-      allowed: result[0] <= askMiaConfig.rateLimitMaximum,
-      retryAfter: result[0] <= askMiaConfig.rateLimitMaximum ? 0 : Math.max(1, Math.ceil(result[1] / 1000)),
+      allowed: result[0] === 1,
+      retryAfter: result[0] === 1 ? 0 : window.retryAfter,
+      scope: result[3] === 1 ? "ip" : result[3] === 2 ? "global" : null,
     };
   }
 
