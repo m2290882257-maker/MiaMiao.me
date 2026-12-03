@@ -43,22 +43,23 @@ API Key 不得写入仓库、环境变量示例、GitHub Actions 输出或日志
 
 ### 代码阶段（现在）
 
-1. 合并单机 ECS 架构 PR。
-2. 本地执行 `pnpm check` 和 `pnpm build:standalone`。
+1. [x] 合并单机 ECS 架构 PR。
+2. [x] 本地执行 `pnpm check` 和 `pnpm build:standalone`。
+3. [x] 整理主要项目知识库，冻结 knowledge version，并通过结构、检索与安全回归。
 
 ### 资源阶段（购买后）
 
-3. 优先购买杭州地域 ECS 99 元计划；不可得时购买符合预算的轻量应用服务器。
-4. 选择当时购买价与续费价合计最低的可备案 `.cn`，完成实名认证与备案。
-5. 安装 Node.js、pnpm、Nginx、Redis、Certbot；创建无登录权限的 `mia` 系统用户。
-6. 把 `.next/standalone` 部署到 `/opt/mia/releases/<commit>`，再以 `/opt/mia/current` 软链接切换版本。
-7. 安装仓库中的 systemd、Nginx、Redis 配置；创建加密凭据并启动服务。
-8. 域名备案与 DNS 生效后签发证书，验证自动续期，再开放公网 HTTPS。
+4. 优先购买杭州地域 ECS 99 元计划；不可得时购买符合预算的轻量应用服务器。
+5. 选择当时购买价与续费价合计最低的可备案 `.cn`，完成实名认证与备案。
+6. 安装 Node.js、pnpm、Nginx、Redis、Certbot；创建无登录权限的 `mia` 系统用户。
+7. 把 `.next/standalone` 部署到 `/opt/mia/releases/<commit>`，再以 `/opt/mia/current` 软链接切换版本。
+8. 安装仓库中的 systemd、Nginx、Redis 配置；创建加密凭据并启动服务。
+9. 域名备案与 DNS 生效后签发证书，验证自动续期，再开放公网 HTTPS。
 
 ### 运行阶段
 
-9. 首周观察内存、磁盘、3 Mbps 出口、5xx、P95 延迟、模型费用和 Redis AOF 大小。
-10. 只有视频流量实际成为瓶颈时增加 OSS；只有需要多实例时才评估托管 Redis、集中日志或负载均衡。
+10. 首周观察内存、磁盘、3 Mbps 出口、5xx、P95 延迟、模型费用和 Redis AOF 大小。
+11. 只有视频流量实际成为瓶颈时增加 OSS；只有需要多实例时才评估托管 Redis、集中日志或负载均衡。
 
 ## 5. 服务器配置要点
 

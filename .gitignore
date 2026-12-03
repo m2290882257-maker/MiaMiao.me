@@ -26,7 +26,12 @@ knowledge/intake/*
 !knowledge/intake/new-chat-starter.md
 !knowledge/intake/role-contribution-template.md
 knowledge/public/projects/*/
+!knowledge/public/projects/06-surbabel/
+!knowledge/public/projects/07-gait-planet/
+!knowledge/public/projects/08-firelocator/
 !knowledge/public/projects/10-gatherly/
+!knowledge/public/projects/12-gardenie/
+!knowledge/public/projects/13-where-birds-meet-us/
 !knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/
 knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/*
 !knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/14-a-glimpse-of-ming.md

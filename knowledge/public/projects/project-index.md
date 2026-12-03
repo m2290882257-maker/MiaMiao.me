@@ -32,5 +32,5 @@ updated_at: 2026-11-24
 
 ## Important limitation
 
-The index confirms names, display numbers, categories and public summaries only. It does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status.
+This index confirms names, display numbers, categories and public summaries for all 15 projects. Detailed confirmed dossiers for projects 06, 07, 08, 10, 12, 13 and 14 additionally confirm the explicitly documented role, process, technical scope and outcome boundaries. For every other project, this index alone does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status.
 

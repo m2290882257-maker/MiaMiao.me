@@ -23,15 +23,15 @@
 | ID | No. | 项目 | 当前已确认 | 需要 Mia 补充 | 可公开？ | 状态 | 目标文件 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P-15 | 15 | Sinking Net | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/15-sinking-net.md` |
-| P-14 | 14 | A Glimpse of Ming | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/14-a-glimpse-of-ming.md` |
-| P-13 | 13 | Where Birds Meet Us | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/13-where-birds-meet-us.md` |
-| P-12 | 12 | Gardenie | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/12-gardenie.md` |
+| P-14 | 14 | A Glimpse of Ming | 独立创作、全流程职责、工具与五个实践 Case | 无 | 是 | 已确认 | `knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/` |
+| P-13 | 13 | Where Birds Meet Us | 个人贡献周期、14 条制作、42 条对位、AIGC 与 UE5 实践 | 团队专项公开范围 | 是（个人贡献） | 已确认 | `knowledge/public/projects/13-where-birds-meet-us/` |
+| P-12 | 12 | Gardenie | 队长、双端产品与服务系统、BRD、样机、奖项 | 样机具体联调范围 | 部分公开（合作方匿名） | 已确认 | `knowledge/public/projects/12-gardenie/` |
 | P-11 | 11 | Mist Canvas | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/11-mist-canvas.md` |
 | P-10 | 10 | Gatherly | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/10-gatherly.md` |
 | P-09 | 09 | XIYOUJI | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/09-xiyouji.md` |
-| P-08 | 08 | FireLocator | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/08-firelocator.md` |
-| P-07 | 07 | Gait Planet | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/07-gait-planet.md` |
-| P-06 | 06 | SURBABEL | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/06-surbabel.md` |
+| P-08 | 08 | FireLocator | 队长、研究、UI、概念与逻辑、服务方案及界面 | 工程验证、上线与量化效果 | 是 | 已确认 | `knowledge/public/projects/08-firelocator/` |
+| P-07 | 07 | Gait Planet | 技术与交互推导、产品策划、研究、模型与原型边界 | 模型类别、指标与部署状态 | 是（训练数据保密） | 已确认 | `knowledge/public/projects/07-gait-planet/` |
+| P-06 | 06 | SURBABEL | 两阶段组长和游戏策划、MR 机制、Unity 与 AIGC 实践 | 具体关卡实装及展览细节 | 是 | 已确认 | `knowledge/public/projects/06-surbabel/` |
 | P-05 | 05 | Where We Belong | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/05-where-we-belong.md` |
 | P-04 | 04 | Car Chase | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/04-car-chase.md` |
 | P-03 | 03 | The Last Dance | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/03-the-last-dance.md` |
