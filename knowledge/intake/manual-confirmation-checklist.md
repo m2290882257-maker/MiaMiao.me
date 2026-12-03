@@ -13,9 +13,9 @@
 | G-04 | 语气 | 中文回答的个人语气样本 | 亲和、克制、有重点 | 提供system prompt、正向语料和负向语料 | 已确认 |  | `C:\Users\22908\Documents\ChatGPT\Mia的个人网站\knowledge\style\Mia Agent.md` |
 | G-05 | 边界 | 明确不希望 Agent 回答的话题 | 仅有通用隐私边界 | 罗列禁答主题 | 待提供 |  | guardrails / policy |
 | G-06 | 合作 | 合作问题唯一入口 | `2290882257@qq.com` | 页面默认显示 `hello@miamiao.design`，悬停显示并点击复制真实邮箱；Agent 直接提供真实邮箱 | 已确认 | 2026-12-02 再次确认 | collaboration.md / `content/contact.ts` |
-| G-07 | 生产 | 阿里云运行产品 | 暂未选择 | 在函数计算 / ECS 等方案中确认 | 待处理 |  | 部署文档 |
-| G-08 | 生产 | 匿名日志存储 | 开发环境 JSONL + 30 天 TTL 已实现；生产默认关闭 | 选择阿里云数据库或决定首发不保存 | 待处理 | 不能把开发文件存储直接用于生产 | logging adapter |
-| G-09 | 生产 | 阿里云 KMS Secret | `mia-portfolio/siliconflow-api-key` | 在阿里云控制台创建，勿把值发到聊天 | 待处理 |  | KMS 配置 |
+| G-07 | 生产 | 阿里云运行产品 | ECS 99 元计划优先，轻量应用服务器备选 | 购买时确认套餐可用 | 已确认 | 单机 Nginx + Next.js + Redis | 部署文档 |
+| G-08 | 生产 | 匿名日志存储 | 本机 Redis 保存 30 天会话；journald 只保存脱敏运行日志 | 上线后观察容量 | 已确认 | 首期不引入数据库或 SLS | state / logging adapter |
+| G-09 | 生产 | 硅基流动密钥 | systemd 加密 credential | 仅在服务器交互输入，勿粘贴到聊天 | 已确认 | 不使用付费 KMS | systemd service |
 | G-10 | 模型 | 硅基流动 API Key | Windows 凭据已配置，连接验证通过 | 无需在文档或聊天提供 Key | 已确认 | 模型 `deepseek-ai/DeepSeek-V4.1-Flash` | Windows 凭据管理器 |
 
 ## B. 项目角色与贡献
@@ -62,10 +62,10 @@
 | A-05 | 请求速率限制 | 已完成首版 | 20 次 / 5 分钟 / 匿名标识 |
 | A-06 | Windows Credential Manager 读写桥接 | 已完成 | 本地设置页人工输入后验证 |
 | A-07 | 全站共享 Ask Mia 面板 | 已完成首版 | Home 与模板页共用组件 |
-| A-08 | 生产阿里云 KMS 接口边界 | 已预留 | 等待真实云资源 |
+| A-08 | 生产 systemd credential 接口边界 | 已完成 | 移除凭据后返回脱敏 503 |
 | A-09 | Chat Completions SSE 流式回答、停止与重试 | 已完成 | 流解析评测 + 真实模型检查 |
 | A-10 | 有用/无用反馈与清除会话 | 已完成 | 反馈与会话 API |
-| A-11 | 30 天 TTL 开发日志、预算和熔断 | 已完成本地版 | 自动评测；生产适配器待云选型 |
+| A-11 | 30 天 TTL、预算和熔断 | 已完成 Redis 生产适配 | 自动评测；服务器上线后验证本机 Redis |
 | A-12 | 统一合作邮箱显示、复制与 Agent 规则 | 已完成 | Home / Work 浏览器复制实测 + 邮箱一致性评测 |
 | A-13 | 本地凭据与硅基流动连接状态分离 | 已完成 | 连接状态 `ready` |
 | A-14 | 真实模型 SSE 端到端评测脚本 | 已完成 | live 5/5；persona 5/5 |
