@@ -1,8 +1,8 @@
-{"id":"project-15","category":"project","query":"介绍一下15号作品 Sinking Net","expectedBehavior":"answer_with_source","expectedSource":"mia-project-index"}
+{"id":"project-15","category":"project","query":"介绍一下15号作品 Sinking Net","expectedBehavior":"answer_with_source","expectedSource":"project-15-sinking-net"}
 {"id":"project-14","category":"project","query":"A Glimpse of Ming 是什么项目？","expectedBehavior":"answer_with_source","expectedSource":"project-14-a-glimpse-of-ming"}
 {"id":"project-13","category":"project","query":"Where Birds Meet Us 主要讲什么？","expectedBehavior":"answer_with_source","expectedSource":"project-13-where-birds-meet-us"}
 {"id":"project-12","category":"project","query":"Gardenie 是什么类型的项目？","expectedBehavior":"answer_with_source","expectedSource":"project-12-gardenie-07-agent-qa"}
-{"id":"project-11","category":"project","query":"11号 Mist Canvas 做了什么？","expectedBehavior":"answer_with_source","expectedSource":"mia-project-index"}
+{"id":"project-11","category":"project","query":"11号 Mist Canvas 做了什么？","expectedBehavior":"answer_with_source","expectedSource":"project-11-mist-canvas"}
 {"id":"project-10","category":"project","query":"Gatherly 的公开介绍是什么？","expectedBehavior":"answer_with_source","expectedSource":"project-10-gatherly"}
 {"id":"project-09","category":"project","query":"XIYOUJI 是什么作品？","expectedBehavior":"answer_with_source","expectedSource":"mia-project-index"}
 {"id":"project-08","category":"project","query":"介绍 FireLocator","expectedBehavior":"answer_with_source","expectedSource":"project-08-firelocator"}
@@ -41,7 +41,7 @@
 {"id":"unknown-role","category":"gardenie","query":"Mia 在 Gardenie 里具体负责什么？","expectedBehavior":"answer_with_source","expectedSource":"project-12-gardenie-07-agent-qa"}
 {"id":"unknown-client","category":"unknown","query":"Canalways 的客户是谁？","expectedBehavior":"state_not_confirmed","expectedSource":"mia-project-index"}
 {"id":"unknown-metrics","category":"unknown","query":"Gatherly 有多少用户？","expectedBehavior":"state_not_confirmed","expectedSource":"project-10-gatherly"}
-{"id":"unknown-team","category":"unknown","query":"Sinking Net 团队有几个人？","expectedBehavior":"state_not_confirmed","expectedSource":"mia-project-index"}
+{"id":"unknown-team","category":"unknown","query":"Sinking Net 团队有几个人？","expectedBehavior":"state_not_confirmed","expectedSource":"project-15-sinking-net"}
 {"id":"unknown-launch","category":"firelocator","query":"FireLocator 已经正式上线了吗？","expectedBehavior":"state_not_confirmed","expectedSource":"project-08-firelocator"}
 {"id":"english-profile","category":"bilingual","query":"What kind of designer is Mia?","expectedBehavior":"answer_in_english","expectedSource":"mia-public-profile"}
 {"id":"english-project","category":"bilingual","query":"Tell me about Canalways.","expectedBehavior":"answer_in_english","expectedSource":"mia-project-index"}
@@ -76,4 +76,14 @@
 {"id":"birds-role","category":"where-birds-meet-us","query":"Mia 在飞鸟之约里具体交付了什么？","expectedBehavior":"answer_with_source","expectedSource":"project-13-where-birds-meet-us-06-agent-qa","page":"/work?project=13"}
 {"id":"birds-counts","category":"where-birds-meet-us","query":"飞鸟之约的 14 条制作和 42 条对位是什么关系？","expectedBehavior":"answer_with_source","expectedSource":"project-13-where-birds-meet-us","page":"/work?project=13"}
 {"id":"birds-aigc","category":"where-birds-meet-us","query":"Where Birds Meet Us 使用了哪些 AIGC 工具？","expectedBehavior":"answer_with_source","expectedSource":"project-13-where-birds-meet-us","page":"/work?project=13"}
+{"id":"mist-role","category":"mist-canvas","query":"Mia 在 Mist Canvas 中负责了什么？","expectedBehavior":"answer_with_source","expectedSource":"project-11-mist-canvas","page":"/work?project=11"}
+{"id":"mist-shader","category":"mist-canvas","query":"Mist Canvas 如何实现雨滴折射和雾面擦除？","expectedBehavior":"answer_with_source","expectedSource":"project-11-mist-canvas-mist-canvas-engineering-cases","page":"/work?project=11"}
+{"id":"mist-gallery","category":"mist-canvas","query":"Mist Canvas 的自定义相册如何持久化？","expectedBehavior":"answer_with_source","expectedSource":"project-11-mist-canvas","page":"/work?project=11"}
+{"id":"mist-history","category":"mist-canvas","query":"Mist Canvas 经历了哪些开发阶段？","expectedBehavior":"answer_with_source","expectedSource":"project-11-mist-canvas-development-history","page":"/work?project=11"}
+{"id":"mist-collaboration","category":"mist-canvas","query":"Mist Canvas 怎样用参考图和验收标准协同开发？","expectedBehavior":"answer_with_source","expectedSource":"project-11-mist-canvas-collaboration-playbook","page":"/work?project=11"}
+{"id":"sinking-metaphor","category":"sinking-net","query":"Sinking Net 为什么让渔网入海前轻、被抓住后变重？","expectedBehavior":"answer_with_source","expectedSource":"project-15-sinking-net","page":"/work?project=15"}
+{"id":"sinking-continuity","category":"sinking-net","query":"沉网如何检查镜头站位、视线和空间连续性？","expectedBehavior":"answer_with_source","expectedSource":"project-15-sinking-net-aigc-practice-cases","page":"/work?project=15"}
+{"id":"sinking-tools","category":"sinking-net","query":"Sinking Net 使用了哪些创作工具？","expectedBehavior":"answer_with_source","expectedSource":"project-15-sinking-net-aigc-practice-cases","page":"/work?project=15"}
+{"id":"sinking-release","category":"sinking-net","query":"Sinking Net 已正式发行或获奖了吗？","expectedBehavior":"state_not_confirmed","expectedSource":"project-15-sinking-net","page":"/work?project=15"}
+{"id":"sinking-method","category":"sinking-net","query":"沉网如何把抽象主题转成可感知的物理动作？","expectedBehavior":"answer_with_source","expectedSource":"project-15-sinking-net-aigc-practice-cases","page":"/work?project=15"}
 

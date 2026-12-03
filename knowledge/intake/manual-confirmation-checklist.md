@@ -22,11 +22,11 @@
 
 | ID | No. | 项目 | 当前已确认 | 需要 Mia 补充 | 可公开？ | 状态 | 目标文件 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| P-15 | 15 | Sinking Net | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/15-sinking-net.md` |
+| P-15 | 15 | Sinking Net | 项目事实、创作判断、AIGC 实践与方法 | 团队人数、正式职责、个人工具归属、发行与奖项 | 是（已确认资料） | 已确认 | `knowledge/public/projects/15-sinking-net/` |
 | P-14 | 14 | A Glimpse of Ming | 独立创作、全流程职责、工具与五个实践 Case | 无 | 是 | 已确认 | `knowledge/public/projects/14-A_Glimpse_of_Ming_Archive_v0.3/` |
 | P-13 | 13 | Where Birds Meet Us | 个人贡献周期、14 条制作、42 条对位、AIGC 与 UE5 实践 | 团队专项公开范围 | 是（个人贡献） | 已确认 | `knowledge/public/projects/13-where-birds-meet-us/` |
 | P-12 | 12 | Gardenie | 队长、双端产品与服务系统、BRD、样机、奖项 | 样机具体联调范围 | 部分公开（合作方匿名） | 已确认 | `knowledge/public/projects/12-gardenie/` |
-| P-11 | 11 | Mist Canvas | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/11-mist-canvas.md` |
+| P-11 | 11 | Mist Canvas | 完成状态、创意与体验职责、开发过程、工程案例、协作方法 | Codex 具体提交归属、量化指标与发布链接 | 是（已确认资料） | 已确认 | `knowledge/public/projects/11-mist-canvas/` |
 | P-10 | 10 | Gatherly | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/10-gatherly.md` |
 | P-09 | 09 | XIYOUJI | 名称、类别、公开摘要 | 角色、负责范围、过程、工具、结果、团队边界 | 待确认 | 待处理 | `knowledge/public/projects/09-xiyouji.md` |
 | P-08 | 08 | FireLocator | 队长、研究、UI、概念与逻辑、服务方案及界面 | 工程验证、上线与量化效果 | 是 | 已确认 | `knowledge/public/projects/08-firelocator/` |

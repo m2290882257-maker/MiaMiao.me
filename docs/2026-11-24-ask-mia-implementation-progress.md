@@ -1,7 +1,7 @@
 # Ask Mia AI 实施进展
 
-> 更新日期：2026-12-02  
-> 当前阶段：开发顺序第 1‑8 步已完成；硅基流动凭据、模型连接、真实问答与人格端到端验收均已通过。
+> 更新日期：2026-12-03
+> 当前阶段：开发顺序第 1‑10 步进入最终回归；硅基流动凭据、模型连接、真实问答与人格端到端验收均已通过。
 
 ## 第 1、2 步：稳定契约、知识边界与检索评测
 
@@ -32,9 +32,9 @@
 
 | 检查 | 结果 |
 | --- | --- |
-| 知识索引 | 通过：43 documents / 54 chunks / 10 audited assets |
-| JSONL 结构 | 通过：78 cases |
-| 检索排序 | 通过：70/70 Top-1；70/70 Recall@3 |
+| 知识索引 | 通过：54 documents / 67 chunks / 10 audited assets |
+| JSONL 结构 | 通过：88 cases |
+| 检索排序 | 通过：80/80 Top-1；80/80 Recall@3 |
 | 人格契约 | 通过：`style-only`、源 SHA-256 一致、12 组禁用表达 |
 | 安全、SSE 与邮箱一致性 | 通过：8 + 3 + 4 + 5 项 |
 | 硅基流动连接 | 通过：`siliconflow / deepseek-ai/DeepSeek-V4.1-Flash / ready` |
@@ -51,7 +51,7 @@ Windows 下旧构建目录可能被已运行的 Next 进程锁住并出现 `EPER
 - 不配置 API Key 也能构建索引、运行检索/安全评测和验证安全拒答。
 - 硅基流动 Key 已由 Mia 自行存入 Windows Credential Manager，连接与真实问答均通过；Key 不曾进入聊天、源码、Markdown、报告或日志。
 - 本地 JSONL 仍只用于开发；生产会话、预算与限流使用本机 Redis，脱敏运行日志进入 journald，API Key 由 systemd credential 提供。
-- 其他项目的角色、贡献和结果仍必须逐项确认；未确认时 Agent 保守回答。
+- 未建立详细 dossier 的项目角色、贡献和结果仍必须逐项确认；索引不会补写缺失事实。
 
 ## 本轮完成：第 05、06 步架构
 
@@ -84,7 +84,7 @@ Windows 下旧构建目录可能被已运行的 Next 进程锁住并出现 `EPER
 ### 08｜真实项目知识与人格评测
 
 - 将已由 Mia 确认并允许公开的《A Glimpse of Ming｜见大明》项目主体与 5 个 AIGC 实践案例加入唯一公开清单。
-- 未把原始对话、分镜源文件、HTML、SVG 或待审项目加入模型上下文；Mist Canvas 的状态仍是 `public-draft-pending-scope-review`，继续隔离。
+- 未把原始对话、分镜源文件、HTML、SVG 或当时的待审项目加入模型上下文；Mist Canvas 后于 2026-12-03 经确认并在第 10 步接入。
 - 知识库版本升级为 `2026-12-02.2`，当前索引为 9 documents / 17 chunks / 10 audited assets。
 - 检索集增加《见大明》概览、Mia 角色、工具、角色一致性和音乐结构用例；55/55 Top-1 与 55/55 Recall@3 均通过。
 
@@ -92,10 +92,18 @@ Windows 下旧构建目录可能被已运行的 Next 进程锁住并出现 `EPER
 
 - 将 SURBABEL、Gait Planet、FireLocator、Gardenie 和 Where Birds Meet Us 的 confirmed/public 交付包从嵌套归档整理到统一项目目录。
 - `manifest.json` 使用 `project_bundles` 共享项目 ID、路由、别名和公开状态；原始材料、内部审核、保密训练数据及未授权团队细节不进入索引。
-- Mist Canvas 仍等待公开范围确认；Sinking Net 保持 draft/review-only，均未进入 Agent 上下文。
+- Mist Canvas 与 Sinking Net 在第 09 步仍未进入 Agent 上下文；两者后于 2026-12-03 经确认并在第 10 步接入。
 - 新增 15 条项目细节检索用例，知识索引和检索评测结果见上表。
 - 新增 5 条真实模型人格用例与 `npm run eval:ask-mia:persona`，检查来源、第三人称、最多 3 个来源、直接开场、禁用表达及人格版本。
 - 在线人格评测已执行：硅基流动连接 `ready`，live 5/5 与 persona 5/5 均通过，平均响应约 3.0–3.3 秒。
+
+## 本轮完成：第 10 步 Mist Canvas 与 Sinking Net
+
+- Mia 已于 2026-12-03 确认两个项目可公开接入；知识库版本升级为 `2026-12-03.2`。
+- Mist Canvas 以 5 份 canonical 文档覆盖项目概览、开发历史、工程实践、审美判断和协作方法。
+- Sinking Net 以 6 份 canonical 文档覆盖项目概览、创作阐述、AIGC 实践、创作判断时间线、可复用方法和审美判断。
+- 原始聊天、DOCX、HTML、图片、历史版本和审核草稿未进入模型上下文；Sinking Net 的团队人数、正式职责、个人工具归属、发行与奖项继续保持未声明。
+- 当前索引为 54 documents / 67 chunks / 10 audited assets；88 条结构用例、80/80 检索用例、安全回归、类型检查与 standalone 构建均已通过。
 
 ## 2026-12-02｜硅基流动提供商修正
 
