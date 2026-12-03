@@ -32,5 +32,5 @@ updated_at: 2026-11-24
 
 ## Important limitation
 
-This index confirms names, display numbers, categories and public summaries for all 15 projects. Detailed confirmed dossiers for projects 06, 07, 08, 10, 12, 13 and 14 additionally confirm the explicitly documented role, process, technical scope and outcome boundaries. For every other project, this index alone does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status.
+This index confirms names, display numbers, categories and public summaries for all 15 projects. Detailed confirmed dossiers for projects 06, 07, 08, 10, 11, 12, 13, 14 and 15 additionally confirm their explicitly documented process, technical or creative scope, and outcome boundaries. The Sinking Net dossier does not establish team size, a formal role title, individual tool ownership, release status or awards. For every project without a detailed dossier, this index alone does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status.
 

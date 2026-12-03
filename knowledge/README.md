@@ -24,11 +24,13 @@ knowledge/
       gatherly-engineering-cases.md
       *.html
       *.svg
+    projects/11-mist-canvas/*.md
     projects/12-gardenie/*.md
     projects/13-where-birds-meet-us/*.md
     projects/14-A_Glimpse_of_Ming_Archive_v0.3/
       14-a-glimpse-of-ming.md
       aigc-practice-cases.md
+    projects/15-sinking-net/*.md
   intake/
     role-contribution-template.md
     new-chat-starter.md
@@ -38,7 +40,7 @@ knowledge/
 
 `manifest.json` 支持普通文档和 `project_bundles`。普通文档适合全站资料；项目包把同一项目的 overview、研究、产品决策、技术、案例和 Agent 问答共享绑定到同一项目 ID、路由与别名，避免在每个文件重复元数据。
 
-当前已进入公开检索的详细项目包：SURBABEL（06）、Gait Planet（07）、FireLocator（08）、Gatherly（10）、Gardenie（12）、Where Birds Meet Us（13）与 A Glimpse of Ming（14）。Mist Canvas（11）仍等待公开范围确认，Sinking Net（15）仍为 review-only；它们的归档文件不会因为位于 `public/projects` 目录就自动进入模型上下文。
+当前已进入公开检索的详细项目包：SURBABEL（06）、Gait Planet（07）、FireLocator（08）、Gatherly（10）、Mist Canvas（11）、Gardenie（12）、Where Birds Meet Us（13）、A Glimpse of Ming（14）与 Sinking Net（15）。Mist Canvas 与 Sinking Net 已于 2026-12-03 确认公开；仍未确认的团队人数、正式职责、发行与量化结果不会被补写。归档文件不会因为位于 `public/projects` 目录就自动进入模型上下文。
 
 ## 简单工作流
 

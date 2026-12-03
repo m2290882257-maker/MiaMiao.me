@@ -419,16 +419,24 @@ Skills 是受控回答策略，不是可自由调用外部系统的插件。
 - [x] 07 架构：把 `Mia Agent.md` 编译为带版本、源文件 SHA-256 和非事实声明的运行时人格契约。
 - [x] 07 安全边界：人格示例只用于风格校准，不进入检索、不提供事实；回答必须以第三人称介绍 Mia，事实仍只来自公开来源。
 - [x] 07 可观测性：API、SSE、设置页和匿名日志记录 `personaVersion`，便于回归与审计。
-- [x] 08 知识接入：纳入已确认公开的《A Glimpse of Ming》主体和五个实践案例；Mist Canvas 与原始档案继续隔离。
+- [x] 08 知识接入：纳入已确认公开的《A Glimpse of Ming》主体和五个实践案例；Mist Canvas 在该阶段与原始档案隔离，后于步骤 10 接入。
 - [x] 08 离线验收：知识索引、63 条结构用例、55 条检索用例、人格契约与安全评测通过。
 - [x] 08 在线验收：`npm run eval:ask-mia:persona` 5/5 通过，第三人称、来源、保守回答与禁用表达均合格。
 
 ### Codex 开发顺序 09（主要项目知识库）
 
-- [x] 09 边界审核：仅接入 confirmed/public 项目资料；Mist Canvas 与 Sinking Net 继续隔离。
+- [x] 09 边界审核：仅接入 confirmed/public 项目资料；Mist Canvas 与 Sinking Net 在该阶段保持隔离，后于步骤 10 接入。
 - [x] 09 结构化：06、07、08、12、13 按 overview、研究、决策、技术、案例与问答整理为 canonical 项目包。
 - [x] 09 索引：知识库 `2026-12-03.1` 构建为 43 documents / 54 chunks / 10 audited assets。
 - [x] 09 验收：78 条结构用例通过；70/70 检索用例 Top-1 与 Recall@3 均为 100%。
+
+### Codex 开发顺序 10（Mist Canvas 与 Sinking Net）
+
+- [x] 10 公开确认：Mia 于 2026-12-03 确认 Mist Canvas 与 Sinking Net 可进入公开知识库。
+- [x] 10 结构化：Mist Canvas 拆分为概览、开发历史、工程案例、审美与协作方法；Sinking Net 拆分为概览、创作阐述、AIGC 案例、判断时间线、方法与审美。
+- [x] 10 事实边界：不补写 Sinking Net 的团队人数、正式职责、个人工具归属、发行与奖项；不补写 Mist Canvas 的具体提交归属、量化指标和发布链接。
+- [x] 10 索引：知识库 `2026-12-03.2` 构建为 54 documents / 67 chunks / 10 audited assets。
+- [x] 10 验收：88 条结构用例、80/80 检索用例、安全回归、类型检查与 standalone 生产构建通过。
 
 ### Phase 5：阿里云 ECS 灰度
 
@@ -443,7 +451,7 @@ Skills 是受控回答策略，不是可自由调用外部系统的插件。
 
 ## 15. 仍待 Mia 补充的内容
 
-- 每个项目的具体个人角色、负责范围、合作方式和贡献。
+- 尚未建立详细 dossier 的项目角色、负责范围、合作方式和贡献。
 - 可以公开的过程、成果、指标、客户或团队信息。
 - 明确不希望 Agent 回答的边界。
 - 最终每日或月度预算阈值。

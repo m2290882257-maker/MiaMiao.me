@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "knowledge_version": "2026-12-03.1",
+  "knowledge_version": "2026-12-03.2",
   "default_locale": "zh-CN",
   "visibility": "public",
   "provider": {
@@ -58,6 +58,17 @@
       "documents": ["overview.md", "02-industry-and-scenario.md", "03-user-research.md", "04-product-decisions.md", "05-technical-architecture.md", "06-service-blueprint-and-prd.md", "07-product-case-library.md", "08-interview-and-reflection.md"]
     },
     {
+      "id": "project-11-mist-canvas",
+      "directory": "public/projects/11-mist-canvas",
+      "status": "confirmed",
+      "visibility": "public",
+      "locale": "zh-CN",
+      "route": "/work?project=11",
+      "aliases": ["Mist Canvas", "MistyGlass", "Misty Canvas", "雾面画布", "起雾玻璃"],
+      "source_priority": 440,
+      "documents": ["overview.md", "development-history.md", "mist-canvas-engineering-cases.md", "aesthetic-preferences.md", "collaboration-playbook.md"]
+    },
+    {
       "id": "project-12-gardenie",
       "directory": "public/projects/12-gardenie",
       "status": "confirmed",
@@ -78,6 +89,17 @@
       "aliases": ["Where Birds Meet Us", "飞鸟之约", "鸟秀剧场", "窑湖小镇"],
       "source_priority": 450,
       "documents": ["overview.md", "05-contribution-and-cases.md", "06-agent-qa.md", "08-aigc-workflow.md"]
+    },
+    {
+      "id": "project-15-sinking-net",
+      "directory": "public/projects/15-sinking-net",
+      "status": "confirmed",
+      "visibility": "public",
+      "locale": "zh-CN",
+      "route": "/work?project=15",
+      "aliases": ["Sinking Net", "沉网", "东海老人", "蓬莱", "众生执"],
+      "source_priority": 440,
+      "documents": ["overview.md", "creative-rationale.md", "aigc-practice-cases.md", "decision-timeline.md", "reusable-methods.md", "aesthetic-preferences.md"]
     }
   ],
   "supporting_assets": [

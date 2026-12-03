@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "knowledgeVersion": "2026-12-03.1",
+  "knowledgeVersion": "2026-12-03.2",
   "documents": [
     {
       "id": "mia-public-profile",
@@ -532,6 +532,96 @@
       "sourcePath": "knowledge/public/projects/08-firelocator/08-interview-and-reflection.md"
     },
     {
+      "id": "project-11-mist-canvas",
+      "title": "Mist Canvas",
+      "documentType": "project",
+      "sourcePriority": 460,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "MistyGlass",
+        "misty-glass",
+        "MistyCanvas",
+        "Misty Canvas",
+        "起雾玻璃水滴擦画"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/overview.md"
+    },
+    {
+      "id": "project-11-mist-canvas-development-history",
+      "title": "Mist Canvas · 跨工具开发记录",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/development-history.md"
+    },
+    {
+      "id": "project-11-mist-canvas-mist-canvas-engineering-cases",
+      "title": "Mist Canvas · 工程实践档案",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/mist-canvas-engineering-cases.md"
+    },
+    {
+      "id": "project-11-mist-canvas-aesthetic-preferences",
+      "title": "个人审美积累时间线｜Time, Memory & Lived Experience",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/aesthetic-preferences.md"
+    },
+    {
+      "id": "project-11-mist-canvas-collaboration-playbook",
+      "title": "AI 协同视觉开发 · Mist Canvas 实践候选方法",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/collaboration-playbook.md"
+    },
+    {
       "id": "project-12-gardenie",
       "title": "Gardenie｜面向城乡协同的智能模块化园艺服务系统",
       "documentType": "project",
@@ -717,6 +807,113 @@
         "窑湖小镇"
       ],
       "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/08-aigc-workflow.md"
+    },
+    {
+      "id": "project-15-sinking-net",
+      "title": "Sinking Net｜沉网",
+      "documentType": "project",
+      "sourcePriority": 460,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/overview.md"
+    },
+    {
+      "id": "project-15-sinking-net-creative-rationale",
+      "title": "创作阐述",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/creative-rationale.md"
+    },
+    {
+      "id": "project-15-sinking-net-aigc-practice-cases",
+      "title": "AIGC 创作实践 Case",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/aigc-practice-cases.md"
+    },
+    {
+      "id": "project-15-sinking-net-decision-timeline",
+      "title": "创作判断时间线",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/decision-timeline.md"
+    },
+    {
+      "id": "project-15-sinking-net-reusable-methods",
+      "title": "可复用方法（由本项目归纳）",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/reusable-methods.md"
+    },
+    {
+      "id": "project-15-sinking-net-aesthetic-preferences",
+      "title": "审美偏好候选 · 沉网",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "locale": "zh-CN",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/aesthetic-preferences.md"
     }
   ],
   "assets": [
@@ -954,7 +1151,7 @@
       ],
       "aliases": [],
       "sourcePath": "knowledge/public/projects/project-index.md",
-      "text": "## Important limitation\n\nThis index confirms names, display numbers, categories and public summaries for all 15 projects. Detailed confirmed dossiers for projects 06, 07, 08, 10, 12, 13 and 14 additionally confirm the explicitly documented role, process, technical scope and outcome boundaries. For every other project, this index alone does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status."
+      "text": "## Important limitation\n\nThis index confirms names, display numbers, categories and public summaries for all 15 projects. Detailed confirmed dossiers for projects 06, 07, 08, 10, 11, 12, 13, 14 and 15 additionally confirm their explicitly documented process, technical or creative scope, and outcome boundaries. The Sinking Net dossier does not establish team size, a formal role title, individual tool ownership, release status or awards. For every project without a detailed dossier, this index alone does not confirm Mia's exact role, contribution, team size, client relationship, project outcome or release status."
     },
     {
       "id": "project-10-gatherly#1",
@@ -1662,6 +1859,153 @@
       "text": "# Agent 问答与面试复盘\n\n## FireLocator 是什么？\n这是 Mia 担任队长的团队创新服务设计项目。团队研究高层住宅消防救援中人员定位、环境感知与沟通协同的问题，提出由无人机、定位设备、MR头盔及指挥终端组成的智能救援信息系统。\n\n## Mia 在其中做了什么？\n她担任队长，她还实际承担研究、UI设计、概念与逻辑构建。这个项目可以从问题定义、系统概念和多端界面三个方面了解她的实践。\n\n## 项目体现了怎样的产品思维？\n团队先分析高层建筑环境和救援任务，再把信息需求对应到感知、定位、风险提示及协同功能，最后通过服务蓝图组织前台和后台服务。这条设计推导体现了从业务问题到系统方案的思考。\n\n## 她有服务设计经验吗？\n有。FireLocator 中，团队将消防员、队长、调度及设备之间的协作关系放进救援前、中、后三个阶段，并使用服务蓝图梳理用户动作、触点、前台与后台支持。\n\n## 她如何理解AI与MR的应用？\nFireLocator 提出将识别与现场信息呈现结合的构想，利用视野内信息支持消防员理解环境。它可以用来讨论技术与任务的映射、信息时效以及认知负荷。具体 AI 算法与工程验证情况尚未确认。\n\n## 项目完成了什么？\n最终完成服务设计方案及界面设计，作品集展示研究过程、设备概念、三端界面和服务蓝图。\n\n## 面试复盘建议\n讲述顺序：场景约束 → 信息差 → 关键任务 → 方案判断 → 多端服务 → 设计交付。使用具体页面作为证据，未来验证设想采用复盘语境。\n\n## 检索词\nFireLocator / Fire Locator / 智能消防定位 / 高层住宅火灾 / 创新服务设计 / 用户画像 / 用户旅程 / 服务蓝图 / 多终端 / 无人机 / 定位芯片 / AR / MR / AI识别 / UI / 系统设计 / 团队队长 / 信息架构 / 认知负荷。"
     },
     {
+      "id": "project-11-mist-canvas#1",
+      "documentId": "project-11-mist-canvas",
+      "documentType": "project",
+      "sourcePriority": 460,
+      "title": "Mist Canvas",
+      "locale": "zh-CN",
+      "route": "/work?project=11",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "MistyGlass",
+        "misty-glass",
+        "MistyCanvas",
+        "Misty Canvas",
+        "起雾玻璃水滴擦画"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/overview.md",
+      "text": "# Mist Canvas\n\n从童年在起雾车窗上涂画的记忆出发，将手指留下痕迹的瞬间转化为可交互的数字雾面画布。作品属于 Creative Coding / Interactive Art，AI 辅助开发；核心图形体验在浏览器本地执行，不依赖远程 AI。\n\n## 功能与架构\n\n7 种画笔、7 个雨滴参数、4 种窗框情境、4 款预设背景、自定义相册、5 种画布比例、20 步历史快照、双语、程序化音效与 PNG/JPG 导出。React 19 / TypeScript / Vite / Tailwind CSS v4，Canvas 2D + WebGL1 / GLSL ES 1.00 + Web Audio API。最终功能依据 S1/S2。完整参数与工程脚本见原文。\n\n## 过程与贡献\n\n2026-10-13 已有 Google AI Studio 原型与 Rain Shader 增量讨论；明确雨滴默认关闭、条件面板、原有绘画不受干扰，以 Heartfelt 为视觉参考并指出初版偏差。Google AI Studio 六阶段复盘记录原型、接入、Shader 修复、引导、默认参数、相册。Mia 主导创意、需求、视觉判断与体验验收；Chat 提供历史讨论、原理拆解和修改指令协作；Codex 参与共同开发的历史文档有记载，但具体任务、提交和测试归属未取得原记录。不能沿用 Gatherly 的角色分工直接推断本项目。\n\n## Agent 检索与回答\n\n- 作品定位：感官记忆、互动艺术、创意编程。\n- 设计能力：核心体验保护、独立可选功能、参考验收、相册完整工作流。\n- 工程案例：五层合成、Shader 形态与折射、时间积分器、透明合成、相册持久化。\n- 个人审美：用户明确确认集体记忆/回忆是长期审美偏好；细化归纳见审美档案。\n- 事实边界：已完成由本人确认；源码未独立检查；无商业、用户数量、实测帧率、算法原创性或发布地址的证据。Heartfelt 参考来源与授权待补。技术理解可以结合协作实践描述，不声称独立完成所有实现。\n\n## 关联档案\n\n- [开发记录与证据](development-history.md)\n- [工程实践](mist-canvas-engineering-cases.md)\n- [审美时间线](aesthetic-preferences.md)\n- [协同开发方法](collaboration-playbook.md)\n\n2026-12-03，Mia 确认本项目整理稿可进入公开知识库。原始源码复盘、历史聊天和参考素材仍留在归档层，不直接进入 Agent 上下文。"
+    },
+    {
+      "id": "project-11-mist-canvas-development-history#1",
+      "documentId": "project-11-mist-canvas-development-history",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "Mist Canvas · 跨工具开发记录",
+      "locale": "zh-CN",
+      "route": "/work?project=11",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/development-history.md",
+      "text": "# Mist Canvas · 跨工具开发记录\n\n## Chat 历史重建（2026-10-13）\n\n依据 11 月审阅版、历史代码检索及此前 v0.1。此处为摘要重建，不是逐字聊天记录。\n\n| 节点 | 用户表达/决策（摘要） | 协作内容及后续 |\n|---|---|---|\n| 创意起点 | 童年雾车窗涂画，Pinterest 参考 | 已用 Google AI Studio 制作原型；后续围绕效果增量讨论 |\n| 雨滴接入 | Header Toggle 默认 Off；开启显示 Rain 参数；Stroke/Rain 切换 | 独立 RainCanvas，事件穿透，导出合成 |\n| 视觉偏差 | 改写后效果与原始参考差异明显 | 历史诊断涉及 StaticDrops、DropLayer2、textureLod、背景纹理与法线；建议保留水滴逻辑并去除无关剧情效果 |\n| 代码证据 | 提交 RainCanvas / MistyCanvas 代码 | 可见 WebGL Uniform、动画循环、2D fallback、getCanvas 与离屏合成；为历史版本证据 |\n\n## Google AI Studio 六阶段（最终复盘 S2 L128–141）\n\n1. 基础雾面画板：三层 Canvas、防抖、印章、窗框与导出。\n2. Rain Shader 接入排障：上下文初始化及叠加链路。\n3. Heartfelt 视觉还原：比例补偿、smoothstep、独立时间、背景纹理、Alpha 合成。\n4. 引导优化：首次绘图/交互后淡出。\n5. 默认参数：东京雨夜、雾密度 40%、折射 1.55x 等。\n6. PHOTO GALLERY：上传、压缩、持久化、回选、安全删除。\n\n## Codex 记录\n\nS3 和 11 月审阅档案记载 Google AI Studio + Codex 辅助开发。S2 第 2.2 节明确留出 Codex 记录归档位。当前检索未取得该项目 Codex 原始会话、分支提交或测试日志；不能把 S2 的 Google AI Studio 六阶段归属于 Codex。保留可核实的共同开发事实，具体执行记录为空缺。\n\n## 验收与状态\n\n11 月审阅版记录雨滴和应用本机验收完成，同时残留旧版未完成表述；12 月 2 日用户明确项目已共同开发完成。最终 README 和技术复盘更新功能与机制。尚无独立运行验证、提交号、性能数据或发布地址。"
+    },
+    {
+      "id": "project-11-mist-canvas-mist-canvas-engineering-cases#1",
+      "documentId": "project-11-mist-canvas-mist-canvas-engineering-cases",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "Mist Canvas · 工程实践档案",
+      "locale": "zh-CN",
+      "route": "/work?project=11",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/mist-canvas-engineering-cases.md",
+      "text": "# Mist Canvas · 工程实践档案\n\n五个案例为本轮根据开发证据划分的案例单元，不代表用户已逐项确认分工或独立回归验收。S1/S2/S3 见来源索引。\n\n## CASE 01｜复合画布与核心体验保护\n\n交互架构 · 模块化 · 输出一致性\n\n**核心问题：** 如何加入动态雨滴而保留手写擦画、历史快照与导出？\n\n**方案与技术机制：** 单一 WebGL FBO 会增加 2D 擦除和快照管理的复杂度；纯 2D 雨滴难以经济地实现逐像素折射。最终采用 sharp、mist、overlay、RainCanvas 与窗框的复合管线。雨滴默认关闭，开启后显示 RAIN 分页；雨滴层 pointer-events-none。导出按层绘入离屏 Canvas。\n\n**个人贡献证据：** 明确雨滴默认关闭、条件面板与核心体验保护；历史讨论记录该需求，最终文档记录实现。\n\n**复用与验收：** 检查开关前后手写痕迹、撤销重做、导出层序；20 步快照包含雾层、叠加层与露珠，撤销先清空活动水滴。窗框 CSS z-index 与实际堆叠尚需源码核对。\n\n**证据：** S1 L9–33；S2 L151–182；S3 设计与开发段。\n\n## CASE 02｜Heartfelt 水滴形态与光学还原\n\n图形学 · 视觉诊断 · 参考验收\n\n**核心问题：** 为何初版呈现白色颗粒和针状竖线，缺乏真实折射？\n\n**方案与技术机制：** 恢复 StaticDrops、DropLayer2 与多尺度形态；非等比网格使用 length((st-p)*a.yx) 补偿距离场；反向 smoothstep 改为递增区间后取反。有限差分估计高度场梯度，偏移底图纹理采样并加入镜面高光、暗边。移除原版闪电、暗角和镜头缩放。\n\n**个人贡献证据：** 提出视觉偏差、锚定 Heartfelt 参考，明确保留核心水滴光学及剔除无关效果。技术实现依据最终复盘，具体代码作者未拆分。\n\n**复用与验收：** 参考效果对比、不同画布比例下圆润程度、纹理局部扭曲；WebGL1 当前未实现 textureLod 动态局部模糊。参考算法署名和许可仍待补档。\n\n**证据：** S2 L134–140、L197–239、L274–278；S3 历史诊断。\n\n## CASE 03｜时间参数解耦与渲染生命周期\n\n状态设计 · 动画工程\n\n**核心问题：** 如何让雨滴出现频率和下滑速度分别可控？\n\n**方案与技术机制：** 旧方案 time * rainRate * slideSpeed 将两个语义绑定；最终 CPU 侧维护 rateTime 和 slideTime，分别用 dt 累加，传入 Shader。trailDensity 用随机阈值控制拖尾出现概率；关闭 RAIN 时停止动画循环。\n\n**个人贡献证据：** 参与定义七项独立可调参数和默认视觉配置。最终文档记载 rainRate 0.35x、slideSpeed 0.55x、refraction 1.55x。\n\n**复用与验收：** 单独改变速度或刷新频率，观察其他参数是否被意外改变；参数变化不应导致已有水滴突跳。双时间积分器不能直接证明所有七项完全统计独立。\n\n**证据：** S2 L41–49、L138、L222–231、L257。"
+    },
+    {
+      "id": "project-11-mist-canvas-mist-canvas-engineering-cases#2",
+      "documentId": "project-11-mist-canvas-mist-canvas-engineering-cases",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "Mist Canvas · 工程实践档案",
+      "locale": "zh-CN",
+      "route": "/work?project=11",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/mist-canvas-engineering-cases.md",
+      "text": "## CASE 04｜透明合成与图形兼容性\n\nWebGL · Alpha · 降级\n\n**核心问题：** 为什么水滴边缘有灰边，且背景可能异常提亮？\n\n**方案与技术机制：** 全屏单次绘制采用 premultipliedAlpha:false 与 gl.disable(gl.BLEND)，由浏览器合成 straight RGBA；无水滴处输出透明黑。sharpCanvas 直接作为纹理源，按 bgVersion 同步，避免额外截图和 cover 裁剪不一致。保留绘制缓冲便于导出，WebGL 不可用时设计 2D 降级。\n\n**个人贡献证据：** 要求真实背景折射与作品导出一致，保留已有交互。具体 WebGL 修复由最终文档记录，个人代码分工待核。\n\n**复用与验收：** 验证透明区原色、边缘、Resize、导出与降级。preserveDrawingBuffer 有潜在性能成本；降级仅保障基本雨滴动效，非等价真实折射。实际 context 获取失败后的降级路径待源码核查。\n\n**证据：** S2 L155–158、L243–257、L274–278。\n\n## CASE 05｜本地相册与低打扰交互\n\n产品闭环 · 客户端存储\n\n**核心问题：** 如何让上传背景可回访，同时避免相册管理干扰创作？\n\n**方案与技术机制：** 点击和拖拽双入口；Canvas 等比缩放到 1920×1080 以内，0.88 质量编码 DataURL，写入 localStorage。超限捕获并尝试保留最近六张；删除二次确认、记住选择、恢复提示，删除当前背景时回退默认背景。引导气泡首次交互后隐退。\n\n**个人贡献证据：** 提出持久保存、回选编辑、安全删除和提示隐退要求；最终文档记录交互落地。\n\n**复用与验收：** 检查刷新后保留、重复上传、删除取消、恢复提示、配额失败和当前背景回退。六张压缩照片仍可能超限；localStorage 容量因浏览器而异，长期扩展可考虑 IndexedDB。\n\n**证据：** S2 L119–124、L139–141、L261–280。"
+    },
+    {
+      "id": "project-11-mist-canvas-aesthetic-preferences#1",
+      "documentId": "project-11-mist-canvas-aesthetic-preferences",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "个人审美积累时间线｜Time, Memory & Lived Experience",
+      "locale": "zh-CN",
+      "route": "/work?project=11",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/aesthetic-preferences.md",
+      "text": "# 个人审美积累时间线｜Time, Memory & Lived Experience\n\n历史内容为此前检索摘要；Mia 已确认长期记忆母题，并于 2026-12-03 确认本整理稿可公开。新增细分维度仍明确标记为编辑归纳。\n\n## 2026.08.17｜青春、自由与群体记忆\n\n海、飞鸟、帆船、冲浪、彩虹、云、80 年代老车、银盐胶片颗粒。与纯粹的年少时光、自由和无法回到过去却仍能感受到的幸福关联。原档案记录「群体记忆」。\n\n关键词：共享情感、时间距离。\n\n## 2026.08.26｜记忆的展示：材料、残影与不完美\n\n老照片、红线、蕾丝、毛线、珍珠、拼豆与二次拼贴；褪色、残影、缺口、材料损耗。关注亲手选择、穿针引线、剪纸和烫拼豆的参与过程。\n\n关键词：物质痕迹、手作过程。\n\n## 2026.10.08｜日常观察：光影与穿过时间的人\n\n雨后高铁站的楼梯、经过的人与光线；《穿过时间的人》《在这个世界上存在的某扇窗户》。原档案引语：生活自己在轻轻发光的时候，每个人都在以自己的方式穿过时间，当你发现他们的时候，他们正在被时间勾勒。\n\n关键词：日常诗意、观察时间。\n\n## 2026.10.13｜Mist Canvas：身体动作与感官记忆\n\n童年起雾车窗上的手指涂画；从雾、擦拭、痕迹、水滴、玻璃折射、窗外场景进入可参与体验。其共同经验的意义由本轮用户确认。\n\n关键词：感官记忆、身体参与。\n\n## 2026.10.14｜Memory Embroidery：记忆的再创作\n\n照片与数字刺绣结合，选择材料、路径绘制和亲手制作，保留粗糙、珍贵、具有回忆感的个人作品。记录为构想。\n\n关键词：私人手作、再创作。\n\n## 2026.12.02｜长期审美偏好确认\n\n用户明确确认 Mist Canvas 中关于集体记忆与回忆的设计判断是长期审美偏好的一部分，希望更细化描述其范围。\n\n关键词：用户确认、跨项目关联。\n\n## 审美结构：从记忆扩展到生活经验\n\n- **共享的生命经验**：青春、自由、熟悉的生活场景，私人记忆与他人的经验发生共鸣。集体/群体记忆沿用个人审美用语，暂不作为严格社会学定义。\n- **时间的可感性**：无法回返的过去、日常流逝与变化，照片和光影作为时间的媒介。\n- **物质痕迹与不完美**：褪色、颗粒、缺口、残影、线材、手写。Mist Canvas 中的雾、水滴和擦拭痕迹可作为动态材料表达的关联案例。\n- **日常诗意与情境**：窗、街巷、车站、旅行、光线和普通人的生活；在熟悉的情境中发现细微感受。\n- **身体参与与私人手作**：手指擦拭、材料选择、刺绣路径；通过动作形成自己的痕迹，而非仅观看静态图像。\n- **情感的珍贵性**：对纯粹、自由、短暂与私人表达的珍视；留白、低打扰和私人工作台可成为设计转译，但不能直接当作普遍的因果规律。"
+    },
+    {
+      "id": "project-11-mist-canvas-aesthetic-preferences#2",
+      "documentId": "project-11-mist-canvas-aesthetic-preferences",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "个人审美积累时间线｜Time, Memory & Lived Experience",
+      "locale": "zh-CN",
+      "route": "/work?project=11",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/aesthetic-preferences.md",
+      "text": "### 跨项目关联\n\n| 项目 | 关联机制 | 状态 |\n|---|---|---|\n| Mist Canvas | 熟悉的身体经验 → 模拟材料与动作 → 个体痕迹 | 已开发完成，用户确认 |\n| Gatherly | 私人灵感收集、手写与空间整理 | 已日常使用，既有档案 |\n| Memory Embroidery | 照片、材料与手作过程 → 记忆再创作 | 构想记录 |\n| 穿过时间的人 / 某扇窗户 | 日常观察、光影、时间与个体 | 创作构想 |\n\n此结构为编辑归纳。用户已经确认记忆相关偏好长期存在并允许公开；其余维度及命名不宣称逐项确认。原始 Pinterest 图片未获得，个人原始记录继续保存在内部归档。"
+    },
+    {
+      "id": "project-11-mist-canvas-collaboration-playbook#1",
+      "documentId": "project-11-mist-canvas-collaboration-playbook",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "AI 协同视觉开发 · Mist Canvas 实践候选方法",
+      "locale": "zh-CN",
+      "route": "/work?project=11",
+      "routes": [
+        "/work?project=11"
+      ],
+      "aliases": [
+        "Mist Canvas",
+        "MistyGlass",
+        "Misty Canvas",
+        "雾面画布",
+        "起雾玻璃"
+      ],
+      "sourcePath": "knowledge/public/projects/11-mist-canvas/collaboration-playbook.md",
+      "text": "# AI 协同视觉开发 · Mist Canvas 实践候选方法\n\n## 可复用流程\n\n1. **视觉基准**：指出具体参考效果和目标特征。Mist Canvas：Heartfelt 水滴圆润度、折射、水痕；剔除闪电、全局明暗和镜头缩放。\n2. **保护边界**：列出原有功能、状态接口、图层、导出机制，限定局部改动。\n3. **现象与根因**：记录可复现视觉偏差，将坐标、距离场、时间、纹理、混合分开验证。\n4. **实现与验收分离**：编译成功只证明一部分工程状态；还须核对参考视觉、交互、开关、Resize、导出、降级。\n5. **形成记录**：保留修改前后证据、代码位置、工具分工和已知边界，再将可复用原理独立沉淀。\n\n## 可复用指令骨架（本轮新写，非历史原始 Prompt）\n\n目标：[具体视觉基准及差异]；保护：[不改动的已有模块]；疑点：[可复现现象和技术假设]；执行：[逐项验证、局部修改]；验收：[交互、视觉、开关、尺寸、导出及失败处理]；报告：[变更文件、验证结果、残留问题]。\n\n此为实际项目经验的候选 Playbook，尚未升格全局 Skill。参见 S2 第 5.3 节和五个工程实践案例。"
+    },
+    {
       "id": "project-12-gardenie#1",
       "documentId": "project-12-gardenie",
       "documentType": "project",
@@ -1880,6 +2224,131 @@
       ],
       "sourcePath": "knowledge/public/projects/13-where-birds-meet-us/08-aigc-workflow.md",
       "text": "# AIGC 工作流\n\nMia在《飞鸟之约》中使用GPT和即梦AI生成图片，再使用可灵AI、即梦AI等生成动态影像。主要应用目标为商业文旅影像内容制作。\n\n```mermaid\nflowchart TD\n A[GPT / 即梦AI 生图] --> B[数字图像素材]\n B --> C[可灵AI / 即梦AI 图生视频]\n C --> D[商业文旅影像内容]\n```\n该图为本轮口述的概括，不指定每条影像的具体工具组合。个人同时有UE5场景制作及影像对位实践。14条制作不能全部归为AI生成，具体AI内容占比未确认。无可靠效率测量，不主动描述效率提升数字。"
+    },
+    {
+      "id": "project-15-sinking-net#1",
+      "documentId": "project-15-sinking-net",
+      "documentType": "project",
+      "sourcePriority": 460,
+      "title": "Sinking Net｜沉网",
+      "locale": "zh-CN",
+      "route": "/work?project=15",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/overview.md",
+      "text": "# Sinking Net | 沉网\n\n## 项目事实\nAIGC 武侠叙事概念短片。创作说明记录时长约2分21秒；2026-10-21 有创作对话记录（非完成日期）。项目性质、成员、正式职责、发行与获奖状态待确认。\n\n## 背景与目标\n以东海风雨夜、海上仙山传说、蓬莱想象与渔猎生活构建关于执念、记忆与继续生活的海洋寓言。刀客寻找蓬莱，守潮老人让他拉起沉网。网中遗物呈现众生的欲望与失去。遗物归海，故事回到茶火、柴木与劳动。\n\n## 叙事与视觉\n抵达—问路—拉网—见物—归海—回屋。东海老人约70岁，年轻刀客35岁（角色设定）。冷蓝灰海岸、墨黑深海、琥珀茶火构成视觉变化。绳索受力、湿衣、手掌与蒸汽构成物质触感。详见 creative-rationale.md。\n\n## 工具与制作\nGemini（剧本、分镜、提示词）、Nano Banana（图像生成和局部迭代）、Adobe Photoshop（修复与色调）、Figma（角色与分镜版面）、AI视频生成平台（具体平台待确认）、Suno（音乐）、剪映（剪辑、混音、字幕与输出）。来源：创作说明五阶段。工具归属到项目层，个人使用范围待确认。\n\n## Mia 的创作判断\n原始用户发言明确提出：故事优先、普通老人、克制表演、众生执、轻网入海后变重、以赌约建立因果、以摄影思维校准镜头衔接、主客观视角、角色站位与道具尺度。详见 decision-timeline.md。正式职责与个人交付范围待确认。\n\n## 交付与结果\n制作说明记录分镜画面、角色概念页、视频关键帧及约2分21秒影片。53镜为历史脚本，实际采用镜头数及最终视频版本待核对。\n\n## Agent 检索与回答\n- 作品讲什么？围绕寻找蓬莱的刀客与守潮老人展开，通过沉网呈现众生执，结尾回到热茶和劳动。\n- 创作中有什么特别判断？创作者要求网在入海前轻盈，执念者抓住时才变重，使抽象的执念通过身体受力被感知。\n- 如何保持生成的一致性？项目先建立场景基底和角色识别要素，再逐镜检查站位、视线、道具和受力；局部修复和拆镜处理形变。\n- Mia 个人贡献、是否独立完成、具体发布信息：待确认，不生成确定性答案。\n\n## 关联与证据\n\n[创作阐述](creative-rationale.md)；[AIGC 实践案例](aigc-practice-cases.md)；[可复用方法](reusable-methods.md)；[创作判断时间线](decision-timeline.md)；[审美偏好](aesthetic-preferences.md)。\n\n2026-12-03，Mia 确认上述整理内容可进入公开知识库。团队人数、正式职责、发行、展映和获奖状态仍没有材料支持，因此 Agent 只回答已经记录的项目与创作事实。"
+    },
+    {
+      "id": "project-15-sinking-net-creative-rationale#1",
+      "documentId": "project-15-sinking-net-creative-rationale",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "创作阐述",
+      "locale": "zh-CN",
+      "route": "/work?project=15",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/creative-rationale.md",
+      "text": "# 创作阐述\n\n## 文化母题与叙事机制\n蓬莱承担寻找重逢、长生与重新选择的愿望。沉网将这些愿望转换为可见的遗物与身体可感的重量。网在入海前轻盈，执念者握住入海后的网时才感到重量（Turn 9）。网中先呈现无关的历史残骸，覆盖权力、财富、武力及普通人的失去（Turn 10–12）。\n\n## 人物\n东海老人：约70岁，守潮人、识水者；以潮汐观察与日常劳动为生活依据，灰褐粗布、旧蓑衣、竹笠；量潮竹杖、木桶、渔网、茶与炉火。早期对话中的目盲和地理客前史已被用户修正或角色设定替代。\n\n年轻刀客：35岁，行刀者；希望重新选择过去。深灰交领短衣、磨损皮甲与护肩、旧蓑衣或披肩、斗笠。长刀对应控制与武力，旧葫芦维系漂泊生活，贴身旧物保持身份空白。最终放下刀，回到茶火，劈柴延续力量在日常中的用途。来源：角色设定。\n\n## 场景与视觉\n迷雾海阁：黑色礁岸、木石海屋、灰瓦、孤灯。方寸幽冥：低梁、旧网、火塘、茶具与门的空间关系，冷暖光在内外形成对照。断念崖：绳索、湿岩、海浪与身体受力。深海遗物空间承担寓言显现。早期海上木桩、铁桩等提示词被用户要求修正；采用陆地支撑、石桩及可行走的山路作为设计约束（Turn 25）；历史事实本身未经外部考据验证。\n\n## 摄影、声音与结尾\n场景先建立方位，镜头由远及近；主观镜头只呈现人物可见内容；动作拆镜表达受力。声音从海浪转为室内雨声、织网、火塘和呼吸，再回到海潮及茶火。结尾避免解释性悔悟独白，用归海、放刀和劈柴邀请表达继续生活。\n\n## 世界观扩展（构思阶段）\nTurn 26–28 提出病弱求长生的宦官、重瞳妖僧、逃离献祭的16岁假观音少女、黑白无常双生子，并讨论标志性动作。作为同一世界观的扩展设计留存；不将其写成已出现在2分21秒短片中的角色。"
+    },
+    {
+      "id": "project-15-sinking-net-aigc-practice-cases#1",
+      "documentId": "project-15-sinking-net-aigc-practice-cases",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "AIGC 创作实践 Case",
+      "locale": "zh-CN",
+      "route": "/work?project=15",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/aigc-practice-cases.md",
+      "text": "# AIGC 创作实践 Case\n\n## Case 01 · 把执念变成可感知的重量\n问题：早期 AI 将网设定为天然沉重，隐喻在入海之前已经被消耗。判断：用户提出网原本轻，入海被执念者握住后才重。实施方案：用拖网随风飘动、手部握绳、青筋、脚底受力与绳索音效展示反差。证据：Turn 9、16。实际剪辑采用情况待核对。\n\n## Case 02 · 众生执与克制叙事\n问题：AI 提议精准匹配刀客往事的遗物及夸张崩溃。判断：用户保留无关历史残骸与隐晦信物，拒绝心脏、吐血等方案。结果：形成玉玺、宝箱、断剑与沉默动作的分镜设计。证据：Turn 10–12、17，角色设定。\n\n## Case 03 · 镜头语言与空间连续性\n问题：远景直接切脚部、POV 出现自身眼神、站位与动作不连贯。判断：拆镜、调整顺序、划分主客观镜头、明确人物前后位置。历史产出为连续编号53镜。证据：Turn 14、16、17。成片镜头数量未知。\n\n## Case 04 · 场景基底与图像迭代\n问题：生成场景道具尺度、人物站位和建筑方位不稳定。判断：明确龟壳低于桌面、老人桌后、刀客背对镜头、后门通向悬崖；外景有可行走山路、以石桩替换铁桩。方法：以场景基底和定妆图锁定光源、角色特征和空间，再局部重绘。证据：Turn 19–25，制作说明第二阶段。Gem JSON 是提出的方案，完成程度未知。\n\n## Case 05 · 受控动态与声音\n问题：图生视频容易在手部、绳索、衣摆等发生形变，音乐可能遮挡物质声音。项目记录的方法：限制动作方向、幅度、速度、镜头位移和时长；形变时缩小动作或拆镜；独立组织拟音、按动作节点同步；Suno 分段生成后剪辑。证据：制作说明第三至第五阶段。具体视频模型、失败率、耗时与个人贡献待确认。"
+    },
+    {
+      "id": "project-15-sinking-net-decision-timeline#1",
+      "documentId": "project-15-sinking-net-decision-timeline",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "创作判断时间线",
+      "locale": "zh-CN",
+      "route": "/work?project=15",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/decision-timeline.md",
+      "text": "# 创作判断时间线\n\n2026-10-21 为 chat.md 导出日期，以下按轮次排列；各轮具体时间未知。仅将用户发言作为判断证据。\n\n| 原始轮次 | 判断 | 内容 |\n|---|---|---|\n| Turn 1 | 故事优先 | 先讨论故事，再讨论脚本和构成；江湖夜雨与东海豁达，不落俗、不说教。 |\n| Turn 3 | 人物与情绪克制 | 老人普通且不目盲；揭示蓬莱时结束执念破除，避免过度渲染。 |\n| Turn 4 | 视觉基调 | 以参考图的色彩、胶片、光影为目标，推敲置景。 |\n| Turn 7 | 摄影思维 | 分镜贯彻摄影思维。 |\n| Turn 8 | 因果与铺垫 | 第二幕慢节奏；护胸、威胁、织网与赌约为拉网建立动机。 |\n| Turn 9 | 重量机制 | 网本来不重；入海且被执念者抓住后才重。 |\n| Turn 10 | 众生执与结尾 | 先呈现不相干的历史遗物；保留归海、倒茶、劈柴。 |\n| Turn 11 | 表演可信度 | 删除轻易吐血、跪倒等浮夸表演，展开遗物细节。 |\n| Turn 12 | 物件真实感 | 拒绝心脏和准确匹配个人往事的道具；用玉玺、断剑、宝箱。 |\n| Turn 14 | 镜头衔接 | 远景→仰拍海屋→脚步；跟拍至门前→护胸→门与雨丝；旧网、火塘、对峙分镜。 |\n| Turn 16 | 受力与视点 | 拖网显示轻盈；手部交接与主观俯拍拆开；青筋、鞋底、视野眩晕分别处理；老人位于刀客身后。 |\n| Turn 17 | 动作连续性 | 网砸礁石直接衔接翻找；俯视手、刀、信物；肩部特写；室内外分开。 |\n| Turn 18 | 参考图结构化方案 | 提出 Gem 提取多图 JSON 与分镜提示词结合；实际执行程度待确认。 |\n| Turn 19 | 室内锚点 | 提示词明确道具位置、空间结构，兼顾氛围。 |\n| Turn 20 | 外景锚点 | 明确海阁、悬崖的位置和比例。 |\n| Turn 21 | 尺度 | 锁定室内道具相对大小。 |\n| Turn 22 | 真实性 | 缩小龟壳并增加真实置景细节。 |\n| Turn 23 | 尺度纠正 | 龟壳矮于桌面。 |\n| Turn 24 | 站位与空间 | 移除前景青石竹筒；老人坐桌后面向镜头，背后通向悬崖；刀客背对镜头。 |\n| Turn 25 | 历史与建筑可信度 | 要求石桩、陆上山路、取消海上支撑木桩；不作为已核实的历史知识。 |\n| Turn 26 | 世界观扩展 | 增加宦官、妖僧、少女、双生子。 |\n| Turn 28 | 标志性动作 | 为扩展世界观角色推敲可识别的动作。 |"
+    },
+    {
+      "id": "project-15-sinking-net-reusable-methods#1",
+      "documentId": "project-15-sinking-net-reusable-methods",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "可复用方法（由本项目归纳）",
+      "locale": "zh-CN",
+      "route": "/work?project=15",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/reusable-methods.md",
+      "text": "# 可复用方法（由本项目归纳）\n\nMia 于 2026-12-03 确认本项目整理稿可公开；以下内容属于从项目案例提炼的方法，不表述为经过标准化验证的通用模型评测体系。\n\n## 创作流程\n文化母题与情绪目标 → 人物动机与行为逻辑 → 道具语义 → 场景空间锚点 → 镜头功能拆解 → 关键帧生成 → 一致性与局部修复 → 受控动态 → 音乐与拟音 → 剪辑与包装。\n\n## 生成质量检查\n| 维度 | 检查问题 |\n|---|---|\n| 叙事 | 行动有无前置动机，物件有无叙事功能？ |\n| 表演 | 动作是否符合人物处境，情绪是否过度外化？ |\n| 摄影 | 景别衔接、视线、主观机位是否合理？ |\n| 空间 | 道具尺度、门与道路、站位是否前后一致？ |\n| 物理 | 绳索受力、重力、水阻、材质是否可信？ |\n| 动态 | 是否存在形变、穿插、面部漂移？ |\n| 声音 | 拟音和对白是否清楚，音乐是否服务节奏？ |\n\n这些检查项是从案例提炼的定性方法，未进行标准化模型 benchmark，不能作为模型准确率或性能对比。"
+    },
+    {
+      "id": "project-15-sinking-net-aesthetic-preferences#1",
+      "documentId": "project-15-sinking-net-aesthetic-preferences",
+      "documentType": "project-detail",
+      "sourcePriority": 440,
+      "title": "审美偏好候选 · 沉网",
+      "locale": "zh-CN",
+      "route": "/work?project=15",
+      "routes": [
+        "/work?project=15"
+      ],
+      "aliases": [
+        "Sinking Net",
+        "沉网",
+        "东海老人",
+        "蓬莱",
+        "众生执"
+      ],
+      "sourcePath": "knowledge/public/projects/15-sinking-net/aesthetic-preferences.md",
+      "text": "# 审美偏好候选 · 沉网\n\n## 2026-10-21 · 江湖夜雨与东海的豁达\n用户原话：让该短片有江湖夜雨的质感、东海潮水澎湃的豁达（Turn 1）。创作强调以小见大、不落俗、不说教的禅意。参考方向包括胡金铨、张艺谋与黑泽明（创作参考，非合作）。\n\n## 2026-10-21 · 众生执、记忆与物件\n用户原话：网本来是不重的，可是进了海、被执念之人抓住的网才该是重的（Turn 9）；众生皆有所执，网该展现于此（Turn 10）。可提炼的项目审美：情感借物件、材质、时间痕迹及身体行动显现。\n\n## 2026-10-21 · 克制与日常\n保留老人倒茶和劈柴的结尾（Turn 10）。项目通过热茶、炉火与普通劳动回应宏大的寻找。该审美与 Mist Canvas 的记忆及身体参与方向可建立候选关联，但跨项目长期偏好需要本人确认。\n\n视觉素材参见 assets/production/；原聊天引用图片缺失，不补造。具体各轮时间未知，日期沿用聊天导出记录。"
     }
   ]
 }
