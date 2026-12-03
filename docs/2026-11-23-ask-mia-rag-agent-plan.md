@@ -1,7 +1,7 @@
 # Ask Mia AI RAG Agent 开发计划
 
-> 最后更新：2026-12-02  
-> 状态：Phase 0‑4 的本地架构与硅基流动真实模型端到端评测已完成；Phase 5 已确定 Function Compute + KMS + Tair + SLS 方案并完成应用侧适配，等待云资源与域名开通后灰度。
+> 最后更新：2026-12-03
+> 状态：Phase 0‑4 的本地架构与硅基流动真实模型端到端评测已完成；Phase 5 已收敛为单台阿里云 ECS + Nginx + systemd + 本机 Redis，等待资源开通后灰度。
 
 ## 1. 产品目标
 
@@ -32,7 +32,7 @@ Ask Mia AI 是个人网站内的受控 RAG 助手，帮助访客基于 Mia 已�
 | 当前网站内容 | 均可作为公开知识库 |
 | 角色与贡献 | 尚未确认；后续在独立聊天中逐项沉淀 |
 | 匿名对话 | 允许用于改进，默认保存 30 天 |
-| 生产平台 | 暂定阿里云 |
+| 生产平台 | 阿里云 ECS 99 元计划优先；轻量应用服务器作为同构备选 |
 | 成本原则 | 先用无向量的本地检索；只有评测证明召回不足时才增加低价 embedding |
 
 ## 3. 关键技术修正
@@ -106,7 +106,7 @@ lib/ask-mia/
   credentials/
     index.ts
     windows.ts
-    aliyun-kms.ts
+    systemd.ts
   retrieval/
     build-index.ts
     local-index.ts
@@ -248,15 +248,15 @@ updated_at: 2026-11-24
 - `.env` 提交文件、Git、错误日志、遥测或对话记录。
 - 浏览器可读取的 `NEXT_PUBLIC_*` 变量。
 
-### 8.2 生产环境：阿里云 KMS Secrets Manager
+### 8.2 生产环境：systemd credentials
 
-阿里云部署无法读取开发电脑的 Windows 凭据。生产密钥独立存入阿里云 KMS Secrets Manager，例如：
+阿里云 ECS 无法读取开发电脑的 Windows 凭据。生产密钥使用 `systemd-creds` 加密，并由服务单元只读挂载为：
 
 ```text
-secret name: mia-portfolio/siliconflow-api-key
+/run/credentials/mia-portfolio.service/siliconflow-api-key
 ```
 
-运行实例通过最小权限 RAM 角色读取密钥，应用启动时或按短 TTL 缓存，不写入镜像和代码仓库。所有生产日志必须对认证头、请求体中的密钥字段和供应商错误进行脱敏。
+应用只在服务进程内读取该文件，不把密钥写入环境变量、镜像、代码仓库或日志。服务器上的加密凭据文件权限仅限 root；所有生产日志继续对认证头、请求体中的密钥字段和供应商错误进行脱敏。
 
 ### 8.3 非敏感配置示例
 
@@ -273,7 +273,7 @@ ASK_MIA_MAX_OUTPUT_TOKENS=600
 ASK_MIA_DAILY_BUDGET_CNY=5
 ```
 
-生产环境把 `ASK_MIA_CREDENTIAL_SOURCE` 改为 `aliyun-kms`，并配置 KMS Secret 名称；示例预算只是安全默认值，正式值待灰度数据确认。
+生产环境把 `ASK_MIA_CREDENTIAL_SOURCE` 改为 `systemd-credential`，运行状态使用 loopback-only 的本机 Redis；示例预算只是安全默认值，正式值待灰度数据确认。
 
 ## 9. 硅基流动调用策略
 
@@ -300,7 +300,7 @@ ASK_MIA_DAILY_BUDGET_CNY=5
 
 - 原始 IP、完整 User-Agent、Cookie、密钥、认证头。
 - 被安全规则拦截的敏感原文。
-- Windows 凭据或阿里云 KMS 返回值。
+- Windows 凭据或 systemd credential 返回值。
 
 保留与删除：
 
@@ -421,16 +421,16 @@ Skills 是受控回答策略，不是可自由调用外部系统的插件。
 - [x] 08 离线验收：知识索引、63 条结构用例、55 条检索用例、人格契约与安全评测通过。
 - [x] 08 在线验收：`npm run eval:ask-mia:persona` 5/5 通过，第三人称、来源、保守回答与禁用表达均合格。
 
-### Phase 5：阿里云灰度
+### Phase 5：阿里云 ECS 灰度
 
-- [x] 确定 Function Compute 3.0 Web Function + Next.js standalone 运行方案。
-- [x] 实现 KMS Secrets Manager 密钥读取与短 TTL 缓存适配。
-- [x] 实现 Tair/Redis 跨实例限流、预算、熔断与 30 天会话 TTL。
-- [x] 实现 SLS 可收集的脱敏结构化运行日志。
-- [x] 实现显式可信代理与应用级 CSP/安全响应头。
-- [ ] 在阿里云创建 KMS、Tair、VPC、RAM 角色与 SLS 资源。
-- [ ] 在真实 FC + CDN/ALB 链路验证 SSE、可信 IP、超时和日志脱敏。
-- [ ] 小流量灰度，观察错误率、延迟和成本后再公开。
+- [x] 确定单台 ECS 运行 Nginx + Next.js standalone + 本机 Redis 的方案。
+- [x] 实现 systemd credential 密钥读取，不把 Key 放入环境变量或仓库。
+- [x] 复用 Redis adapter 实现限流、预算、熔断与 30 天会话 TTL。
+- [x] 实现 journald 可收集的脱敏结构化运行日志。
+- [x] 实现可信 Nginx 代理头、SSE 禁止缓冲与应用级安全响应头。
+- [ ] 购买 ECS 与 `.cn` 域名，完成备案、DNS 与 Let's Encrypt 证书。
+- [ ] 在真实 Nginx + systemd 链路验证 SSE、可信 IP、超时和日志脱敏。
+- [ ] 小流量灰度，观察错误率、延迟、带宽和成本后再公开。
 
 ## 15. 仍待 Mia 补充的内容
 
@@ -438,7 +438,7 @@ Skills 是受控回答策略，不是可自由调用外部系统的插件。
 - 可以公开的过程、成果、指标、客户或团队信息。
 - 明确不希望 Agent 回答的边界。
 - 最终每日或月度预算阈值。
-- 阿里云具体运行产品和数据存储选择。
+- ECS 是否成功购得，以及最终域名。
 
 未完成这些补充不阻塞基础架构，但 Agent 必须对相应问题保守回答。
 
@@ -449,5 +449,5 @@ Skills 是受控回答策略，不是可自由调用外部系统的插件。
 - DeepSeek-V4.1-Flash 模型与价格：<https://www.siliconflow.cn/models/deepseek-ai%2FDeepSeek-V4.1-Flash>
 - Microsoft Credential Manager / `CredWriteW`：<https://learn.microsoft.com/en-us/windows/win32/api/wincred/nf-wincred-credwritew>
 - Microsoft Credentials Management：<https://learn.microsoft.com/en-us/windows/win32/secauthn/credentials-management>
-- 阿里云 KMS Secrets Manager：<https://help.aliyun.com/en/kms/key-management-service/product-overview/getting-started-with-secrets-manager>
+- systemd Credentials：<https://systemd.io/CREDENTIALS/>
 - 阿里云 Embedding 模型：<https://help.aliyun.com/en/model-studio/embedding>

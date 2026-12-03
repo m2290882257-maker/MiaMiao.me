@@ -50,7 +50,7 @@ Windows 下旧构建目录可能被已运行的 Next 进程锁住并出现 `EPER
 
 - 不配置 API Key 也能构建索引、运行检索/安全评测和验证安全拒答。
 - 硅基流动 Key 已由 Mia 自行存入 Windows Credential Manager，连接与真实问答均通过；Key 不曾进入聊天、源码、Markdown、报告或日志。
-- 本地 JSONL 只是开发适配器；生产日志默认关闭，直到确认阿里云数据库、TTL 与 KMS 配置。
+- 本地 JSONL 仍只用于开发；生产会话、预算与限流使用本机 Redis，脱敏运行日志进入 journald，API Key 由 systemd credential 提供。
 - 其他项目的角色、贡献和结果仍必须逐项确认；未确认时 Agent 保守回答。
 
 ## 本轮完成：第 05、06 步架构
@@ -68,7 +68,7 @@ Windows 下旧构建目录可能被已运行的 Next 进程锁住并出现 `EPER
 ## 下一开发顺序
 
 1. 依据后续真实访问量观察延迟、输出长度、预算与熔断阈值，无数据时不继续过度调参。
-2. 选定阿里云运行产品、数据库和 KMS Secret，实现生产 adapter 后进入 Phase 5 小流量灰度。
+2. 购买 ECS 与域名后，按 `docs/2026-12-02-production-deployment-plan.md` 完成 Nginx、systemd、Redis 与 HTTPS 的真实链路验收。
 3. 只有当长尾或跨语言检索评测下降时，才测试低价 embedding；当前结果不支持立即增加这项成本。
 
 ## 本轮完成：第 07、08 步

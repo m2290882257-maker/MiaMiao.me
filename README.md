@@ -70,8 +70,11 @@ pnpm preview:stop # 停止由启动器管理的预览
 pnpm preview:status # 查看预览状态与实际地址
 pnpm typecheck     # TypeScript 检查
 pnpm build         # 生产构建
+pnpm build:standalone # 生成可直接部署的 standalone 目录
 pnpm start         # 启动生产构建
 ```
+
+生产部署已收敛为单台 ECS 上的 Nginx + systemd + Next.js standalone + loopback-only Redis。仓库只提供非敏感模板，实际 API Key 必须由 systemd credentials 挂载。完整顺序与验收见 `docs/2026-12-02-production-deployment-plan.md`。
 
 ## Ask Mia AI：本地保存 API Key（初次使用）
 

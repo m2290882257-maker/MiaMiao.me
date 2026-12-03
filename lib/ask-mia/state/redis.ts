@@ -1,7 +1,6 @@
 import "server-only";
 import { createClient, type RedisClientType } from "redis";
 import { askMiaConfig } from "@/lib/ask-mia/config";
-import { readAliyunKmsSecret } from "@/lib/ask-mia/credentials/aliyun-kms";
 
 export class AskMiaStateUnavailableError extends Error {}
 
@@ -9,10 +8,6 @@ let clientPromise: Promise<RedisClientType> | null = null;
 
 async function redisUrl() {
   if (askMiaConfig.redisUrl) return askMiaConfig.redisUrl;
-  if (askMiaConfig.credentialSource === "aliyun-kms") {
-    const value = await readAliyunKmsSecret(askMiaConfig.redisSecretName);
-    if (value) return value;
-  }
   throw new AskMiaStateUnavailableError("Ask Mia production state store is not configured");
 }
 

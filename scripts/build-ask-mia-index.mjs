@@ -51,16 +51,17 @@ function parseScalar(value) {
 }
 
 function parseDocument(raw, sourcePath) {
-  const frontmatter = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
+  const normalizedRaw = raw.replace(/\r\n?/g, "\n");
+  const frontmatter = normalizedRaw.match(/^---\n([\s\S]*?)\n---\n?/);
   const metadata = {};
-  let body = raw;
+  let body = normalizedRaw;
   if (frontmatter) {
-    for (const line of frontmatter[1].split(/\r?\n/)) {
+    for (const line of frontmatter[1].split("\n")) {
       const separator = line.indexOf(":");
       if (separator < 1) continue;
       metadata[line.slice(0, separator).trim()] = parseScalar(line.slice(separator + 1));
     }
-    body = raw.slice(frontmatter[0].length);
+    body = normalizedRaw.slice(frontmatter[0].length);
   }
 
   return {
@@ -143,16 +144,17 @@ async function inspectSupportingAssets(groups = []) {
       const extension = path.extname(normalized).toLowerCase();
       const mimeType = supportedAssetTypes.get(extension);
       if (!mimeType) throw new Error(`Unsupported supporting asset type: ${normalized}`);
-      const raw = await fs.readFile(absolute);
-      validateMarkup(raw.toString("utf8"), extension, normalized);
+      const normalizedRaw = (await fs.readFile(absolute, "utf8")).replace(/\r\n?/g, "\n");
+      const canonicalBytes = Buffer.from(normalizedRaw, "utf8");
+      validateMarkup(normalizedRaw, extension, normalized);
       assets.push({
         id: `${group.id}:${path.basename(normalized)}`,
         collectionId: String(group.id),
         route: typeof group.route === "string" && group.route.startsWith("/") ? group.route : null,
         sourcePath: normalizeRelativePath(path.join("knowledge", normalized)),
         mimeType,
-        bytes: raw.byteLength,
-        sha256: createHash("sha256").update(raw).digest("hex"),
+        bytes: canonicalBytes.byteLength,
+        sha256: createHash("sha256").update(canonicalBytes).digest("hex"),
         indexedForModel: false,
       });
     }
@@ -199,7 +201,6 @@ await fs.mkdir(path.dirname(outputPath), { recursive: true });
 await fs.writeFile(outputPath, JSON.stringify({
   schemaVersion: 2,
   knowledgeVersion: manifest.knowledge_version,
-  generatedAt: new Date().toISOString(),
   documents,
   assets,
   chunks,
