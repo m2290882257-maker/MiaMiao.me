@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef } from "react";
+import { Fragment, useEffect, useMemo, useRef } from "react";
 import { getProjectDetail, type ProjectDetail, type ProjectDetailMedia } from "@/content/project-details";
 
 type ProjectDetailViewProps = {
@@ -37,11 +37,28 @@ function DetailMedia({ media, hero = false, wide = false }: { media: ProjectDeta
   );
 }
 
+function splitMedia<T>(items: T[], groupCount: number) {
+  if (groupCount < 1) return [];
+  const base = Math.floor(items.length / groupCount);
+  const remainder = items.length % groupCount;
+  let cursor = 0;
+  return Array.from({ length: groupCount }, (_, index) => {
+    const size = base + (index < remainder ? 1 : 0);
+    const group = items.slice(cursor, cursor + size);
+    cursor += size;
+    return group;
+  });
+}
+
 export function ProjectDetailView({ project, onClose, onNavigate }: ProjectDetailViewProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
   const nextProject = getProjectDetail(project?.nextNumber ?? null);
   const remainingMedia = useMemo(() => project?.media.slice(1) ?? [], [project]);
+  const mediaGroups = useMemo(
+    () => splitMedia(remainingMedia, project?.narrative?.sections.length ?? 0),
+    [project?.narrative?.sections.length, remainingMedia],
+  );
 
   useEffect(() => {
     if (!project) return;
@@ -74,8 +91,14 @@ export function ProjectDetailView({ project, onClose, onNavigate }: ProjectDetai
               <summary><span>More Info</span><i aria-hidden="true">+</i></summary>
               <div className="projectDetailFactsBody">
                 <dl>
-                  <div><dt>Format</dt><dd>{project.format || project.category}</dd></div>
-                  <div><dt>Archive</dt><dd>{project.status || "Project documentation and selected media."}</dd></div>
+                  {project.narrative?.facts.map((fact) => (
+                    <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>
+                  )) ?? (
+                    <>
+                      <div><dt>Format</dt><dd>{project.format || project.category}</dd></div>
+                      <div><dt>Archive</dt><dd>{project.status || "Project documentation and selected media."}</dd></div>
+                    </>
+                  )}
                   <div><dt>Media</dt><dd>{project.media.length} selected {project.media.length === 1 ? "asset" : "assets"}</dd></div>
                 </dl>
               </div>
@@ -85,21 +108,55 @@ export function ProjectDetailView({ project, onClose, onNavigate }: ProjectDetai
           <div className="projectDetailNarrative">
             <DetailMedia media={project.media[0]} hero />
 
-            <section className="projectDetailIntro">
-              <p>Project archive</p>
-              <h2>Built from the work itself.</h2>
-              <p>{project.summary}</p>
-            </section>
-
-            {remainingMedia.length ? (
-              <div className="projectDetailMediaGrid">
-                {remainingMedia.map((media, index) => {
-                  const ratio = media.width && media.height ? media.width / media.height : 16 / 9;
-                  const wide = media.kind === "video" || ratio > 1.45 || remainingMedia.length === 1 || (index > 0 && index % 5 === 4);
-                  return <DetailMedia media={media} wide={wide} key={media.src} />;
+            {project.narrative ? (
+              <>
+                {project.narrative.sections.map((section, sectionIndex) => {
+                  const group = mediaGroups[sectionIndex] ?? [];
+                  return (
+                    <Fragment key={section.eyebrow}>
+                      <section className="projectDetailStory">
+                        <p className="projectDetailStoryEyebrow">{section.eyebrow}</p>
+                        <h2>{section.title}</h2>
+                        <div className="projectDetailStoryCopy">
+                          {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                        </div>
+                      </section>
+                      {group.length ? (
+                        <div className="projectDetailMediaGrid">
+                          {group.map((media, index) => {
+                            const ratio = media.width && media.height ? media.width / media.height : 16 / 9;
+                            const wide = media.kind === "video" || ratio > 1.45 || group.length === 1 || index % 5 === 4;
+                            return <DetailMedia media={media} wide={wide} key={media.src} />;
+                          })}
+                        </div>
+                      ) : null}
+                    </Fragment>
+                  );
                 })}
-              </div>
-            ) : null}
+                <section className="projectDetailStory projectDetailStory-outcome">
+                  <p className="projectDetailStoryEyebrow">Project status</p>
+                  <h2>Outcome &amp; boundary</h2>
+                  <div className="projectDetailStoryCopy"><p>{project.narrative.outcome}</p></div>
+                </section>
+              </>
+            ) : (
+              <>
+                <section className="projectDetailIntro">
+                  <p>Project archive</p>
+                  <h2>Built from the work itself.</h2>
+                  <p>{project.summary}</p>
+                </section>
+                {remainingMedia.length ? (
+                  <div className="projectDetailMediaGrid">
+                    {remainingMedia.map((media, index) => {
+                      const ratio = media.width && media.height ? media.width / media.height : 16 / 9;
+                      const wide = media.kind === "video" || ratio > 1.45 || remainingMedia.length === 1 || (index > 0 && index % 5 === 4);
+                      return <DetailMedia media={media} wide={wide} key={media.src} />;
+                    })}
+                  </div>
+                ) : null}
+              </>
+            )}
 
             {nextProject ? (
               <button className="projectDetailNext" type="button" onClick={() => onNavigate(nextProject.number)}>

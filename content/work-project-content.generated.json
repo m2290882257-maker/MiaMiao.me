@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "locale": "en",
+  "projects": [
+    {
+      "projectId": 6,
+      "heroSummary": "SURBABEL is a transmedia MR narrative game developed in Unity. Players enter a solarpunk civilisation that has removed emotion in pursuit of efficiency, using bodily action, spatial transitions, and an NPC companion to take part in a decision about reason, feeling, and collective renewal.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "Unity MR transmedia narrative game"
+        },
+        {
+          "label": "Period",
+          "value": "2024–2025"
+        },
+        {
+          "label": "Status",
+          "value": "Completed and formally exhibited"
+        },
+        {
+          "label": "My role",
+          "value": "Team lead, game designer, interaction logic, and selected system implementation"
+        },
+        {
+          "label": "Core experience",
+          "value": "An AR → VR → AR transition loop"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "Bringing the player’s own body into the story",
+          "paragraphs": [
+            "The project developed from a 2024 course project into my undergraduate graduation work. Its final world imagines a solarpunk civilisation that removed irrational qualities for the sake of efficient energy, only to lose its capacity for action and lived experience. META, an AI character within that world, invites a player from another time to enter.",
+            "I served as team lead and game designer, shaping the world, characters, mechanics, level flow, and interaction logic. The player no longer performs a predefined role. Their real identity, the headset, the physical room, and the act of accepting META’s invitation all become part of the fiction."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "Letting space and action carry the narrative",
+          "paragraphs": [
+            "The experience moves through a physical exhibition, the Flower Staircase, the Quantum Garden, the Sea of Stagnation, and a return to reality. Players examine documents, wear a virtual bracelet, cross a portal, collect emotional modules through plant and sound interactions, and finally choose whether to awaken the civilisation.",
+            "The bracelet acts as a story object, progress indicator, and condition for transition. Portal preview, contact, tunnel movement, and landing feedback form one continuous event, making the spatial shift part of the narrative rather than a visual cut. Letters, identity cards, film, and exhibition objects extend the same world across media."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Carrying game-design logic into the engine",
+          "paragraphs": [
+            "I built dialogue trees in VIDE and part of the character-follow logic in Blaze AI. Player events trigger different dialogue, waiting, navigation, guidance, and animation states. The systems distinguish correct actions, mistakes, repeated failure, and final choices. They are rule-based dialogue and behaviour systems, not runtime large-language-model agents.",
+            "I also worked on character rigging and animation, the tunnel model and basic materials, particles, Timeline sequences, and character voice production. Meta SDK, Passthrough, Stencil, and Shader Graph belong to the team’s technical implementation and are not presented as my sole work."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Completing the loop through cross-functional work",
+          "paragraphs": [
+            "I coordinated planning, technical art, and programming, using level requirement sheets to connect props, player actions, NPC behaviour, program conditions, and narrative feedback. AIGC films within the Flower Staircase communicated the civilisation’s history and visual language, with tools selected by shot requirements and footage unified in editing.",
+            "The team substantially completed the AR—VR—AR loop and formally exhibited the work. Some planned features were reduced because of the schedule, project scale, and the team’s first MR development process; unverified release claims or metrics are not added."
+          ]
+        }
+      ],
+      "outcome": "SURBABEL delivered a Unity MR game, transmedia narrative materials, NPC systems, AIGC films, and an exhibition. Public copy distinguishes my implementation from team technology and does not describe the fictional AI character META as an LLM-powered agent."
+    },
+    {
+      "projectId": 7,
+      "heroSummary": "Gait Planet is a smart-footwear and companion-app concept for adolescent gait health. It translates easily overlooked walking habits into measurable plantar signals, understandable feedback, and actions that can support continued practice.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "Smart wearable and AIoT product system"
+        },
+        {
+          "label": "Status",
+          "value": "University research and prototype project"
+        },
+        {
+          "label": "My role",
+          "value": "Technical and interaction concept development, product planning, and participation in user research"
+        },
+        {
+          "label": "Research",
+          "value": "147 questionnaires, 20 behavioural observations, and 10 interviews"
+        },
+        {
+          "label": "Deliverables",
+          "value": "Machine-learning model, hardware feedback prototype, and high-fidelity app design"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "Turning “poor posture” into a designable problem",
+          "paragraphs": [
+            "Gait is a long-formed bodily habit, and a person’s self-perception may not match observed behaviour. The team combined questionnaires, natural walking observation, and interviews to understand awareness, behaviour, motivation, and acceptable feedback. I helped translate the findings into a product journey: recognise a state, receive feedback, take action, and continue training.",
+            "The research also revealed a conflict. Users wanted timely feedback without attracting attention in work or public settings. The concept therefore uses context modes to vary when and how reminders appear, instead of treating intervention as an always-on feature."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "Translating behaviour into measurable signals",
+          "paragraphs": [
+            "“Improve gait” is too abstract to implement directly. Forefoot-first landing can be expressed as the timing of plantar pressure, left-right balance as synchronised pressure sequences, and foot orientation as a combination of direction and motion data. The team prioritised three sensing points at the heel and inner and outer forefoot to test the core feedback mechanism.",
+            "The hardware prototype used pressure sensors, an ESP32-S3, and LED feedback. The wider product concept also considered motion data, vibration, and wireless communication. The team completed a gait-recognition machine-learning model; its training data remains confidential."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Dividing responsibilities by task timing",
+          "paragraphs": [
+            "The shoe handles sensing, recognition, and immediate feedback. The app explains data, supports guided training, manages the device, and records longer-term patterns. The division follows response time, attention cost, and information complexity: immediate judgements stay local, while richer explanations remain available when users choose to review them.",
+            "The app is therefore more than a dashboard. It extends a single alert into understanding, action, and reflection. The project made soft-hardware collaboration concrete as a flow of sensing, judgement, feedback, and continued use."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Testing the critical mechanism first",
+          "paragraphs": [
+            "The complete system would involve footwear, sensors, communication, feedback, a model, and an app. The prototype did not attempt to prove everything at once. It focused on whether plantar pressure could trigger perceivable feedback, while high-fidelity interfaces communicated the intended training and record-keeping experience.",
+            "Gait Planet remains a research and prototype project. It is not presented as medically validated, manufactured, or commercially deployed."
+          ]
+        }
+      ],
+      "outcome": "The project produced a gait-recognition model, a three-point pressure feedback prototype, a smart-footwear concept, and a high-fidelity companion app. Public copy excludes confidential training data and does not describe the concept as a diagnostic product."
+    },
+    {
+      "projectId": 8,
+      "heroSummary": "FireLocator is a positioning and coordinated-rescue system concept for high-rise fires. It brings personnel location, environmental risk, task instructions, and field feedback into one information flow, with connected interfaces for frontline action and command decisions.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "System, interaction, and service design"
+        },
+        {
+          "label": "Status",
+          "value": "Service concept and interfaces completed; not technically deployed"
+        },
+        {
+          "label": "My role",
+          "value": "Team lead, research, UI design, concept and system logic"
+        },
+        {
+          "label": "Interfaces",
+          "value": "Positioning terminal, firefighter MR interface, and team-leader command interface"
+        },
+        {
+          "label": "Deliverables",
+          "value": "Research, task analysis, equipment concepts, system map, interfaces, and service blueprint"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "Understanding the information gaps in high-rise rescue",
+          "paragraphs": [
+            "High-rise fires combine building height, divided interiors, chimney effects, dense occupancy, and rapidly changing conditions. The team studied the environment, equipment, and continuous rescue tasks, then focused on three gaps: uncertain personnel location, limited shared awareness of changing risks, and fragmented communication between the field and command.",
+            "As team lead, I worked across research, UI design, and the project’s concept and logic. The system did not begin with one device. It began by identifying what needed to be sensed, judged, and communicated throughout the rescue process."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "Connecting sensing, positioning, and communication",
+          "paragraphs": [
+            "The concept uses drones to sense the environment, positioning chips to synchronise personnel coordinates, and MR masks, smart headsets, and command interfaces to communicate routes, risks, states, and instructions. Each technology answers a task: sensing expands situational awareness, positioning establishes relationships between people, and interfaces support action and confirmation.",
+            "These capabilities remain design proposals. Positioning accuracy, communication reliability, recognition performance, latency, and hardware integration were not engineering-tested, so the page explains the system logic without presenting it as operational rescue equipment."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Different information densities for different roles",
+          "paragraphs": [
+            "Firefighters need information directly related to immediate action. Commanders need an overview of people, maps, tasks, and environmental conditions. The three interfaces share system states but organise them around different responsibilities. The MR concept uses lines, colour, and route cues to limit visual interference, while the headset supports instructions and feedback in noisy conditions.",
+            "Equipment weight, attention, and physical strain also shape the design. More information is not automatically better; it must be timely, credible, and understandable under pressure."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Extending interfaces into a service process",
+          "paragraphs": [
+            "The service blueprint connects firefighter actions, equipment touchpoints, frontline coordination, and backstage support before, during, and after rescue. It exposes how information changes hands and prevents the three interfaces from becoming isolated screens.",
+            "FireLocator ultimately delivered a service-design proposal and interface system. It demonstrates how I entered an unfamiliar professional context, decomposed complex work, and organised technical possibilities, role responsibilities, and information architecture into a coherent concept."
+          ]
+        }
+      ],
+      "outcome": "The project produced research, task analysis, equipment concepts, a system map, three interfaces, and a rescue service blueprint. Improvements to efficiency, safety, and communication remain design goals rather than field-validated outcomes."
+    },
+    {
+      "projectId": 10,
+      "heroSummary": "Gatherly is a private visual inspiration workspace built around a real creative routine. It brings images, notes, and aesthetic keywords back into one explorable canvas, using AI to help organise the material without deciding what deserves to stay.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "Personal AI-assisted visual inspiration workspace"
+        },
+        {
+          "label": "Status",
+          "value": "Used daily on Windows and still evolving"
+        },
+        {
+          "label": "My role",
+          "value": "Needs discovery, product planning, interaction and visual design, technical trade-offs, manual QA, and final acceptance"
+        },
+        {
+          "label": "Collaboration",
+          "value": "Codex primarily handled engineering planning and implementation; I owned product direction, priorities, and final decisions"
+        },
+        {
+          "label": "Core stack",
+          "value": "Electron, HTML/CSS/JavaScript, Node.js, and SQLite"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "From collecting images to building a visual language",
+          "paragraphs": [
+            "Gatherly began with a specific problem: visual references kept accumulating, but collecting them did not make them easier to reuse. Images remained scattered across platforms, while the words that described why they mattered were easily lost.",
+            "I wanted the product to feel like a quiet, private workspace before anything else. In the Day Canvas, images, Quick Notes, and keywords gather through time and space. Panning, zooming, and dragging remain direct, without being interrupted by save messages or AI tasks. Time navigation, local search, import and export, and backup recovery all serve the same goal: once inspiration enters the workspace, it should remain findable and useful."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "AI proposes; the user decides",
+          "paragraphs": [
+            "Gatherly uses AI to suggest visual keywords, but model output never becomes knowledge automatically. Responses are validated, deduplicated, and limited before entering an Accept, Pin, or Dismiss review flow. Only keywords that have been approved or pinned and successfully persisted are added to the search index.",
+            "External AI is disabled by default. When enabled, it receives working images and limited text context. A failed AI request remains isolated to that task, leaving the core canvas available. The aim is not to let a model define my taste, but to place uncertain output inside a workflow where it can be inspected, corrected, or rejected."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Making “visible” mean “safely stored”",
+          "paragraphs": [
+            "A visual workspace can create a misleading sense of completion: once an image appears on the canvas, it feels saved. Gatherly separates those states. Media passes through a Durable Media pipeline that verifies the file format, deduplicates content with SHA-256, stores the original locally, and creates working and thumbnail versions. Failures, interruptions, and repairs remain explicit states.",
+            "Canvas changes stay responsive first, then move through structured mutations, revision acknowledgements, atomic writes, and recovery mechanisms. JSON snapshots hold the authoritative canvas state, while SQLite supports search and recovery. Reliability and failure handling become part of the product experience rather than invisible engineering details."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Making AI-assisted development controllable",
+          "paragraphs": [
+            "I used ongoing conversations with AI to clarify needs, define scope, and examine technical choices. Complex features were not handed to Codex as one large request. Product requirements, information architecture, and interaction flows established the intent first; the work was then divided into vertical slices that could be reviewed independently.",
+            "Codex primarily handled technical planning, code implementation, automated checks, and fixes. I was responsible for product trade-offs, priorities, manual QA, and final acceptance. Gatherly is both a tool I use and an ongoing practice in keeping design judgement, engineering constraints, and AI collaboration aligned."
+          ]
+        }
+      ],
+      "outcome": "Gatherly is in daily use as a Windows Electron application. It supports canvas organisation, media capture, Quick Notes, AI keyword review, time navigation, local search, import and export, and backup recovery. It remains an evolving personal product and is not presented as a publicly released or commercially launched service."
+    },
+    {
+      "projectId": 11,
+      "heroSummary": "Mist Canvas turns the childhood memory of drawing on a fogged window into a browser-based interaction. Mist, rain, wiped marks, and the view beyond the glass share one canvas, allowing each touch to leave a temporary, private trace.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "Creative Coding / Interactive Art"
+        },
+        {
+          "label": "Status",
+          "value": "Interactive work completed"
+        },
+        {
+          "label": "My role",
+          "value": "Creative direction, requirements, visual judgement, experience boundaries, and acceptance"
+        },
+        {
+          "label": "Technology",
+          "value": "React, TypeScript, Canvas 2D, WebGL, and Web Audio"
+        },
+        {
+          "label": "Deliverables",
+          "value": "Interactive canvas, rain system, local gallery, history, and image export"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "Building interaction from sensory memory",
+          "paragraphs": [
+            "The work begins with a familiar physical experience: a finger clears mist from a car window, briefly revealing the light outside while leaving a personal line behind. It is not intended as a generic drawing board. The obstruction of mist, the material quality of water, and the act of wiping carry the memory.",
+            "I led the creative direction, requirements, and visual judgement, with one firm boundary: new rain features could not damage the original drawing experience. Rain is off by default, its controls appear only when enabled, and the addition must preserve drawing, history, background selection, and export."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "Using a composite canvas to protect different materials",
+          "paragraphs": [
+            "The final experience combines a sharp background, mist, drawing overlays, a WebGL rain layer, and window frames. Canvas 2D preserves drawing and snapshots, while WebGL handles per-pixel refraction and highlights. Export recomposes the layers in the correct order, allowing rain to evolve without replacing the core drawing system.",
+            "Rounded droplets, background refraction, dark edges, and highlights became the visual baseline. When an early version produced white particles and needle-like trails, I identified the gap and asked to remove unrelated lightning, camera zoom, and global lighting effects. The graphics implementation came through collaborative development and is not presented as my independent algorithm work."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Turning parameters and states into understandable behaviour",
+          "paragraphs": [
+            "Rain frequency and sliding speed were initially tied to the same time value. Separate time integrators later allowed one to change without unexpectedly altering the other. Disabling rain stops the animation loop, transparent areas preserve the original background, and a basic fallback remains available when WebGL is unavailable.",
+            "The work also includes seven brushes, rain controls, window settings, preset and uploaded backgrounds, canvas ratios, twenty-step history, and image export. The page does not treat the feature count as the achievement; the value is how the functions remain organised around one sensory core."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Letting private material return, or leave",
+          "paragraphs": [
+            "The gallery accepts click and drag uploads, compresses images, and stores them locally in the browser. Users can revisit a background or remove it after confirmation; deleting the active image safely returns the canvas to a default. First-use guidance recedes after interaction instead of occupying the creative space permanently.",
+            "The project also established a practical collaboration method: set the visual reference and protected boundaries first, then separate reproducible symptoms, local implementation, and experience review. A successful build is not completion; resize, export, toggles, fallbacks, and reference quality require their own checks."
+          ]
+        }
+      ],
+      "outcome": "Mist Canvas is a completed browser interaction whose core graphics run locally without remote AI. Public copy does not claim that I independently wrote all code, nor does it add commercial-release, user-count, algorithm-originality, or measured-frame-rate claims."
+    },
+    {
+      "projectId": 12,
+      "heroSummary": "Gardenie is a smart gardening service that connects agricultural production with urban homes. It translates existing agricultural IoT capabilities into a modular home product, linking an agricultural SaaS platform, a mobile app, and continued services through a two-way feedback system.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "Service design, system design, and IoT product"
+        },
+        {
+          "label": "Period",
+          "value": "April–December 2024"
+        },
+        {
+          "label": "Status",
+          "value": "Physical-prototype stage; not deployed"
+        },
+        {
+          "label": "My role",
+          "value": "Team lead and lead for the dual-sided product and service system"
+        },
+        {
+          "label": "Recognition",
+          "value": "National third prize, China College Students’ Energy Conservation and Emission Reduction Competition"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "Finding a new use for existing industry capabilities",
+          "paragraphs": [
+            "Gardenie was grounded in a real agricultural project and existing IoT resources. Rather than inventing a smart-agriculture concept from nothing, the team studied established monitoring, automation, and operational capabilities, then explored how they could enter home gardening.",
+            "I led research across agricultural production and household use, wrote the core BRD, and designed the agricultural SaaS dashboard and mobile cultivation app. The task was not simply to shrink farm equipment, but to reorganise the relationship between domestic space, horticultural knowledge, automation, and consumer services."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "Connecting production and households through two products",
+          "paragraphs": [
+            "The production side needs resource management, field monitoring, remote control, and supply planning. Households need plant status, care guidance, growth records, and supporting services. Environmental and growth data connect the two sides, while user preferences and demand can inform production planning.",
+            "Hardware handles continuous sensing, watering, misting, and lighting. The app translates conditions into understandable feedback and action. A modular vertical structure adapts to different homes and planting scales, allowing automated care and active participation to coexist."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Extending a purchase into an ongoing service",
+          "paragraphs": [
+            "I led the service blueprint and system architecture with a tutor and cross-disciplinary teammates. I also co-led the business model and led the industry collaboration process. The service extends from purchase, delivery, and setup into daily care, exception handling, repeat purchases, replacement, and recycling.",
+            "The concept combines S2B2C and C2B thinking: industry resources support growers and households, while consumer demand can feed back into supply. Partner names and agreement details remain private."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Using prototypes to express a system accurately",
+          "paragraphs": [
+            "The team delivered physical prototypes for agricultural monitoring, the mobile app, and gardening hardware, alongside a system map, service blueprint, business-model canvas, and dual-sided interfaces. These prototypes make the concept tangible, but they do not prove that communication, models, supply chains, or operations were fully integrated.",
+            "Gardenie is therefore presented as an iterative design project grounded in real industry resources. Revenue, conversion, cost savings, recycling impact, and retention remain proposed outcomes rather than validated results."
+          ]
+        }
+      ],
+      "outcome": "The project produced dual-sided product designs, a service and system architecture, modular hardware prototypes, and a business model, and received a national third prize. It was not deployed, partner identities remain anonymous, and proposed AI features are not described as an implemented large-model service."
+    },
+    {
+      "projectId": 13,
+      "heroSummary": "Where Birds Meet Us is a rare-bird performance-media project for Yaohu Town in Yixing. It aligns habitats, digital scenes, and architectural screens so that moving images do not simply play inside the venue, but become part of the spatial experience.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "Commercial cultural-tourism spatial media"
+        },
+        {
+          "label": "Period",
+          "value": "My involvement ran from June 2025 to January 2026"
+        },
+        {
+          "label": "Status",
+          "value": "Delivered and installed for long-term performance"
+        },
+        {
+          "label": "My role",
+          "value": "Spatial calibration, digital reconstruction, UE5 and AIGC media, alignment, and documentation"
+        },
+        {
+          "label": "Delivery",
+          "value": "14 pieces produced and 42 alignments completed; the 42 include those 14 pieces"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "Turning a physical venue into production conditions",
+          "paragraphs": [
+            "The media had to fit an existing building, screen system, and audience route. I worked with the technical team on an on-site calibration and digital-mask workflow, taking part in surveying, spatial calibration, and digital reconstruction. Screen proportions, occlusion, boundaries, and viewing positions became production inputs.",
+            "Digital content therefore carried physical constraints from the beginning. Scenes, subjects, and shots had to work in the final space rather than being cropped after completion. The process established shared coordinates between the venue, UE5 scenes, and media assets."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "Separating content production from spatial adaptation",
+          "paragraphs": [
+            "I produced 14 pieces of media: eight composition-related pieces and six long-format sequences for the main screen. I also completed 42 media alignments. The 42 include those 14 pieces; the figures represent content production and environmental adaptation and must not be added together.",
+            "Alignment required checking subject position, image boundaries, screen geometry, and the experience from the site. It was not simple placement after editing, but a second design pass that allowed digital content to belong to its architectural medium."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Bringing AIGC into a deliverable media workflow",
+          "paragraphs": [
+            "The project used GPT and Jimeng AI for image generation, Kling AI and Jimeng AI for moving-image generation, and UE5 for scene production. Tools were chosen for image, motion, and spatial tasks rather than asking one model to create the entire result.",
+            "The 14 produced pieces were not all confirmed as AI-generated, and tool proportions for each piece are unknown. The page therefore focuses on verified production and alignment work, and on practical use of generative tools in a commercial workflow, without adding efficiency claims."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Treating site execution and archiving as delivery",
+          "paragraphs": [
+            "I participated in site calibration, media production, and alignment. After on-site execution ended in late September 2025, I continued organising project materials through January 2026. Delivery included not only the visible images, but also calibration references, adaptation work, and traceable documentation.",
+            "The project is installed and running as a long-term performance. Its evidence is not a concept proposal, but a completed path through physical constraints, team coordination, media production, and on-site delivery."
+          ]
+        }
+      ],
+      "outcome": "The project delivered calibration, digital reconstruction, UE5 and AIGC media production, 42 alignments, and a long-term installation. Public copy preserves the 14-within-42 relationship, does not call all content AI-generated, and avoids unverified efficiency figures."
+    },
+    {
+      "projectId": 14,
+      "heroSummary": "A Glimpse of Ming is an AIGC narrative short inspired by Xu Xiake’s travel writing. Moving through a study, Jiangnan, mountains, snow, and caves, it uses a traveller’s bodily experience to explore hardship, wonder, and the return of light after a long journey.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "AIGC narrative concept short"
+        },
+        {
+          "label": "Period",
+          "value": "Approximately January–February 2026"
+        },
+        {
+          "label": "Status",
+          "value": "Completed and submitted to a competition"
+        },
+        {
+          "label": "My role",
+          "value": "Independent creator across concept, script, storyboard, generation, sound, editing, and final film"
+        },
+        {
+          "label": "Visual language",
+          "value": "Eastern aesthetics, Chinese wuxia, and romanticism"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "Connecting history to a spiritual question through one traveller",
+          "paragraphs": [
+            "The character draws on Xu Xiake’s decision to leave the imperial examination path at twenty-two and his determination to continue travelling southwest at fifty-two. “Ming” refers both to the historical era and to a wider sense of illumination. Rather than retelling a complete biography, I compressed hardship and wonder into one experiential journey.",
+            "The film follows three movements: Extinguish, Carve Through Darkness, and See the Light. It begins with a lamp going out and a departure, passes through snow, caves, and physical struggle, then connects an enclosed cavern to an open snow mountain. Spatial contrast carries the transformation instead of explanatory dialogue."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "Fixing the structure before generating assets",
+          "paragraphs": [
+            "I used Gemini to structure the script, historical research, and storyboard. The spiritual premise, three-act rhythm, and visual anchors were established first; shot number, framing, light, sound, and duration then became shared fields across tools. An open idea was reduced into an executable shot plan.",
+            "Generation did not move from one prompt directly to a finished film. Scenes, characters, action, camera, and sound became separate tasks, while keyframes and the editing timeline connected the platforms. Structure increased controllability without assuming that model output would remain stable by itself."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Managing consistency through references and local repair",
+          "paragraphs": [
+            "Multiple framings and lighting conditions caused character, costume, and detail drift. I used fixed character references to preserve identity, generated controlled scene variations, and repaired hands, laces, and clothing with Nano Banana Pro and Photoshop before passing refined keyframes into video generation.",
+            "Motion was also separated into subject movement, environmental motion, camera movement, and physical sensation. Kling and Jimeng handled primary shots, while Doubao and FuserAI supported selected close-ups. Tools were assigned by control needs rather than presented as a performance ranking."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Unifying sound and image on the timeline",
+          "paragraphs": [
+            "The music needed to follow suppression, falling, struggle, and release. I used Gemini to break down style, instruments, and rhythm, then generated and extended sections in Suno. Environmental sound, action sound, and spatial reverberation were reorganised during editing, with visual material aligned to musical cue points in Jianying.",
+            "I independently handled the path from theme, prompts, and asset selection to image, video, music, sound, editing, and output. AI generated materials; the final structure, selection, repair, and integration remained human decisions."
+          ]
+        }
+      ],
+      "outcome": "The project produced a completed short film, a creation document, and two presentation boards, and was submitted to a competition. Public copy does not add award results, success rates, costs, or model-performance comparisons that have not been confirmed."
+    },
+    {
+      "projectId": 15,
+      "heroSummary": "Sinking Net is an AIGC wuxia fable set on a stormy night along the East China Sea. A swordsman searching for Penglai meets an old tidekeeper, and a fishing net that begins almost weightless becomes heavy in the hands of someone holding on to the past.",
+      "facts": [
+        {
+          "label": "Format",
+          "value": "AIGC wuxia narrative concept short"
+        },
+        {
+          "label": "Length",
+          "value": "Production notes record approximately 2 minutes 21 seconds"
+        },
+        {
+          "label": "Narrative",
+          "value": "Arrival—question—haul—reveal—return—shelter"
+        },
+        {
+          "label": "Visual language",
+          "value": "Cold blue-grey coast, black deep sea, and amber tea fire"
+        },
+        {
+          "label": "Authorship boundary",
+          "value": "Team size, formal roles, and individual delivery remain unconfirmed"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Section 01",
+          "title": "Turning obsession into physical weight",
+          "paragraphs": [
+            "The story uses Penglai, with its promises of reunion, longevity, and second chances, to make the sinking net a container for desire and loss. The swordsman wants to choose his past again. Instead of explaining an answer, the tidekeeper asks him to haul the net. Seals, treasure, broken swords, and ordinary lost objects rise as the attachments of many lives.",
+            "The central decision is that the net should be light before entering the sea and become heavy only when held by someone attached to what it contains. Rope tension, palms, planted feet, wet clothing, and breath turn an abstract idea into bodily sensation. Returning the objects, setting down the sword, drinking tea, and chopping wood bring the story back from myth to daily labour."
+          ]
+        },
+        {
+          "eyebrow": "Section 02",
+          "title": "Choosing restraint over explanation",
+          "paragraphs": [
+            "The creative record rejects objects that precisely reconstruct the swordsman’s past, as well as exaggerated collapse or explanatory regret. Unrelated historical remains keep the fable open, while silence, releasing the sword, and returning to the fire carry the character’s change.",
+            "The old man is defined through tide knowledge and ordinary work, with a bamboo staff, bucket, net, tea, and stove. The swordsman’s need for control is carried by his long blade. The ending is less about finding Penglai than about redirecting strength from obsession towards continuing life."
+          ]
+        },
+        {
+          "eyebrow": "Section 03",
+          "title": "Establishing space before generating shots",
+          "paragraphs": [
+            "Character positions, doors, paths, tables, and prop scale drifted during generation. The project first established scene bases and recognisable character features, then used local repair to correct orientation and structure. The mist coast, interior hearth, cliff, and underwater object space each support a different narrative function.",
+            "Shots move from wider orientation to closer physical detail, and subjective views show only what a character could see. When scale, sightlines, or positions broke continuity, shots were split, reordered, and classified as subjective or objective. A historical script contains 53 numbered shots; the number used in the final film is unknown."
+          ]
+        },
+        {
+          "eyebrow": "Section 04",
+          "title": "Controlling motion and preserving material sound",
+          "paragraphs": [
+            "Hands, ropes, clothing, and water are vulnerable to deformation in image-to-video generation. The recorded method limits direction, amplitude, speed, camera movement, and duration, then reduces motion or splits the shot when necessary. Sound is organised around waves, rain, weaving, fire, rope, and breath, with music kept from masking physical detail.",
+            "The production record lists Gemini, Nano Banana, Photoshop, Figma, AI video platforms, Suno, and Jianying. These belong to the project toolchain; because individual use has not been confirmed, the page does not assign all tools personally to Mia."
+          ]
+        }
+      ],
+      "outcome": "Current materials record character concepts, storyboards, video keyframes, and an approximately 2-minute-21-second film. The page can present the story and documented creative decisions, but does not infer team size, formal role, independent authorship, individual tool use, release, exhibition, or awards."
+    }
+  ]
+}
