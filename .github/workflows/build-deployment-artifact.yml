@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - codex/production-deployment-gates
+      - main
 
 permissions:
   contents: read
