@@ -62,12 +62,19 @@ function Scorecard({ clip }: { clip: typeof clips[number] }) {
   );
 }
 
-function Paragraph({ text }: { text: string }) {
+function cleanStart(text: string) {
+  return text.replace(/^[\s，。、；：！？,.;:!?]+/, "");
+}
+
+function Paragraph({ text, blockHeading }: { text: string; blockHeading: boolean }) {
+  text = cleanStart(text);
   const label = text.match(/^(原始prompt|改写prompt)：/);
   const split = text.indexOf("｜");
-  if (split > 0 && split < 5) return <p className={styles.step}><strong>{text.slice(0, split)}</strong>{text.slice(split + 1)}</p>;
-  if (label) return <p><strong>{label[1]}</strong>{text.slice(label[0].length)}</p>;
-  return <p>{text.split("**").map((part, i) => i % 2 ? <strong key={i}>{part}</strong> : part.replace(/^　/, ""))}</p>;
+  if (split > 0 && split < 5) return <p className={styles.step}><strong>{text.slice(0, split)}</strong>{cleanStart(text.slice(split + 1))}</p>;
+  if (label) return <p><strong>{label[1]}</strong>{cleanStart(text.slice(label[0].length))}</p>;
+  const parts = text.split("**");
+  if (blockHeading && !parts[0] && parts.length >= 3) parts[2] = cleanStart(parts[2]);
+  return <p>{parts.map((part, i) => i % 2 ? <strong key={i}>{part}</strong> : part)}</p>;
 }
 
 export function MingEvaluation() {
@@ -135,7 +142,7 @@ export function MingEvaluation() {
             ] as const).map(([code, title, lines]) => (
               <section className={styles.section} key={code}>
                 <h2><span>{code}</span>{title}</h2>
-                <div>{lines.map((line, i) => <Paragraph key={i} text={line} />)}</div>
+                <div>{lines.map((line, i) => <Paragraph key={i} text={line} blockHeading={code !== "J"} />)}</div>
               </section>
             ))}
             <a href={asset + ".png"} target="_blank" rel="noreferrer" className={styles.still}>

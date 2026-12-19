@@ -96,8 +96,14 @@
 }
 .section h2 { margin: 0; font-size: clamp(20px, 1.65vw, 28px); line-height: 1.5; font-weight: 500; }
 .section h2 span { margin-right: 12px; color: var(--muted); font-size: 14px; vertical-align: middle; }
-.section p { margin: 0; font-size: clamp(15px, 1.12vw, 19px); line-height: 1.95; color: var(--body); }
-.section:first-of-type p { font-size: clamp(19px, 1.6vw, 28px); line-height: 1.65; color: var(--ink); }
+.section p {
+  margin: 0;
+  font-size: clamp(15px, 1.12vw, 19px);
+  line-height: 1.95;
+  color: var(--body);
+  line-break: strict;
+  text-wrap: pretty;
+}
 .section strong { color: var(--ink); font-weight: 600; }
 .section:not(:first-of-type) strong:first-child { display: block; margin-bottom: 5px; }
 .section p + p { margin-top: 24px; }
