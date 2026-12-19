@@ -59,7 +59,7 @@ function TemplateProjectMedia({ media, priority = false }: { media: NonNullable<
   );
 }
 
-export function PageTemplate({ page }: { page: TemplatePage }) {
+export function PageTemplate({ page, children }: { page: TemplatePage; children?: React.ReactNode }) {
   const rootRef = useRef<HTMLElement>(null);
   const projectDetail = useProjectDetail("work");
   const revealLabel = page.slug === "about" ? "Read" : page.slug === "tools" ? "Get" : page.slug === "work" || page.slug === "travel" ? "View" : null;
@@ -71,7 +71,7 @@ export function PageTemplate({ page }: { page: TemplatePage }) {
   } = useSiteChrome(searchEntries);
 
   useGSAP(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (children || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const heroTimeline = gsap.timeline({ defaults: { ease: "power4.out" } })
       .from(".templateWord span", { opacity: 0, yPercent: 35, skewY: 8, duration: .9, stagger: .06 })
       .from(".templateEyebrow", { opacity: 0, y: 18, duration: .55 }, .18)
@@ -177,6 +177,7 @@ export function PageTemplate({ page }: { page: TemplatePage }) {
         />
       </div>
 
+      {children ?? <>
       <section className="templateHero" aria-labelledby="page-title">
         <div className="templateWord" aria-hidden="true">
           {Array.from(page.backgroundWord).map((letter, index) => <span key={`${letter}-${index}`}>{letter}</span>)}
@@ -256,6 +257,7 @@ export function PageTemplate({ page }: { page: TemplatePage }) {
         </nav>
         <p>© {new Date().getFullYear()} Mia Miao / Shanghai</p>
       </footer>
+      </>}
 
       {page.slug === "work" ? (
         <ProjectDetailView

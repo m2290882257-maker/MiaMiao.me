@@ -102,7 +102,7 @@ export function AboutContent() {
         </div>
       </section>
 
-      <section className="aboutReports" aria-labelledby="about-reports-title">
+      <section className="aboutReports" id="reports" aria-labelledby="about-reports-title">
         <div className="aboutReportsHead">
           <h2 id="about-reports-title">Reports</h2>
         </div>

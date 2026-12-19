@@ -103,6 +103,14 @@ export function ProjectDetailView({ project, onClose, onNavigate }: ProjectDetai
                 </dl>
               </div>
             </details>
+            {project.number === 14 && (
+              <a className="projectDetailReport" href="/reports/a-glimpse-of-ming">
+                Video Evaluation
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+                  <path d="M5 19 19 5M6 5h13v13" />
+                </svg>
+              </a>
+            )}
           </aside>
 
           <div className="projectDetailNarrative">

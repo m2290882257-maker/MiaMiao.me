@@ -6,12 +6,14 @@ export function ViewportVideo({
   src,
   className,
   ariaLabel,
+  controls,
   style,
   threshold = 0.2,
 }: {
   src: string;
   className?: string;
   ariaLabel?: string;
+  controls?: boolean;
   style?: CSSProperties;
   threshold?: number;
 }) {
@@ -46,5 +48,5 @@ export function ViewportVideo({
     };
   }, [src, threshold]);
 
-  return <video ref={ref} className={className} src={src} aria-label={ariaLabel} muted loop playsInline preload="metadata" style={style} />;
+  return <video ref={ref} className={className} src={src} aria-label={ariaLabel} controls={controls} muted loop playsInline preload="metadata" style={style} />;
 }

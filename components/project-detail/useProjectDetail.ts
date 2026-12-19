@@ -79,11 +79,18 @@ export function useProjectDetail(source: DetailSource) {
 
   useEffect(() => {
     const handlePopState = () => {
-      if (activeNumberRef.current !== null) setActiveNumber(null);
+      const state = window.history.state as Partial<DetailHistoryState> | null;
+      if (state?.kind === "mia-project-detail" && state.source === source && state.projectNumber && getProjectDetail(state.projectNumber)) {
+        originScrollRef.current = state.scrollY ?? 0;
+        setActiveNumber(state.projectNumber);
+      } else {
+        setActiveNumber(null);
+      }
     };
+    handlePopState();
     window.addEventListener("popstate", handlePopState);
     return () => window.removeEventListener("popstate", handlePopState);
-  }, []);
+  }, [source]);
 
   useEffect(() => {
     if (!isOpen) return;

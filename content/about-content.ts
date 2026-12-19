@@ -19,8 +19,8 @@ export const aboutReports: AboutReport[] = [
   {
     year: "2026",
     title: "A Glimpse of Ming",
-    source: "Cultural report",
-    href: "/work",
+    source: "Video Evaluation",
+    href: "/reports/a-glimpse-of-ming",
   },
   {
     year: "2026",

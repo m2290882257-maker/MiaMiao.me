@@ -3554,6 +3554,16 @@ button {
   border-bottom: 1px solid var(--border);
 }
 
+.projectDetailReport {
+  max-width: 390px;
+  border-bottom: 1px solid var(--border);
+  text-decoration: none;
+}
+
+.projectDetailReport svg { transition: transform .25s ease; }
+.projectDetailReport:hover svg { transform: translate(2px, -2px); }
+
+.projectDetailReport,
 .projectDetailFacts summary {
   min-height: 58px;
   display: flex;
